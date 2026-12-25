@@ -8,7 +8,7 @@
       "scheme": "jmobbiconverter",
       "bundleID": "com.jmobbi.converter",
       "version": 2,
-      "priority": "normal",
+      "priority": "high",
       "configPath": "currency_converter/config.json",
       "indexPath": "currency_converter/index.html"
     },
@@ -85,7 +85,7 @@
       "scheme": "jmobbisubyz",
       "bundleID": "com.jmobbi.vocyx",
       "version": 1,
-      "priority": "normal",
+      "priority": "high",
       "configPath": "subyz_ios/config.json",
       "indexPath": "subyz_ios/index.html"
     },
@@ -96,7 +96,7 @@
       "scheme": "jmobbireadvoc",
       "bundleID": "com.jmobbi.lingbo",
       "version": 1,
-      "priority": "normal",
+      "priority": "high",
       "configPath": "readvoc_ios/config.json",
       "indexPath": "readvoc_ios/index.html"
     }
