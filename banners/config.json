@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "banners": [
+    {
+      "id": 1,
+      "name": "currency_converter",
+      "platform": "ios",
+      "scheme": "jmobbiconverter",
+      "bundleID": "com.jmobbi.converter",
+      "version": 2,
+      "priority": "normal",
+      "configPath": "currency_converter/config.json",
+      "indexPath": "currency_converter/index.html"
+    },
+    {
+      "id": 2,
+      "name": "mplayer_ios",
+      "platform": "ios",
+      "scheme": "lsmplayer",
+      "bundleID": "com.jmobbi.mplayer",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "mplayer_ios/config.json",
+      "indexPath": "mplayer_ios/index.html"
+    },
+    {
+      "id": 3,
+      "name": "goplayer_ios",
+      "platform": "ios",
+      "scheme": "lsgoplayer",
+      "bundleID": "com.jmobbi.gplayer",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "goplayer_ios/config.json",
+      "indexPath": "goplayer_ios/index.html"
+    },
+    {
+      "id": 4,
+      "name": "goplayer_macos",
+      "platform": "macos",
+      "scheme": "lsgoplayermac",
+      "bundleID": "com.jmobbi.gplayer.mac",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "goplayer_macos/config.json",
+      "indexPath": "goplayer_macos/index.html"
+    },
+    {
+      "id": 5,
+      "name": "musicbox_ios",
+      "platform": "ios",
+      "scheme": "jmdropmusic",
+      "bundleID": "com.jmobbi.dropboxplayer",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "musicbox_ios/config.json",
+      "indexPath": "musicbox_ios/index.html"
+    },
+    {
+      "id": 6,
+      "name": "yaplayer_ios",
+      "platform": "ios",
+      "scheme": "lsyaplayer",
+      "bundleID": "com.jmobbi.yplayer",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "yaplayer_ios/config.json",
+      "indexPath": "yaplayer_ios/index.html"
+    },
+    {
+      "id": 7,
+      "name": "fireplayer_ios",
+      "platform": "ios",
+      "scheme": "lsfireplayer",
+      "bundleID": "com.jmobbi.fireplayer",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "fireplayer_ios/config.json",
+      "indexPath": "fireplayer_ios/index.html"
+    },
+    {
+      "id": 8,
+      "name": "subyz_ios",
+      "platform": "ios",
+      "scheme": "jmobbisubyz",
+      "bundleID": "com.jmobbi.vocyx",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "subyz_ios/config.json",
+      "indexPath": "subyz_ios/index.html"
+    },
+    {
+      "id": 9,
+      "name": "readvoc_ios",
+      "platform": "ios",
+      "scheme": "jmobbireadvoc",
+      "bundleID": "com.jmobbi.lingbo",
+      "version": 1,
+      "priority": "normal",
+      "configPath": "readvoc_ios/config.json",
+      "indexPath": "readvoc_ios/index.html"
+    }
+  ]
+}

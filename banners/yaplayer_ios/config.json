@@ -1,0 +1,2000 @@
+{
+  "id": 6,
+  "version": 1,
+  "appId": "1103650450",
+  "scheme": "lsyaplayer",
+  "bundleID": "com.jmobbi.yplayer",
+  "storeUrl": "https://apps.apple.com/app/id1103650450",
+  "webSiteURL": "https://jmobbi.com/yaplayer.html",
+  "clickUrl": "action://click",
+  "closeUrl": "action://close",
+  "imageUrl": "action://image",
+  "indexPath": "index.html",
+  "iconPath": "resources/appicon.jpg",
+  "defaultLang": "en",
+  "languages": {
+    "ar": {
+      "dir": "rtl",
+      "eyebrow": "حمّل تطبيقنا <span class=\"hl\">المجاني</span>",
+      "appTitle": "YaPlayer",
+      "hook": "مشغل موسيقى دون اتصال لـ Yandex Disk",
+      "storeSmall": "حمّله من",
+      "free": "مجاني",
+      "trust": "موسيقاك على Yandex Disk معك أينما ذهبت",
+      "features": [
+        [
+          "الوضع دون اتصال",
+          "نزّل الأغاني واستمع دون إنترنت"
+        ],
+        [
+          "البث من Yandex Disk",
+          "شغّل الموسيقى مباشرةً من السحابة دون مزامنة"
+        ],
+        [
+          "معادل الصوت",
+          "معادل صوت ومعزز جهير مع إعدادات مسبقة"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "شغّل موسيقاك على التلفاز ومكبرات الصوت"
+        ],
+        [
+          "قوائم التشغيل",
+          "أنشئ قوائم التشغيل الخاصة بك وأدرها"
+        ],
+        [
+          "الإشارات المرجعية والسرعة",
+          "تابع من حيث توقفت وغيّر سرعة التشغيل"
+        ],
+        [
+          "مؤقت النوم",
+          "نم على أنغام الموسيقى ويتوقف التشغيل تلقائيًا"
+        ],
+        [
+          "جميع الصيغ الشائعة",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "لافتة التطبيق",
+      "a11yClose": "إغلاق لافتة التطبيق",
+      "a11yIcon": "أيقونة التطبيق"
+    },
+    "bn": {
+      "eyebrow": "আমাদের <span class=\"hl\">ফ্রি</span> অ্যাপ ডাউনলোড করুন",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk-এর জন্য অফলাইন মিউজিক প্লেয়ার",
+      "storeSmall": "ডাউনলোড করুন",
+      "free": "ফ্রি",
+      "trust": "আপনার Yandex Disk-এর গান, যেখানেই যান",
+      "features": [
+        [
+          "অফলাইন মোড",
+          "গান ডাউনলোড করে ইন্টারনেট ছাড়াই শুনুন"
+        ],
+        [
+          "Yandex Disk থেকে স্ট্রিম করুন",
+          "সিঙ্ক ছাড়াই সরাসরি ক্লাউড থেকে গান চালান"
+        ],
+        [
+          "অডিও ইকুয়ালাইজার",
+          "প্রিসেটসহ ইকুয়ালাইজার ও বেস বুস্টার"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "টিভি ও স্পিকারে আপনার গান চালান"
+        ],
+        [
+          "অডিও প্লেলিস্ট",
+          "নিজের প্লেলিস্ট তৈরি ও পরিচালনা করুন"
+        ],
+        [
+          "বুকমার্ক ও গতি",
+          "যেখানে থেমেছিলেন সেখান থেকে শুনুন, গতি বদলান"
+        ],
+        [
+          "স্লিপ টাইমার",
+          "গান শুনতে শুনতে ঘুমান, প্লেব্যাক নিজেই থামবে"
+        ],
+        [
+          "সব জনপ্রিয় ফরম্যাট",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "অ্যাপ ব্যানার",
+      "a11yClose": "অ্যাপ ব্যানার বন্ধ করুন",
+      "a11yIcon": "অ্যাপ আইকন"
+    },
+    "ca": {
+      "eyebrow": "Baixa la nostra app <span class=\"hl\">gratuïta</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Reproductor de música fora de línia per a Yandex Disk",
+      "storeSmall": "Baixa-la a l’",
+      "free": "Gratis",
+      "trust": "La teva música de Yandex Disk, allà on vagis",
+      "features": [
+        [
+          "Mode fora de línia",
+          "Descarrega cançons i escolta sense Internet"
+        ],
+        [
+          "Reprodueix des de Yandex Disk",
+          "Escolta música directament del núvol, sense sincronitzar"
+        ],
+        [
+          "Equalitzador d'àudio",
+          "Equalitzador i potenciador de greus amb preajustos"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reprodueix la música a la TV i als altaveus"
+        ],
+        [
+          "Llistes de reproducció",
+          "Crea i gestiona les teves pròpies llistes"
+        ],
+        [
+          "Marcadors i velocitat",
+          "Continua on ho vas deixar i canvia la velocitat"
+        ],
+        [
+          "Temporitzador de son",
+          "Adorm-te amb música, la reproducció s'atura sola"
+        ],
+        [
+          "Tots els formats populars",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Bàner de l’app",
+      "a11yClose": "Tanca el bàner de l’app",
+      "a11yIcon": "Icona de l’app"
+    },
+    "cs": {
+      "eyebrow": "Stáhněte si naši <span class=\"hl\">bezplatnou</span> aplikaci",
+      "appTitle": "YaPlayer",
+      "hook": "Offline hudební přehrávač pro Yandex Disk",
+      "storeSmall": "Stáhnout na",
+      "free": "Zdarma",
+      "trust": "Hudba ze služby Yandex Disk vždy s vámi",
+      "features": [
+        [
+          "Offline režim",
+          "Stáhněte skladby a poslouchejte bez internetu"
+        ],
+        [
+          "Streamování ze služby Yandex Disk",
+          "Přehrávejte hudbu přímo z cloudu, bez synchronizace"
+        ],
+        [
+          "Ekvalizér zvuku",
+          "Ekvalizér a zesilovač basů s předvolbami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Pusťte si hudbu na televizi a reproduktorech"
+        ],
+        [
+          "Audio playlisty",
+          "Vytvářejte a spravujte vlastní playlisty"
+        ],
+        [
+          "Záložky a rychlost",
+          "Pokračujte, kde jste skončili, měňte rychlost"
+        ],
+        [
+          "Časovač spánku",
+          "Usínejte u hudby, přehrávání se samo zastaví"
+        ],
+        [
+          "Všechny oblíbené formáty",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner aplikace",
+      "a11yClose": "Zavřít banner aplikace",
+      "a11yIcon": "Ikona aplikace"
+    },
+    "da": {
+      "eyebrow": "Download vores <span class=\"hl\">gratis</span> app",
+      "appTitle": "YaPlayer",
+      "hook": "Offline-musikafspiller til Yandex Disk",
+      "storeSmall": "Hent i",
+      "free": "Gratis",
+      "trust": "Din musik fra Yandex Disk – overalt, hvor du er",
+      "features": [
+        [
+          "Offlinetilstand",
+          "Download sange, og lyt uden internet"
+        ],
+        [
+          "Stream fra Yandex Disk",
+          "Afspil musik direkte fra skyen uden synkronisering"
+        ],
+        [
+          "Lydequalizer",
+          "Equalizer og basforstærker med forudindstillinger"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Afspil din musik på tv og højttalere"
+        ],
+        [
+          "Afspilningslister",
+          "Opret og administrer dine egne afspilningslister"
+        ],
+        [
+          "Bogmærker og hastighed",
+          "Fortsæt, hvor du slap, og skift hastighed"
+        ],
+        [
+          "Sovetimer",
+          "Fald i søvn til musik – afspilningen stopper selv"
+        ],
+        [
+          "Alle populære formater",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Luk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "de": {
+      "eyebrow": "Lade unsere <span class=\"hl\">kostenlose</span> App",
+      "appTitle": "YaPlayer",
+      "hook": "Offline-Musikplayer für Yandex Disk",
+      "storeSmall": "Laden im",
+      "free": "Gratis",
+      "trust": "Deine Musik aus Yandex Disk – überall dabei",
+      "features": [
+        [
+          "Offline-Modus",
+          "Songs herunterladen und ohne Internet hören"
+        ],
+        [
+          "Direkt aus Yandex Disk streamen",
+          "Musik direkt aus der Cloud abspielen, ohne Sync"
+        ],
+        [
+          "Audio-Equalizer",
+          "Equalizer und Bassverstärker mit Presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Musik auf Fernseher und Lautsprechern abspielen"
+        ],
+        [
+          "Audio-Playlists",
+          "Eigene Playlists erstellen und verwalten"
+        ],
+        [
+          "Lesezeichen & Tempo",
+          "Dort weiterhören, wo du warst; Tempo ändern"
+        ],
+        [
+          "Schlaftimer",
+          "Mit Musik einschlafen, Wiedergabe stoppt von selbst"
+        ],
+        [
+          "Alle gängigen Formate",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "App-Banner",
+      "a11yClose": "App-Banner schließen",
+      "a11yIcon": "App-Symbol"
+    },
+    "el": {
+      "eyebrow": "Κατεβάστε τη <span class=\"hl\">δωρεάν</span> εφαρμογή μας",
+      "appTitle": "YaPlayer",
+      "hook": "Αναπαραγωγή μουσικής εκτός σύνδεσης από Yandex Disk",
+      "storeSmall": "Κατεβάστε το από το",
+      "free": "Δωρεάν",
+      "trust": "Η μουσική σας από το Yandex Disk, όπου κι αν πάτε",
+      "features": [
+        [
+          "Λειτουργία εκτός σύνδεσης",
+          "Λήψη τραγουδιών και ακρόαση χωρίς Internet"
+        ],
+        [
+          "Ροή από το Yandex Disk",
+          "Αναπαραγωγή απευθείας από το cloud, χωρίς συγχρονισμό"
+        ],
+        [
+          "Ισοσταθμιστής ήχου",
+          "Ισοσταθμιστής και ενισχυτής μπάσων με προρρυθμίσεις"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Ακούστε τη μουσική σας σε τηλεόραση και ηχεία"
+        ],
+        [
+          "Λίστες αναπαραγωγής",
+          "Δημιουργήστε και διαχειριστείτε τις λίστες σας"
+        ],
+        [
+          "Σελιδοδείκτες & ταχύτητα",
+          "Συνεχίστε από εκεί που μείνατε, αλλάξτε ταχύτητα"
+        ],
+        [
+          "Χρονοδιακόπτης ύπνου",
+          "Αποκοιμηθείτε με μουσική, η αναπαραγωγή σταματά μόνη"
+        ],
+        [
+          "Όλες οι δημοφιλείς μορφές",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Μπάνερ εφαρμογής",
+      "a11yClose": "Κλείσιμο μπάνερ εφαρμογής",
+      "a11yIcon": "Εικονίδιο εφαρμογής"
+    },
+    "en": {
+      "eyebrow": "Download our <span class=\"hl\">Free</span> App",
+      "appTitle": "YaPlayer",
+      "hook": "Offline music player for Yandex Disk",
+      "storeSmall": "Download on the",
+      "free": "Free",
+      "trust": "Your Yandex Disk music, anywhere you go",
+      "features": [
+        [
+          "Offline mode",
+          "Download songs and listen without Internet"
+        ],
+        [
+          "Stream from Yandex Disk",
+          "Play music right from the cloud, no syncing"
+        ],
+        [
+          "Audio equalizer",
+          "Equalizer and bass booster with presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Play your music on your TV and speakers"
+        ],
+        [
+          "Audio playlists",
+          "Create and manage your own playlists"
+        ],
+        [
+          "Bookmarks & speed",
+          "Resume where you left off, change the speed"
+        ],
+        [
+          "Sleep timer",
+          "Fall asleep to music, playback stops itself"
+        ],
+        [
+          "All popular formats",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "App banner",
+      "a11yClose": "Close app banner",
+      "a11yIcon": "App icon"
+    },
+    "es": {
+      "eyebrow": "Descarga nuestra app <span class=\"hl\">gratis</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Reproductor de música sin conexión para Yandex Disk",
+      "storeSmall": "Descárgala en el",
+      "free": "Gratis",
+      "trust": "Tu música de Yandex Disk, vayas donde vayas",
+      "features": [
+        [
+          "Modo sin conexión",
+          "Descarga canciones y escucha sin Internet"
+        ],
+        [
+          "Reproduce desde Yandex Disk",
+          "Escucha música directamente desde la nube, sin sincronizar"
+        ],
+        [
+          "Ecualizador de audio",
+          "Ecualizador y potenciador de graves con preajustes"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reproduce tu música en la TV y en altavoces"
+        ],
+        [
+          "Listas de reproducción",
+          "Crea y gestiona tus propias listas"
+        ],
+        [
+          "Marcadores y velocidad",
+          "Sigue donde lo dejaste y cambia la velocidad"
+        ],
+        [
+          "Temporizador de sueño",
+          "Duérmete con música, la reproducción se detiene sola"
+        ],
+        [
+          "Todos los formatos populares",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner de la app",
+      "a11yClose": "Cerrar banner de la app",
+      "a11yIcon": "Icono de la app"
+    },
+    "fi": {
+      "eyebrow": "Lataa <span class=\"hl\">ilmainen</span> sovelluksemme",
+      "appTitle": "YaPlayer",
+      "hook": "Offline-musiikkisoitin Yandex Disk -palveluun",
+      "storeSmall": "Lataa",
+      "free": "Ilmainen",
+      "trust": "Musiikkisi palvelusta Yandex Disk, missä ikinä oletkin",
+      "features": [
+        [
+          "Offline-tila",
+          "Lataa kappaleita ja kuuntele ilman nettiä"
+        ],
+        [
+          "Suoratoisto palvelusta Yandex Disk",
+          "Toista musiikkia suoraan pilvestä ilman synkronointia"
+        ],
+        [
+          "Äänen taajuuskorjain",
+          "Taajuuskorjain ja bassotehostin esiasetuksin"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Toista musiikkia televisiossa ja kaiuttimissa"
+        ],
+        [
+          "Soittolistat",
+          "Luo ja hallitse omia soittolistojasi"
+        ],
+        [
+          "Kirjanmerkit ja nopeus",
+          "Jatka siitä, mihin jäit, ja säädä nopeutta"
+        ],
+        [
+          "Uniajastin",
+          "Nukahda musiikkiin, toisto loppuu itsestään"
+        ],
+        [
+          "Kaikki suositut muodot",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Sovelluksen banneri",
+      "a11yClose": "Sulje sovelluksen banneri",
+      "a11yIcon": "Sovelluksen kuvake"
+    },
+    "fr": {
+      "eyebrow": "Téléchargez notre appli <span class=\"hl\">gratuite</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Lecteur de musique hors ligne pour Yandex Disk",
+      "storeSmall": "Télécharger dans l’",
+      "free": "Gratuit",
+      "trust": "Votre musique Yandex Disk, partout avec vous",
+      "features": [
+        [
+          "Mode hors ligne",
+          "Téléchargez des titres et écoutez sans Internet"
+        ],
+        [
+          "Streaming depuis Yandex Disk",
+          "Écoutez directement depuis le cloud, sans synchro"
+        ],
+        [
+          "Égaliseur audio",
+          "Égaliseur et amplificateur de basses avec préréglages"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Écoutez votre musique sur TV et enceintes"
+        ],
+        [
+          "Playlists audio",
+          "Créez et gérez vos propres playlists"
+        ],
+        [
+          "Signets et vitesse",
+          "Reprenez où vous en étiez, réglez la vitesse"
+        ],
+        [
+          "Minuteur de sommeil",
+          "Endormez-vous en musique, la lecture s'arrête seule"
+        ],
+        [
+          "Tous les formats populaires",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Bannière de l’app",
+      "a11yClose": "Fermer la bannière de l’app",
+      "a11yIcon": "Icône de l’app"
+    },
+    "gu": {
+      "eyebrow": "અમારી <span class=\"hl\">મફત</span> એપ ડાઉનલોડ કરો",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk માટે ઑફલાઇન મ્યુઝિક પ્લેયર",
+      "storeSmall": "ડાઉનલોડ કરો",
+      "free": "મફત",
+      "trust": "તમારું Yandex Disk સંગીત, તમે જ્યાં પણ જાઓ",
+      "features": [
+        [
+          "ઑફલાઇન મોડ",
+          "ગીતો ડાઉનલોડ કરો અને ઇન્ટરનેટ વિના સાંભળો"
+        ],
+        [
+          "Yandex Disk માંથી સ્ટ્રીમ કરો",
+          "સિંક વિના સીધા ક્લાઉડમાંથી સંગીત ચલાવો"
+        ],
+        [
+          "ઑડિયો ઇક્વલાઇઝર",
+          "પ્રીસેટ સાથે ઇક્વલાઇઝર અને બેસ બૂસ્ટર"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "તમારું સંગીત ટીવી અને સ્પીકર પર ચલાવો"
+        ],
+        [
+          "ઑડિયો પ્લેલિસ્ટ",
+          "તમારી પોતાની પ્લેલિસ્ટ બનાવો અને મેનેજ કરો"
+        ],
+        [
+          "બુકમાર્ક અને સ્પીડ",
+          "જ્યાં અટક્યા ત્યાંથી ચાલુ કરો, સ્પીડ બદલો"
+        ],
+        [
+          "સ્લીપ ટાઇમર",
+          "સંગીત સાથે સૂઈ જાઓ, પ્લેબેક આપમેળે બંધ થશે"
+        ],
+        [
+          "બધા લોકપ્રિય ફોર્મેટ",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "એપ બેનર",
+      "a11yClose": "એપ બેનર બંધ કરો",
+      "a11yIcon": "એપ આઇકન"
+    },
+    "he": {
+      "dir": "rtl",
+      "eyebrow": "הורידו את האפליקציה <span class=\"hl\">החינמית</span> שלנו",
+      "appTitle": "YaPlayer",
+      "hook": "נגן מוזיקה לא מקוון ל-Yandex Disk",
+      "storeSmall": "הורידו מ־",
+      "free": "חינם",
+      "trust": "המוזיקה שלך מ-Yandex Disk, בכל מקום",
+      "features": [
+        [
+          "מצב לא מקוון",
+          "הורידו שירים והאזינו ללא אינטרנט"
+        ],
+        [
+          "הזרמה מ-Yandex Disk",
+          "נגנו מוזיקה ישירות מהענן, ללא סנכרון"
+        ],
+        [
+          "אקולייזר אודיו",
+          "אקולייזר ומגביר בס עם הגדרות מוכנות"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "נגנו את המוזיקה בטלוויזיה וברמקולים"
+        ],
+        [
+          "רשימות השמעה",
+          "צרו ונהלו רשימות השמעה משלכם"
+        ],
+        [
+          "סימניות ומהירות",
+          "המשיכו מאיפה שעצרתם, שנו את המהירות"
+        ],
+        [
+          "טיימר שינה",
+          "הירדמו לצלילי מוזיקה, ההשמעה תיעצר לבד"
+        ],
+        [
+          "כל הפורמטים הפופולריים",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "באנר האפליקציה",
+      "a11yClose": "סגירת באנר האפליקציה",
+      "a11yIcon": "סמל האפליקציה"
+    },
+    "hi": {
+      "eyebrow": "हमारा <span class=\"hl\">मुफ़्त</span> ऐप डाउनलोड करें",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk के लिए ऑफ़लाइन म्यूज़िक प्लेयर",
+      "storeSmall": "डाउनलोड करें",
+      "free": "मुफ़्त",
+      "trust": "आपका Yandex Disk संगीत, आप जहाँ भी जाएँ",
+      "features": [
+        [
+          "ऑफ़लाइन मोड",
+          "गाने डाउनलोड करें और बिना इंटरनेट सुनें"
+        ],
+        [
+          "Yandex Disk से स्ट्रीम करें",
+          "बिना सिंक किए सीधे क्लाउड से संगीत चलाएँ"
+        ],
+        [
+          "ऑडियो इक्वलाइज़र",
+          "प्रीसेट के साथ इक्वलाइज़र और बेस बूस्टर"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "अपना संगीत टीवी और स्पीकर पर चलाएँ"
+        ],
+        [
+          "ऑडियो प्लेलिस्ट",
+          "अपनी खुद की प्लेलिस्ट बनाएँ और प्रबंधित करें"
+        ],
+        [
+          "बुकमार्क और स्पीड",
+          "जहाँ छोड़ा था वहीं से सुनें, स्पीड बदलें"
+        ],
+        [
+          "स्लीप टाइमर",
+          "संगीत सुनते हुए सो जाएँ, प्लेबैक खुद रुकेगा"
+        ],
+        [
+          "सभी लोकप्रिय फ़ॉर्मेट",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ऐप बैनर",
+      "a11yClose": "ऐप बैनर बंद करें",
+      "a11yIcon": "ऐप आइकन"
+    },
+    "hr": {
+      "eyebrow": "Preuzmite našu <span class=\"hl\">besplatnu</span> aplikaciju",
+      "appTitle": "YaPlayer",
+      "hook": "Izvanmrežni glazbeni player za Yandex Disk",
+      "storeSmall": "Preuzmite na",
+      "free": "Besplatno",
+      "trust": "Vaša glazba s usluge Yandex Disk, gdje god bili",
+      "features": [
+        [
+          "Izvanmrežni način",
+          "Preuzmite pjesme i slušajte bez interneta"
+        ],
+        [
+          "Streaming s usluge Yandex Disk",
+          "Slušajte glazbu izravno iz oblaka, bez sinkronizacije"
+        ],
+        [
+          "Audio ekvilizator",
+          "Ekvilizator i pojačalo basa s predlošcima"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reproducirajte glazbu na TV-u i zvučnicima"
+        ],
+        [
+          "Popisi za reprodukciju",
+          "Izradite i uređujte vlastite popise"
+        ],
+        [
+          "Oznake i brzina",
+          "Nastavite gdje ste stali, mijenjajte brzinu"
+        ],
+        [
+          "Mjerač vremena za spavanje",
+          "Zaspite uz glazbu, reprodukcija se sama zaustavi"
+        ],
+        [
+          "Svi popularni formati",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner aplikacije",
+      "a11yClose": "Zatvori banner aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "hu": {
+      "eyebrow": "Töltsd le <span class=\"hl\">ingyenes</span> alkalmazásunkat",
+      "appTitle": "YaPlayer",
+      "hook": "Offline zenelejátszó a Yandex Diskhez",
+      "storeSmall": "Töltsd le innen:",
+      "free": "Ingyenes",
+      "trust": "Zenéid a(z) Yandex Disk tárhelyről, bárhol jársz",
+      "features": [
+        [
+          "Offline mód",
+          "Tölts le dalokat, és hallgasd internet nélkül"
+        ],
+        [
+          "Streamelés: Yandex Disk",
+          "Zene közvetlenül a felhőből, szinkronizálás nélkül"
+        ],
+        [
+          "Hangszínszabályzó",
+          "Hangszínszabályzó és mélyhang-erősítő előbeállításokkal"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Játszd le zenéidet a tévén és a hangszórókon"
+        ],
+        [
+          "Lejátszási listák",
+          "Készíts és kezelj saját lejátszási listákat"
+        ],
+        [
+          "Könyvjelzők és sebesség",
+          "Folytasd, ahol abbahagytad, állítsd a sebességet"
+        ],
+        [
+          "Elalvási időzítő",
+          "Aludj el zenére, a lejátszás magától leáll"
+        ],
+        [
+          "Minden népszerű formátum",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Alkalmazásbanner",
+      "a11yClose": "Alkalmazásbanner bezárása",
+      "a11yIcon": "Alkalmazásikon"
+    },
+    "id": {
+      "eyebrow": "Unduh aplikasi <span class=\"hl\">gratis</span> kami",
+      "appTitle": "YaPlayer",
+      "hook": "Pemutar musik offline untuk Yandex Disk",
+      "storeSmall": "Unduh di",
+      "free": "Gratis",
+      "trust": "Musik Yandex Disk Anda, ke mana pun Anda pergi",
+      "features": [
+        [
+          "Mode offline",
+          "Unduh lagu dan dengarkan tanpa internet"
+        ],
+        [
+          "Streaming dari Yandex Disk",
+          "Putar musik langsung dari cloud, tanpa sinkronisasi"
+        ],
+        [
+          "Ekualizer audio",
+          "Ekualizer dan penguat bass dengan preset"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Putar musik Anda di TV dan speaker"
+        ],
+        [
+          "Daftar putar audio",
+          "Buat dan kelola daftar putar sendiri"
+        ],
+        [
+          "Penanda & kecepatan",
+          "Lanjutkan dari terakhir kali, ubah kecepatan"
+        ],
+        [
+          "Timer tidur",
+          "Tertidur diiringi musik, pemutaran berhenti sendiri"
+        ],
+        [
+          "Semua format populer",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner aplikasi",
+      "a11yClose": "Tutup banner aplikasi",
+      "a11yIcon": "Ikon aplikasi"
+    },
+    "it": {
+      "eyebrow": "Scarica la nostra app <span class=\"hl\">gratuita</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Lettore musicale offline per Yandex Disk",
+      "storeSmall": "Scarica su",
+      "free": "Gratis",
+      "trust": "La tua musica su Yandex Disk, ovunque tu vada",
+      "features": [
+        [
+          "Modalità offline",
+          "Scarica i brani e ascoltali senza Internet"
+        ],
+        [
+          "Streaming da Yandex Disk",
+          "Ascolta musica direttamente dal cloud, senza sync"
+        ],
+        [
+          "Equalizzatore audio",
+          "Equalizzatore ed esaltatore di bassi con preset"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Riproduci la tua musica su TV e altoparlanti"
+        ],
+        [
+          "Playlist audio",
+          "Crea e gestisci le tue playlist"
+        ],
+        [
+          "Segnalibri e velocità",
+          "Riprendi da dove eri rimasto, cambia velocità"
+        ],
+        [
+          "Timer di spegnimento",
+          "Addormentati con la musica, si ferma da sola"
+        ],
+        [
+          "Tutti i formati più diffusi",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner dell’app",
+      "a11yClose": "Chiudi il banner dell’app",
+      "a11yIcon": "Icona dell’app"
+    },
+    "ja": {
+      "eyebrow": "<span class=\"hl\">無料</span>アプリをダウンロード",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk用オフライン音楽プレーヤー",
+      "storeSmall": "ダウンロード：",
+      "free": "無料",
+      "trust": "Yandex Diskの音楽を、いつでもどこでも",
+      "features": [
+        [
+          "オフラインモード",
+          "曲をダウンロードしてネットなしで再生"
+        ],
+        [
+          "Yandex Diskからストリーミング",
+          "同期なしでクラウドから直接再生"
+        ],
+        [
+          "オーディオイコライザー",
+          "プリセット付きイコライザーと低音ブースター"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "テレビやスピーカーで音楽を再生"
+        ],
+        [
+          "オーディオプレイリスト",
+          "自分だけのプレイリストを作成・管理"
+        ],
+        [
+          "ブックマークと再生速度",
+          "続きから再生、速度も自由に変更"
+        ],
+        [
+          "スリープタイマー",
+          "音楽を聴きながら就寝、再生は自動停止"
+        ],
+        [
+          "主要フォーマットに対応",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "アプリバナー",
+      "a11yClose": "アプリバナーを閉じる",
+      "a11yIcon": "アプリアイコン"
+    },
+    "kn": {
+      "eyebrow": "ನಮ್ಮ <span class=\"hl\">ಉಚಿತ</span> ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk ಗಾಗಿ ಆಫ್‌ಲೈನ್ ಮ್ಯೂಸಿಕ್ ಪ್ಲೇಯರ್",
+      "storeSmall": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "free": "ಉಚಿತ",
+      "trust": "ನಿಮ್ಮ Yandex Disk ಸಂಗೀತ, ನೀವು ಎಲ್ಲಿದ್ದರೂ",
+      "features": [
+        [
+          "ಆಫ್‌ಲೈನ್ ಮೋಡ್",
+          "ಹಾಡುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಆಲಿಸಿ"
+        ],
+        [
+          "Yandex Disk ನಿಂದ ಸ್ಟ್ರೀಮ್ ಮಾಡಿ",
+          "ಸಿಂಕ್ ಇಲ್ಲದೆ ನೇರವಾಗಿ ಕ್ಲೌಡ್‌ನಿಂದ ಸಂಗೀತ ಪ್ಲೇ ಮಾಡಿ"
+        ],
+        [
+          "ಆಡಿಯೊ ಈಕ್ವಲೈಸರ್",
+          "ಪ್ರೀಸೆಟ್‌ಗಳೊಂದಿಗೆ ಈಕ್ವಲೈಸರ್ ಮತ್ತು ಬಾಸ್ ಬೂಸ್ಟರ್"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ನಿಮ್ಮ ಸಂಗೀತವನ್ನು ಟಿವಿ ಮತ್ತು ಸ್ಪೀಕರ್‌ಗಳಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ"
+        ],
+        [
+          "ಆಡಿಯೊ ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು",
+          "ನಿಮ್ಮದೇ ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳನ್ನು ರಚಿಸಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ"
+        ],
+        [
+          "ಬುಕ್‌ಮಾರ್ಕ್ ಮತ್ತು ವೇಗ",
+          "ನಿಲ್ಲಿಸಿದಲ್ಲಿಂದ ಮುಂದುವರಿಸಿ, ವೇಗ ಬದಲಿಸಿ"
+        ],
+        [
+          "ಸ್ಲೀಪ್ ಟೈಮರ್",
+          "ಸಂಗೀತದೊಂದಿಗೆ ನಿದ್ರಿಸಿ, ಪ್ಲೇಬ್ಯಾಕ್ ತಾನಾಗಿ ನಿಲ್ಲುತ್ತದೆ"
+        ],
+        [
+          "ಎಲ್ಲಾ ಜನಪ್ರಿಯ ಫಾರ್ಮ್ಯಾಟ್‌ಗಳು",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ಆ್ಯಪ್ ಬ್ಯಾನರ್",
+      "a11yClose": "ಆ್ಯಪ್ ಬ್ಯಾನರ್ ಮುಚ್ಚಿ",
+      "a11yIcon": "ಆ್ಯಪ್ ಐಕಾನ್"
+    },
+    "ko": {
+      "eyebrow": "<span class=\"hl\">무료</span> 앱을 다운로드하세요",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk용 오프라인 음악 플레이어",
+      "storeSmall": "다운로드:",
+      "free": "무료",
+      "trust": "Yandex Disk 음악을 어디서나 감상하세요",
+      "features": [
+        [
+          "오프라인 모드",
+          "노래를 다운로드해 인터넷 없이 감상"
+        ],
+        [
+          "Yandex Disk에서 스트리밍",
+          "동기화 없이 클라우드에서 바로 음악 재생"
+        ],
+        [
+          "오디오 이퀄라이저",
+          "프리셋이 포함된 이퀄라이저와 베이스 부스터"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "TV와 스피커로 음악 재생"
+        ],
+        [
+          "오디오 재생목록",
+          "나만의 재생목록 만들기 및 관리"
+        ],
+        [
+          "북마크 및 재생 속도",
+          "멈춘 곳부터 이어 듣고 속도도 조절"
+        ],
+        [
+          "수면 타이머",
+          "음악과 함께 잠들면 재생이 자동으로 멈춤"
+        ],
+        [
+          "모든 인기 포맷 지원",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "앱 배너",
+      "a11yClose": "앱 배너 닫기",
+      "a11yIcon": "앱 아이콘"
+    },
+    "ml": {
+      "eyebrow": "ഞങ്ങളുടെ <span class=\"hl\">സൗജന്യ</span> ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk-നായി ഓഫ്‌ലൈൻ മ്യൂസിക് പ്ലേയർ",
+      "storeSmall": "ഡൗൺലോഡ് ചെയ്യൂ",
+      "free": "സൗജന്യം",
+      "trust": "നിങ്ങളുടെ Yandex Disk സംഗീതം, എവിടെ പോയാലും",
+      "features": [
+        [
+          "ഓഫ്‌ലൈൻ മോഡ്",
+          "പാട്ടുകൾ ഡൗൺലോഡ് ചെയ്ത് ഇന്റർനെറ്റില്ലാതെ കേൾക്കൂ"
+        ],
+        [
+          "Yandex Disk-ൽ നിന്ന് സ്ട്രീം ചെയ്യൂ",
+          "സിങ്ക് ചെയ്യാതെ ക്ലൗഡിൽ നിന്ന് നേരിട്ട് സംഗീതം പ്ലേ ചെയ്യൂ"
+        ],
+        [
+          "ഓഡിയോ ഇക്വലൈസർ",
+          "പ്രീസെറ്റുകളുള്ള ഇക്വലൈസറും ബാസ് ബൂസ്റ്ററും"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "നിങ്ങളുടെ സംഗീതം ടിവിയിലും സ്പീക്കറുകളിലും പ്ലേ ചെയ്യൂ"
+        ],
+        [
+          "ഓഡിയോ പ്ലേലിസ്റ്റുകൾ",
+          "സ്വന്തം പ്ലേലിസ്റ്റുകൾ ഉണ്ടാക്കി നിയന്ത്രിക്കൂ"
+        ],
+        [
+          "ബുക്ക്‌മാർക്കും വേഗതയും",
+          "നിർത്തിയിടത്തുനിന്ന് തുടരൂ, വേഗത മാറ്റൂ"
+        ],
+        [
+          "സ്ലീപ്പ് ടൈമർ",
+          "സംഗീതം കേട്ട് ഉറങ്ങൂ, പ്ലേബാക്ക് സ്വയം നിൽക്കും"
+        ],
+        [
+          "എല്ലാ ജനപ്രിയ ഫോർമാറ്റുകളും",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ആപ്പ് ബാനർ",
+      "a11yClose": "ആപ്പ് ബാനർ അടയ്ക്കുക",
+      "a11yIcon": "ആപ്പ് ഐക്കൺ"
+    },
+    "mr": {
+      "eyebrow": "आमचे <span class=\"hl\">मोफत</span> अ‍ॅप डाउनलोड करा",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk साठी ऑफलाइन म्युझिक प्लेयर",
+      "storeSmall": "डाउनलोड करा",
+      "free": "मोफत",
+      "trust": "तुमचे Yandex Disk संगीत, तुम्ही जिथे जाल तिथे",
+      "features": [
+        [
+          "ऑफलाइन मोड",
+          "गाणी डाउनलोड करा आणि इंटरनेटशिवाय ऐका"
+        ],
+        [
+          "Yandex Disk वरून स्ट्रीम करा",
+          "सिंक न करता थेट क्लाउडवरून संगीत प्ले करा"
+        ],
+        [
+          "ऑडिओ इक्वलायझर",
+          "प्रीसेटसह इक्वलायझर आणि बास बूस्टर"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "तुमचे संगीत टीव्ही आणि स्पीकरवर प्ले करा"
+        ],
+        [
+          "ऑडिओ प्लेलिस्ट",
+          "स्वतःच्या प्लेलिस्ट तयार करा आणि व्यवस्थापित करा"
+        ],
+        [
+          "बुकमार्क आणि वेग",
+          "जिथे थांबलात तिथून पुढे ऐका, वेग बदला"
+        ],
+        [
+          "स्लीप टायमर",
+          "संगीत ऐकत झोपा, प्लेबॅक आपोआप थांबेल"
+        ],
+        [
+          "सर्व लोकप्रिय फॉरमॅट",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "अ‍ॅप बॅनर",
+      "a11yClose": "अ‍ॅप बॅनर बंद करा",
+      "a11yIcon": "अ‍ॅप आयकॉन"
+    },
+    "ms": {
+      "eyebrow": "Muat turun apl <span class=\"hl\">percuma</span> kami",
+      "appTitle": "YaPlayer",
+      "hook": "Pemain muzik luar talian untuk Yandex Disk",
+      "storeSmall": "Muat turun di",
+      "free": "Percuma",
+      "trust": "Muzik Yandex Disk anda, di mana sahaja anda pergi",
+      "features": [
+        [
+          "Mod luar talian",
+          "Muat turun lagu dan dengar tanpa Internet"
+        ],
+        [
+          "Strim dari Yandex Disk",
+          "Mainkan muzik terus dari awan, tanpa penyegerakan"
+        ],
+        [
+          "Penyama audio",
+          "Penyama dan penggalak bes dengan pratetap"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Mainkan muzik anda di TV dan pembesar suara"
+        ],
+        [
+          "Senarai main audio",
+          "Cipta dan urus senarai main anda sendiri"
+        ],
+        [
+          "Penanda buku & kelajuan",
+          "Sambung dari titik terakhir, ubah kelajuan"
+        ],
+        [
+          "Pemasa tidur",
+          "Tidur diiringi muzik, main balik berhenti sendiri"
+        ],
+        [
+          "Semua format popular",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Sepanduk apl",
+      "a11yClose": "Tutup sepanduk apl",
+      "a11yIcon": "Ikon apl"
+    },
+    "nb": {
+      "eyebrow": "Last ned vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "YaPlayer",
+      "hook": "Frakoblet musikkspiller for Yandex Disk",
+      "storeSmall": "Last ned på",
+      "free": "Gratis",
+      "trust": "Yandex Disk-musikken din, overalt hvor du er",
+      "features": [
+        [
+          "Frakoblet modus",
+          "Last ned sanger og lytt uten Internett"
+        ],
+        [
+          "Strøm fra Yandex Disk",
+          "Spill musikk rett fra skyen, uten synkronisering"
+        ],
+        [
+          "Lydequalizer",
+          "Equalizer og bassforsterker med forhåndsvalg"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Spill musikken din på TV og høyttalere"
+        ],
+        [
+          "Spillelister",
+          "Lag og administrer dine egne spillelister"
+        ],
+        [
+          "Bokmerker og hastighet",
+          "Fortsett der du slapp, juster hastigheten"
+        ],
+        [
+          "Sovetimer",
+          "Sovn inn til musikk – avspillingen stopper selv"
+        ],
+        [
+          "Alle populære formater",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Lukk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "nl": {
+      "eyebrow": "Download onze <span class=\"hl\">gratis</span> app",
+      "appTitle": "YaPlayer",
+      "hook": "Offline muziekspeler voor Yandex Disk",
+      "storeSmall": "Downloaden in de",
+      "free": "Gratis",
+      "trust": "Je muziek uit Yandex Disk, waar je ook bent",
+      "features": [
+        [
+          "Offlinemodus",
+          "Download nummers en luister zonder internet"
+        ],
+        [
+          "Stream vanuit Yandex Disk",
+          "Speel muziek direct uit de cloud, zonder synchroniseren"
+        ],
+        [
+          "Audio-equalizer",
+          "Equalizer en basversterker met presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Speel je muziek af op je tv en speakers"
+        ],
+        [
+          "Afspeellijsten",
+          "Maak en beheer je eigen afspeellijsten"
+        ],
+        [
+          "Bladwijzers & snelheid",
+          "Ga verder waar je was, pas de snelheid aan"
+        ],
+        [
+          "Slaaptimer",
+          "Val in slaap met muziek, afspelen stopt vanzelf"
+        ],
+        [
+          "Alle populaire formaten",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "App-banner sluiten",
+      "a11yIcon": "App-pictogram"
+    },
+    "or": {
+      "eyebrow": "ଆମର <span class=\"hl\">ମାଗଣା</span> ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk ପାଇଁ ଅଫଲାଇନ୍ ମ୍ୟୁଜିକ୍ ପ୍ଲେୟାର",
+      "storeSmall": "ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "free": "ମାଗଣା",
+      "trust": "ଆପଣଙ୍କ Yandex Disk ସଙ୍ଗୀତ, ଯେଉଁଠି ବି ଯାଆନ୍ତୁ",
+      "features": [
+        [
+          "ଅଫଲାଇନ୍ ମୋଡ୍",
+          "ଗୀତ ଡାଉନଲୋଡ୍ କରି ଇଣ୍ଟରନେଟ୍ ବିନା ଶୁଣନ୍ତୁ"
+        ],
+        [
+          "Yandex Disk ରୁ ଷ୍ଟ୍ରିମ୍ କରନ୍ତୁ",
+          "ସିଙ୍କ୍ ବିନା ସିଧା କ୍ଲାଉଡ୍‌ରୁ ସଙ୍ଗୀତ ଚଲାନ୍ତୁ"
+        ],
+        [
+          "ଅଡିଓ ଇକ୍ୱାଲାଇଜର",
+          "ପ୍ରିସେଟ୍ ସହ ଇକ୍ୱାଲାଇଜର ଓ ବେସ୍ ବୁଷ୍ଟର"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ଆପଣଙ୍କ ଟିଭି ଓ ସ୍ପିକରରେ ସଙ୍ଗୀତ ଚଲାନ୍ତୁ"
+        ],
+        [
+          "ଅଡିଓ ପ୍ଲେଲିଷ୍ଟ",
+          "ନିଜର ପ୍ଲେଲିଷ୍ଟ ତିଆରି ଓ ପରିଚାଳନା କରନ୍ତୁ"
+        ],
+        [
+          "ବୁକମାର୍କ ଓ ସ୍ପିଡ୍",
+          "ଯେଉଁଠି ଛାଡ଼ିଥିଲେ ସେଠାରୁ ଶୁଣନ୍ତୁ, ସ୍ପିଡ୍ ବଦଳାନ୍ତୁ"
+        ],
+        [
+          "ସ୍ଲିପ୍ ଟାଇମର",
+          "ସଙ୍ଗୀତ ଶୁଣି ଶୁଅନ୍ତୁ, ପ୍ଲେବ୍ୟାକ୍ ନିଜେ ବନ୍ଦ ହେବ"
+        ],
+        [
+          "ସମସ୍ତ ଲୋକପ୍ରିୟ ଫର୍ମାଟ୍",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ଆପ୍ ବ୍ୟାନର୍",
+      "a11yClose": "ଆପ୍ ବ୍ୟାନର୍ ବନ୍ଦ କରନ୍ତୁ",
+      "a11yIcon": "ଆପ୍ ଆଇକନ୍"
+    },
+    "pa": {
+      "eyebrow": "ਸਾਡੀ <span class=\"hl\">ਮੁਫ਼ਤ</span> ਐਪ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk ਲਈ ਆਫਲਾਈਨ ਮਿਊਜ਼ਿਕ ਪਲੇਅਰ",
+      "storeSmall": "ਡਾਊਨਲੋਡ ਕਰੋ",
+      "free": "ਮੁਫ਼ਤ",
+      "trust": "ਤੁਹਾਡਾ Yandex Disk ਸੰਗੀਤ, ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ ਜਾਓ",
+      "features": [
+        [
+          "ਆਫਲਾਈਨ ਮੋਡ",
+          "ਗਾਣੇ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਸੁਣੋ"
+        ],
+        [
+          "Yandex Disk ਤੋਂ ਸਟ੍ਰੀਮ ਕਰੋ",
+          "ਸਿੰਕ ਕੀਤੇ ਬਿਨਾਂ ਸਿੱਧਾ ਕਲਾਊਡ ਤੋਂ ਸੰਗੀਤ ਚਲਾਓ"
+        ],
+        [
+          "ਆਡੀਓ ਇਕੁਅਲਾਈਜ਼ਰ",
+          "ਪ੍ਰੀਸੈੱਟਾਂ ਨਾਲ ਇਕੁਅਲਾਈਜ਼ਰ ਅਤੇ ਬਾਸ ਬੂਸਟਰ"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ਆਪਣਾ ਸੰਗੀਤ ਟੀਵੀ ਅਤੇ ਸਪੀਕਰਾਂ 'ਤੇ ਚਲਾਓ"
+        ],
+        [
+          "ਆਡੀਓ ਪਲੇਲਿਸਟਾਂ",
+          "ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਬਣਾਓ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ"
+        ],
+        [
+          "ਬੁੱਕਮਾਰਕ ਅਤੇ ਸਪੀਡ",
+          "ਜਿੱਥੇ ਛੱਡਿਆ ਸੀ ਉੱਥੋਂ ਜਾਰੀ ਰੱਖੋ, ਸਪੀਡ ਬਦਲੋ"
+        ],
+        [
+          "ਸਲੀਪ ਟਾਈਮਰ",
+          "ਸੰਗੀਤ ਸੁਣਦੇ ਸੌਂ ਜਾਓ, ਪਲੇਬੈਕ ਆਪੇ ਰੁਕ ਜਾਵੇਗਾ"
+        ],
+        [
+          "ਸਾਰੇ ਪ੍ਰਸਿੱਧ ਫਾਰਮੈਟ",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ਐਪ ਬੈਨਰ",
+      "a11yClose": "ਐਪ ਬੈਨਰ ਬੰਦ ਕਰੋ",
+      "a11yIcon": "ਐਪ ਆਈਕਨ"
+    },
+    "pl": {
+      "eyebrow": "Pobierz naszą <span class=\"hl\">darmową</span> aplikację",
+      "appTitle": "YaPlayer",
+      "hook": "Odtwarzacz muzyki offline dla Yandex Disk",
+      "storeSmall": "Pobierz z",
+      "free": "Za darmo",
+      "trust": "Muzyka z chmury Yandex Disk zawsze przy Tobie",
+      "features": [
+        [
+          "Tryb offline",
+          "Pobieraj utwory i słuchaj bez internetu"
+        ],
+        [
+          "Streaming z chmury Yandex Disk",
+          "Odtwarzaj muzykę prosto z chmury, bez synchronizacji"
+        ],
+        [
+          "Korektor dźwięku",
+          "Korektor i wzmacniacz basów z presetami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Odtwarzaj muzykę na telewizorze i głośnikach"
+        ],
+        [
+          "Playlisty audio",
+          "Twórz własne playlisty i zarządzaj nimi"
+        ],
+        [
+          "Zakładki i prędkość",
+          "Wznawiaj od miejsca przerwania, zmieniaj tempo"
+        ],
+        [
+          "Wyłącznik czasowy",
+          "Zasypiaj przy muzyce, odtwarzanie samo się zatrzyma"
+        ],
+        [
+          "Wszystkie popularne formaty",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Baner aplikacji",
+      "a11yClose": "Zamknij baner aplikacji",
+      "a11yIcon": "Ikona aplikacji"
+    },
+    "pt": {
+      "eyebrow": "Baixe nosso app <span class=\"hl\">grátis</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Reprodutor de música offline para Yandex Disk",
+      "storeSmall": "Baixe na",
+      "free": "Grátis",
+      "trust": "Suas músicas do Yandex Disk, aonde você for",
+      "features": [
+        [
+          "Modo offline",
+          "Baixe músicas e ouça sem internet"
+        ],
+        [
+          "Streaming do Yandex Disk",
+          "Ouça música direto da nuvem, sem sincronizar"
+        ],
+        [
+          "Equalizador de áudio",
+          "Equalizador e reforço de graves com predefinições"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Ouça suas músicas na TV e em alto-falantes"
+        ],
+        [
+          "Playlists de áudio",
+          "Crie e gerencie suas próprias playlists"
+        ],
+        [
+          "Marcadores e velocidade",
+          "Continue de onde parou e ajuste a velocidade"
+        ],
+        [
+          "Timer de sono",
+          "Durma ouvindo música, a reprodução para sozinha"
+        ],
+        [
+          "Todos os formatos populares",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner do app",
+      "a11yClose": "Fechar banner do app",
+      "a11yIcon": "Ícone do app"
+    },
+    "ro": {
+      "eyebrow": "Descarcă aplicația noastră <span class=\"hl\">gratuită</span>",
+      "appTitle": "YaPlayer",
+      "hook": "Player de muzică offline pentru Yandex Disk",
+      "storeSmall": "Descarcă din",
+      "free": "Gratuit",
+      "trust": "Muzica ta din Yandex Disk, oriunde ai merge",
+      "features": [
+        [
+          "Mod offline",
+          "Descarcă melodii și ascultă fără internet"
+        ],
+        [
+          "Streaming din Yandex Disk",
+          "Redă muzică direct din cloud, fără sincronizare"
+        ],
+        [
+          "Egalizator audio",
+          "Egalizator și amplificator de bas cu presetări"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Redă muzica pe televizor și pe boxe"
+        ],
+        [
+          "Playlisturi audio",
+          "Creează și gestionează propriile playlisturi"
+        ],
+        [
+          "Marcaje și viteză",
+          "Continuă de unde ai rămas, schimbă viteza"
+        ],
+        [
+          "Temporizator de somn",
+          "Adormi pe muzică, redarea se oprește singură"
+        ],
+        [
+          "Toate formatele populare",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner aplicație",
+      "a11yClose": "Închide bannerul aplicației",
+      "a11yIcon": "Pictogramă aplicație"
+    },
+    "ru": {
+      "eyebrow": "Скачайте наше <span class=\"hl\">бесплатное</span> приложение",
+      "appTitle": "YaPlayer",
+      "hook": "Музыкальный офлайн-плеер для Yandex Disk",
+      "storeSmall": "Загрузите в",
+      "free": "Бесплатно",
+      "trust": "Ваша музыка из Yandex Disk всегда с вами",
+      "features": [
+        [
+          "Офлайн-режим",
+          "Скачивайте песни и слушайте без интернета"
+        ],
+        [
+          "Стриминг из Yandex Disk",
+          "Слушайте музыку прямо из облака, без синхронизации"
+        ],
+        [
+          "Аудиоэквалайзер",
+          "Эквалайзер и усилитель баса с пресетами"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Слушайте музыку на телевизоре и колонках"
+        ],
+        [
+          "Аудиоплейлисты",
+          "Создавайте свои плейлисты и управляйте ими"
+        ],
+        [
+          "Закладки и скорость",
+          "Продолжайте с того же места, меняйте скорость"
+        ],
+        [
+          "Таймер сна",
+          "Засыпайте под музыку — она выключится сама"
+        ],
+        [
+          "Все популярные форматы",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Баннер приложения",
+      "a11yClose": "Закрыть баннер приложения",
+      "a11yIcon": "Значок приложения"
+    },
+    "sk": {
+      "eyebrow": "Stiahnite si našu <span class=\"hl\">bezplatnú</span> aplikáciu",
+      "appTitle": "YaPlayer",
+      "hook": "Offline hudobný prehrávač pre Yandex Disk",
+      "storeSmall": "Stiahnuť z",
+      "free": "Zadarmo",
+      "trust": "Vaša hudba zo služby Yandex Disk, kdekoľvek ste",
+      "features": [
+        [
+          "Offline režim",
+          "Stiahnite si skladby a počúvajte bez internetu"
+        ],
+        [
+          "Streamujte zo služby Yandex Disk",
+          "Prehrávajte hudbu priamo z cloudu, bez synchronizácie"
+        ],
+        [
+          "Ekvalizér zvuku",
+          "Ekvalizér a zosilňovač basov s predvoľbami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Prehrávajte hudbu na televízore a reproduktoroch"
+        ],
+        [
+          "Playlisty",
+          "Vytvárajte a spravujte vlastné playlisty"
+        ],
+        [
+          "Záložky a rýchlosť",
+          "Pokračujte tam, kde ste skončili, meňte rýchlosť"
+        ],
+        [
+          "Časovač spánku",
+          "Zaspávajte pri hudbe, prehrávanie sa samo zastaví"
+        ],
+        [
+          "Všetky populárne formáty",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Banner aplikácie",
+      "a11yClose": "Zavrieť banner aplikácie",
+      "a11yIcon": "Ikona aplikácie"
+    },
+    "sl": {
+      "eyebrow": "Prenesite našo <span class=\"hl\">brezplačno</span> aplikacijo",
+      "appTitle": "YaPlayer",
+      "hook": "Predvajalnik glasbe brez povezave za Yandex Disk",
+      "storeSmall": "Prenesite v",
+      "free": "Brezplačno",
+      "trust": "Vaša glasba iz storitve Yandex Disk, kjerkoli ste",
+      "features": [
+        [
+          "Način brez povezave",
+          "Prenesite skladbe in poslušajte brez interneta"
+        ],
+        [
+          "Pretakanje iz storitve Yandex Disk",
+          "Glasba neposredno iz oblaka, brez sinhronizacije"
+        ],
+        [
+          "Zvočni izenačevalnik",
+          "Izenačevalnik in ojačevalnik basov s prednastavitvami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Predvajajte glasbo na televizorju in zvočnikih"
+        ],
+        [
+          "Seznami predvajanja",
+          "Ustvarjajte in urejajte lastne sezname predvajanja"
+        ],
+        [
+          "Zaznamki in hitrost",
+          "Nadaljujte, kjer ste končali, spremenite hitrost"
+        ],
+        [
+          "Časovnik za spanje",
+          "Zaspite ob glasbi, predvajanje se ustavi samo"
+        ],
+        [
+          "Vsi priljubljeni formati",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Pasica aplikacije",
+      "a11yClose": "Zapri pasico aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "sv": {
+      "eyebrow": "Ladda ner vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "YaPlayer",
+      "hook": "Offline-musikspelare för Yandex Disk",
+      "storeSmall": "Ladda ner på",
+      "free": "Gratis",
+      "trust": "Din musik i Yandex Disk, var du än är",
+      "features": [
+        [
+          "Offlineläge",
+          "Ladda ner låtar och lyssna utan internet"
+        ],
+        [
+          "Strömma från Yandex Disk",
+          "Spela musik direkt från molnet, utan synk"
+        ],
+        [
+          "Ljudequalizer",
+          "Equalizer och basförstärkare med förval"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Spela din musik på tv:n och högtalarna"
+        ],
+        [
+          "Spellistor",
+          "Skapa och hantera dina egna spellistor"
+        ],
+        [
+          "Bokmärken och hastighet",
+          "Fortsätt där du slutade, ändra hastigheten"
+        ],
+        [
+          "Insomningstimer",
+          "Somna till musik – uppspelningen stoppas själv"
+        ],
+        [
+          "Alla populära format",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Appbanner",
+      "a11yClose": "Stäng appbanner",
+      "a11yIcon": "Appikon"
+    },
+    "ta": {
+      "eyebrow": "எங்கள் <span class=\"hl\">இலவச</span> ஆப்பைப் பதிவிறக்குங்கள்",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk-க்கான ஆஃப்லைன் மியூசிக் பிளேயர்",
+      "storeSmall": "பதிவிறக்குங்கள்",
+      "free": "இலவசம்",
+      "trust": "Yandex Disk இசை, நீங்கள் செல்லும் இடமெல்லாம்",
+      "features": [
+        [
+          "ஆஃப்லைன் பயன்முறை",
+          "பாடல்களைப் பதிவிறக்கி இணையமின்றி கேளுங்கள்"
+        ],
+        [
+          "Yandex Disk மூலம் ஸ்ட்ரீம்",
+          "சின்க் இல்லாமல் கிளவுடிலிருந்து நேரடியாக இசை"
+        ],
+        [
+          "ஆடியோ ஈக்வலைசர்",
+          "ப்ரீசெட்களுடன் ஈக்வலைசர் மற்றும் பாஸ் பூஸ்டர்"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "உங்கள் இசையை டிவி மற்றும் ஸ்பீக்கர்களில் இயக்குங்கள்"
+        ],
+        [
+          "ஆடியோ பிளேலிஸ்ட்கள்",
+          "உங்கள் சொந்த பிளேலிஸ்ட்களை உருவாக்கி நிர்வகியுங்கள்"
+        ],
+        [
+          "புக்மார்க்குகள் & வேகம்",
+          "விட்ட இடத்திலிருந்து தொடருங்கள், வேகத்தை மாற்றுங்கள்"
+        ],
+        [
+          "ஸ்லீப் டைமர்",
+          "இசையுடன் தூங்குங்கள், பிளேபேக் தானாக நிற்கும்"
+        ],
+        [
+          "அனைத்து பிரபல வடிவங்கள்",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ஆப் பேனர்",
+      "a11yClose": "ஆப் பேனரை மூடு",
+      "a11yIcon": "ஆப் ஐகான்"
+    },
+    "te": {
+      "eyebrow": "మా <span class=\"hl\">ఉచిత</span> యాప్‌ను డౌన్‌లోడ్ చేయండి",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk కోసం ఆఫ్‌లైన్ మ్యూజిక్ ప్లేయర్",
+      "storeSmall": "డౌన్‌లోడ్ చేయండి",
+      "free": "ఉచితం",
+      "trust": "మీ Yandex Disk సంగీతం, మీరు ఎక్కడికి వెళ్లినా",
+      "features": [
+        [
+          "ఆఫ్‌లైన్ మోడ్",
+          "పాటలు డౌన్‌లోడ్ చేసి ఇంటర్నెట్ లేకుండా వినండి"
+        ],
+        [
+          "Yandex Disk నుండి స్ట్రీమ్",
+          "సింక్ లేకుండా నేరుగా క్లౌడ్ నుండి సంగీతం ప్లే చేయండి"
+        ],
+        [
+          "ఆడియో ఈక్వలైజర్",
+          "ప్రీసెట్‌లతో ఈక్వలైజర్ మరియు బాస్ బూస్టర్"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "మీ సంగీతాన్ని టీవీ, స్పీకర్లలో ప్లే చేయండి"
+        ],
+        [
+          "ఆడియో ప్లేలిస్ట్‌లు",
+          "మీ సొంత ప్లేలిస్ట్‌లను సృష్టించి నిర్వహించండి"
+        ],
+        [
+          "బుక్‌మార్క్‌లు & వేగం",
+          "ఆపిన చోట నుండి కొనసాగించండి, వేగం మార్చండి"
+        ],
+        [
+          "స్లీప్ టైమర్",
+          "సంగీతంతో నిద్రపోండి, ప్లేబ్యాక్ దానంతట అదే ఆగుతుంది"
+        ],
+        [
+          "అన్ని ప్రముఖ ఫార్మాట్‌లు",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "యాప్ బ్యానర్",
+      "a11yClose": "యాప్ బ్యానర్ మూసివేయండి",
+      "a11yIcon": "యాప్ ఐకాన్"
+    },
+    "th": {
+      "eyebrow": "ดาวน์โหลดแอป <span class=\"hl\">ฟรี</span> ของเรา",
+      "appTitle": "YaPlayer",
+      "hook": "เครื่องเล่นเพลงออฟไลน์สำหรับ Yandex Disk",
+      "storeSmall": "ดาวน์โหลดบน",
+      "free": "ฟรี",
+      "trust": "เพลงใน Yandex Disk ของคุณ ฟังได้ทุกที่",
+      "features": [
+        [
+          "โหมดออฟไลน์",
+          "ดาวน์โหลดเพลงและฟังได้โดยไม่ต้องใช้อินเทอร์เน็ต"
+        ],
+        [
+          "สตรีมจาก Yandex Disk",
+          "เล่นเพลงจากคลาวด์โดยตรง ไม่ต้องซิงค์"
+        ],
+        [
+          "อีควอไลเซอร์เสียง",
+          "อีควอไลเซอร์และตัวเพิ่มเบสพร้อมพรีเซ็ต"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "เล่นเพลงของคุณบนทีวีและลำโพง"
+        ],
+        [
+          "เพลย์ลิสต์เสียง",
+          "สร้างและจัดการเพลย์ลิสต์ของคุณเอง"
+        ],
+        [
+          "บุ๊กมาร์กและความเร็ว",
+          "เล่นต่อจากจุดเดิม และปรับความเร็วได้"
+        ],
+        [
+          "ตั้งเวลาปิด",
+          "หลับไปกับเสียงเพลง แล้วเพลงจะหยุดเอง"
+        ],
+        [
+          "รองรับทุกรูปแบบยอดนิยม",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "แบนเนอร์แอป",
+      "a11yClose": "ปิดแบนเนอร์แอป",
+      "a11yIcon": "ไอคอนแอป"
+    },
+    "tr": {
+      "eyebrow": "<span class=\"hl\">Ücretsiz</span> uygulamamızı indirin",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk için çevrimdışı müzik çalar",
+      "storeSmall": "Şuradan indirin:",
+      "free": "Ücretsiz",
+      "trust": "Yandex Disk müzikleriniz her yerde yanınızda",
+      "features": [
+        [
+          "Çevrimdışı mod",
+          "Şarkıları indirin, internetsiz dinleyin"
+        ],
+        [
+          "Yandex Disk ile akış",
+          "Müziği doğrudan buluttan çalın, eşitleme yok"
+        ],
+        [
+          "Ses ekolayzırı",
+          "Hazır ayarlı ekolayzır ve bas yükseltici"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Müziğinizi TV'de ve hoparlörlerde çalın"
+        ],
+        [
+          "Çalma listeleri",
+          "Kendi çalma listelerinizi oluşturun ve yönetin"
+        ],
+        [
+          "Yer imleri ve hız",
+          "Kaldığınız yerden devam edin, hızı değiştirin"
+        ],
+        [
+          "Uyku zamanlayıcısı",
+          "Müzikle uyuyun, çalma kendiliğinden durur"
+        ],
+        [
+          "Tüm popüler formatlar",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Uygulama afişi",
+      "a11yClose": "Uygulama afişini kapat",
+      "a11yIcon": "Uygulama simgesi"
+    },
+    "uk": {
+      "eyebrow": "Завантажте наш <span class=\"hl\">безкоштовний</span> застосунок",
+      "appTitle": "YaPlayer",
+      "hook": "Офлайн-плеєр музики для Yandex Disk",
+      "storeSmall": "Завантажте в",
+      "free": "Безкоштовно",
+      "trust": "Ваша музика з Yandex Disk — завжди з вами",
+      "features": [
+        [
+          "Офлайн-режим",
+          "Завантажуйте пісні й слухайте без інтернету"
+        ],
+        [
+          "Слухайте з Yandex Disk",
+          "Музика прямо з хмари, без синхронізації"
+        ],
+        [
+          "Аудіоеквалайзер",
+          "Еквалайзер і підсилювач басів із пресетами"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Вмикайте музику на телевізорі та колонках"
+        ],
+        [
+          "Аудіоплейлисти",
+          "Створюйте власні плейлисти й керуйте ними"
+        ],
+        [
+          "Закладки та швидкість",
+          "Продовжуйте з того ж місця, змінюйте швидкість"
+        ],
+        [
+          "Таймер сну",
+          "Засинайте під музику — вона вимкнеться сама"
+        ],
+        [
+          "Усі популярні формати",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Банер застосунку",
+      "a11yClose": "Закрити банер застосунку",
+      "a11yIcon": "Значок застосунку"
+    },
+    "ur": {
+      "dir": "rtl",
+      "eyebrow": "ہماری <span class=\"hl\">مفت</span> ایپ ڈاؤن لوڈ کریں",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk کے لیے آف لائن میوزک پلیئر",
+      "storeSmall": "ڈاؤن لوڈ کریں",
+      "free": "مفت",
+      "trust": "آپ کی Yandex Disk موسیقی، جہاں بھی جائیں",
+      "features": [
+        [
+          "آف لائن موڈ",
+          "گانے ڈاؤن لوڈ کریں اور انٹرنیٹ کے بغیر سنیں"
+        ],
+        [
+          "Yandex Disk سے اسٹریم کریں",
+          "سنک کے بغیر سیدھے کلاؤڈ سے موسیقی چلائیں"
+        ],
+        [
+          "آڈیو ایکوالائزر",
+          "پری سیٹس کے ساتھ ایکوالائزر اور بیس بوسٹر"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "اپنی موسیقی TV اور اسپیکرز پر چلائیں"
+        ],
+        [
+          "آڈیو پلے لسٹس",
+          "اپنی پلے لسٹس بنائیں اور ان کا نظم کریں"
+        ],
+        [
+          "بک مارکس اور رفتار",
+          "جہاں چھوڑا تھا وہیں سے جاری رکھیں، رفتار بدلیں"
+        ],
+        [
+          "سلیپ ٹائمر",
+          "موسیقی سنتے سو جائیں، پلے بیک خود رک جائے گا"
+        ],
+        [
+          "تمام مقبول فارمیٹس",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "ایپ بینر",
+      "a11yClose": "ایپ بینر بند کریں",
+      "a11yIcon": "ایپ آئیکن"
+    },
+    "vi": {
+      "eyebrow": "Tải ứng dụng <span class=\"hl\">miễn phí</span> của chúng tôi",
+      "appTitle": "YaPlayer",
+      "hook": "Trình phát nhạc ngoại tuyến cho Yandex Disk",
+      "storeSmall": "Tải xuống trên",
+      "free": "Miễn phí",
+      "trust": "Nhạc trên Yandex Disk theo bạn mọi nơi",
+      "features": [
+        [
+          "Chế độ ngoại tuyến",
+          "Tải bài hát và nghe không cần Internet"
+        ],
+        [
+          "Phát trực tuyến từ Yandex Disk",
+          "Phát nhạc ngay từ đám mây, không cần đồng bộ"
+        ],
+        [
+          "Bộ chỉnh âm",
+          "Bộ chỉnh âm và tăng cường bass với cài đặt sẵn"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Phát nhạc trên TV và loa của bạn"
+        ],
+        [
+          "Danh sách phát",
+          "Tạo và quản lý danh sách phát của riêng bạn"
+        ],
+        [
+          "Dấu trang & tốc độ",
+          "Nghe tiếp từ chỗ đã dừng, đổi tốc độ phát"
+        ],
+        [
+          "Hẹn giờ ngủ",
+          "Chìm vào giấc ngủ với nhạc, tự động dừng phát"
+        ],
+        [
+          "Mọi định dạng phổ biến",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "Biểu ngữ ứng dụng",
+      "a11yClose": "Đóng biểu ngữ ứng dụng",
+      "a11yIcon": "Biểu tượng ứng dụng"
+    },
+    "zh-Hans": {
+      "eyebrow": "下载我们的<span class=\"hl\">免费</span>应用",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk 离线音乐播放器",
+      "storeSmall": "下载于",
+      "free": "免费",
+      "trust": "Yandex Disk 中的音乐，随时随地畅听",
+      "features": [
+        [
+          "离线模式",
+          "下载歌曲，无网络也能听"
+        ],
+        [
+          "从 Yandex Disk 串流播放",
+          "直接从云端播放音乐，无需同步"
+        ],
+        [
+          "音频均衡器",
+          "均衡器和低音增强，内置预设"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "在电视和音箱上播放你的音乐"
+        ],
+        [
+          "音频播放列表",
+          "创建并管理你自己的播放列表"
+        ],
+        [
+          "书签与倍速",
+          "从上次位置继续，自由调节播放速度"
+        ],
+        [
+          "睡眠定时器",
+          "伴着音乐入睡，播放会自动停止"
+        ],
+        [
+          "支持所有常用格式",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "应用横幅",
+      "a11yClose": "关闭应用横幅",
+      "a11yIcon": "应用图标"
+    },
+    "zh-Hant": {
+      "eyebrow": "下載我們的<span class=\"hl\">免費</span>應用程式",
+      "appTitle": "YaPlayer",
+      "hook": "Yandex Disk 離線音樂播放器",
+      "storeSmall": "下載於",
+      "free": "免費",
+      "trust": "Yandex Disk 裡的音樂，隨時隨地暢聽",
+      "features": [
+        [
+          "離線模式",
+          "下載歌曲，沒有網路也能聽"
+        ],
+        [
+          "從 Yandex Disk 串流播放",
+          "直接從雲端播放音樂，無需同步"
+        ],
+        [
+          "音訊等化器",
+          "等化器與低音增強，內建預設"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "在電視和喇叭上播放你的音樂"
+        ],
+        [
+          "音訊播放清單",
+          "建立並管理你自己的播放清單"
+        ],
+        [
+          "書籤與播放速度",
+          "從上次位置繼續，自由調整速度"
+        ],
+        [
+          "睡眠計時器",
+          "伴著音樂入睡，播放會自動停止"
+        ],
+        [
+          "支援所有常見格式",
+          "MP3, FLAC, AAC, M4A, WAV, AIFF, M4R"
+        ]
+      ],
+      "a11yTitle": "應用程式橫幅",
+      "a11yClose": "關閉應用程式橫幅",
+      "a11yIcon": "應用程式圖示"
+    }
+  }
+}

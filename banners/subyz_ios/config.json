@@ -1,0 +1,2000 @@
+{
+  "id": 8,
+  "version": 1,
+  "appId": "6782636309",
+  "scheme": "jmobbisubyz",
+  "bundleID": "com.jmobbi.vocyx",
+  "storeUrl": "https://apps.apple.com/app/id6782636309",
+  "webSiteURL": "https://subyz.com",
+  "clickUrl": "action://click",
+  "closeUrl": "action://close",
+  "imageUrl": "action://image",
+  "indexPath": "index.html",
+  "iconPath": "resources/appicon.jpg",
+  "defaultLang": "en",
+  "languages": {
+    "ar": {
+      "dir": "rtl",
+      "eyebrow": "حمّل تطبيقنا <span class=\"hl\">المجاني</span>",
+      "appTitle": "Subyz",
+      "hook": "تعلّم الإسبانية والإنجليزية بالقصص",
+      "storeSmall": "حمّله من",
+      "free": "مجاني",
+      "trust": "ابدأ مجانًا كضيف دون تسجيل",
+      "features": [
+        [
+          "قصص جديدة كل يوم",
+          "قصص صوتية قصيرة بدءًا من المستوى A1"
+        ],
+        [
+          "اضغط للترجمة",
+          "ترجم أي كلمة أو جملة بضغطة واحدة"
+        ],
+        [
+          "أكثر من 100 قائمة كلمات",
+          "قوائم جاهزة حسب مستوى CEFR والموضوع"
+        ],
+        [
+          "تعلّم بالاستماع",
+          "استمع إلى قوائم الكلمات أثناء المشي أو التنقل"
+        ],
+        [
+          "تدريب ممتع",
+          "بطاقات تعليمية ومطابقة واختبارات وتهجئة"
+        ],
+        [
+          "الأخبار ونصوصك الخاصة",
+          "اقرأ الأخبار أو الصق أي نص أو رابط"
+        ],
+        [
+          "تذكيرات المراجعة",
+          "الكلمات التي تخطئ فيها تعود أسرع"
+        ],
+        [
+          "تابع تقدّمك",
+          "أيام النشاط ودقائق الاستماع والكلمات المحفوظة"
+        ]
+      ],
+      "a11yTitle": "لافتة التطبيق",
+      "a11yClose": "إغلاق لافتة التطبيق",
+      "a11yIcon": "أيقونة التطبيق"
+    },
+    "bn": {
+      "eyebrow": "আমাদের <span class=\"hl\">ফ্রি</span> অ্যাপ ডাউনলোড করুন",
+      "appTitle": "Subyz",
+      "hook": "গল্পের মাধ্যমে স্প্যানিশ ও ইংরেজি শিখুন",
+      "storeSmall": "ডাউনলোড করুন",
+      "free": "ফ্রি",
+      "trust": "সাইন-আপ ছাড়াই অতিথি হিসেবে বিনামূল্যে শুরু করুন",
+      "features": [
+        [
+          "প্রতিদিন নতুন গল্প",
+          "A1 স্তর থেকে ছোট ছোট অডিও গল্প"
+        ],
+        [
+          "ট্যাপ করে অনুবাদ",
+          "এক ট্যাপে যেকোনো শব্দ বা বাক্য অনুবাদ করুন"
+        ],
+        [
+          "১০০+ শব্দতালিকা",
+          "CEFR স্তর ও বিষয় অনুযায়ী তৈরি তালিকা"
+        ],
+        [
+          "শুনে শুনে শিখুন",
+          "হাঁটার সময় বা যাতায়াতে শব্দতালিকা শুনুন"
+        ],
+        [
+          "মজার অনুশীলন",
+          "ফ্ল্যাশকার্ড, মিলানো, কুইজ ও বানান"
+        ],
+        [
+          "খবর ও নিজের লেখা",
+          "খবর পড়ুন বা যেকোনো লেখা বা লিংক পেস্ট করুন"
+        ],
+        [
+          "রিভিউ রিমাইন্ডার",
+          "যে শব্দে ভুল হয়, সেগুলো দ্রুত ফিরে আসে"
+        ],
+        [
+          "আপনার অগ্রগতি দেখুন",
+          "সক্রিয় দিন, শোনার মিনিট, সংরক্ষিত শব্দ"
+        ]
+      ],
+      "a11yTitle": "অ্যাপ ব্যানার",
+      "a11yClose": "অ্যাপ ব্যানার বন্ধ করুন",
+      "a11yIcon": "অ্যাপ আইকন"
+    },
+    "ca": {
+      "eyebrow": "Baixa la nostra app <span class=\"hl\">gratuïta</span>",
+      "appTitle": "Subyz",
+      "hook": "Aprèn espanyol i anglès amb històries",
+      "storeSmall": "Baixa-la a l’",
+      "free": "Gratis",
+      "trust": "Comença gratis com a convidat, sense registre",
+      "features": [
+        [
+          "Històries noves cada dia",
+          "Històries breus en àudio des del nivell A1"
+        ],
+        [
+          "Toca per traduir",
+          "Tradueix qualsevol paraula o frase amb un toc"
+        ],
+        [
+          "Més de 100 llistes de paraules",
+          "Llistes fetes per nivell CEFR i tema"
+        ],
+        [
+          "Aprèn escoltant",
+          "Escolta les llistes passejant o en el trajecte"
+        ],
+        [
+          "Pràctica divertida",
+          "Targetes, aparellar, qüestionaris i ortografia"
+        ],
+        [
+          "Notícies i textos propis",
+          "Llegeix notícies o enganxa qualsevol text o enllaç"
+        ],
+        [
+          "Recordatoris de repàs",
+          "Les paraules que falles tornen abans"
+        ],
+        [
+          "Segueix el teu progrés",
+          "Dies actius, minuts escoltats, paraules desades"
+        ]
+      ],
+      "a11yTitle": "Bàner de l’app",
+      "a11yClose": "Tanca el bàner de l’app",
+      "a11yIcon": "Icona de l’app"
+    },
+    "cs": {
+      "eyebrow": "Stáhněte si naši <span class=\"hl\">bezplatnou</span> aplikaci",
+      "appTitle": "Subyz",
+      "hook": "Učte se španělsky a anglicky z příběhů",
+      "storeSmall": "Stáhnout na",
+      "free": "Zdarma",
+      "trust": "Začněte zdarma jako host, bez registrace",
+      "features": [
+        [
+          "Nové příběhy každý den",
+          "Krátké audio příběhy od úrovně A1"
+        ],
+        [
+          "Klepnutím přeložíte",
+          "Přeložte slovo či větu jedním klepnutím"
+        ],
+        [
+          "100+ seznamů slovíček",
+          "Hotové seznamy podle úrovně CEFR a témat"
+        ],
+        [
+          "Učte se poslechem",
+          "Poslouchejte slovíčka na procházce či cestou"
+        ],
+        [
+          "Zábavné procvičování",
+          "Kartičky, přiřazování, kvízy a pravopis"
+        ],
+        [
+          "Zprávy a vlastní texty",
+          "Čtěte zprávy nebo vložte jakýkoli text či odkaz"
+        ],
+        [
+          "Připomínky opakování",
+          "Slova, která neznáte, se vrátí dřív"
+        ],
+        [
+          "Sledujte svůj pokrok",
+          "Aktivní dny, minuty poslechu, uložená slova"
+        ]
+      ],
+      "a11yTitle": "Banner aplikace",
+      "a11yClose": "Zavřít banner aplikace",
+      "a11yIcon": "Ikona aplikace"
+    },
+    "da": {
+      "eyebrow": "Download vores <span class=\"hl\">gratis</span> app",
+      "appTitle": "Subyz",
+      "hook": "Lær spansk og engelsk med historier",
+      "storeSmall": "Hent i",
+      "free": "Gratis",
+      "trust": "Start gratis som gæst – uden tilmelding",
+      "features": [
+        [
+          "Nye historier hver dag",
+          "Korte lydhistorier fra niveau A1 og op"
+        ],
+        [
+          "Tryk for at oversætte",
+          "Oversæt ethvert ord eller sætning med ét tryk"
+        ],
+        [
+          "100+ ordlister",
+          "Færdige lister efter CEFR-niveau og emne"
+        ],
+        [
+          "Lær ved at lytte",
+          "Afspil ordlister som lyd på gåture eller på vej"
+        ],
+        [
+          "Sjov træning",
+          "Flashcards, match, quizzer og stavning"
+        ],
+        [
+          "Nyheder og egne tekster",
+          "Læs nyheder, eller indsæt tekst eller et link"
+        ],
+        [
+          "Påmindelser om repetition",
+          "Ord, du glemmer, kommer hurtigere igen"
+        ],
+        [
+          "Følg dine fremskridt",
+          "Aktive dage, lyttede minutter, gemte ord"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Luk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "de": {
+      "eyebrow": "Lade unsere <span class=\"hl\">kostenlose</span> App",
+      "appTitle": "Subyz",
+      "hook": "Spanisch & Englisch mit Geschichten lernen",
+      "storeSmall": "Laden im",
+      "free": "Gratis",
+      "trust": "Kostenlos als Gast starten, ohne Anmeldung",
+      "features": [
+        [
+          "Jeden Tag neue Geschichten",
+          "Kurze Audio-Geschichten ab Niveau A1"
+        ],
+        [
+          "Tippen zum Übersetzen",
+          "Jedes Wort oder jeden Satz mit einem Tipp übersetzen"
+        ],
+        [
+          "100+ Wortlisten",
+          "Fertige Listen nach CEFR-Niveau und Thema"
+        ],
+        [
+          "Lernen durch Zuhören",
+          "Wortlisten als Audio beim Spazieren oder Pendeln"
+        ],
+        [
+          "Üben mit Spaß",
+          "Karteikarten, Zuordnen, Quiz und Rechtschreibung"
+        ],
+        [
+          "News & eigene Texte",
+          "Nachrichten lesen oder Text bzw. Link einfügen"
+        ],
+        [
+          "Wiederholungs-Erinnerungen",
+          "Vergessene Wörter kommen früher wieder"
+        ],
+        [
+          "Fortschritt verfolgen",
+          "Aktive Tage, gehörte Minuten, gespeicherte Wörter"
+        ]
+      ],
+      "a11yTitle": "App-Banner",
+      "a11yClose": "App-Banner schließen",
+      "a11yIcon": "App-Symbol"
+    },
+    "el": {
+      "eyebrow": "Κατεβάστε τη <span class=\"hl\">δωρεάν</span> εφαρμογή μας",
+      "appTitle": "Subyz",
+      "hook": "Μάθετε ισπανικά & αγγλικά με ιστορίες",
+      "storeSmall": "Κατεβάστε το από το",
+      "free": "Δωρεάν",
+      "trust": "Ξεκινήστε δωρεάν ως επισκέπτης, χωρίς εγγραφή",
+      "features": [
+        [
+          "Νέες ιστορίες κάθε μέρα",
+          "Σύντομες ηχητικές ιστορίες από το επίπεδο A1"
+        ],
+        [
+          "Πατήστε για μετάφραση",
+          "Μεταφράστε κάθε λέξη ή πρόταση με ένα πάτημα"
+        ],
+        [
+          "100+ λίστες λέξεων",
+          "Έτοιμες λίστες ανά επίπεδο CEFR και θέμα"
+        ],
+        [
+          "Μάθετε ακούγοντας",
+          "Ακούστε λίστες λέξεων σε βόλτες ή στη διαδρομή"
+        ],
+        [
+          "Διασκεδαστική εξάσκηση",
+          "Κάρτες, αντιστοίχιση, κουίζ και ορθογραφία"
+        ],
+        [
+          "Ειδήσεις & δικά σας κείμενα",
+          "Διαβάστε ειδήσεις ή επικολλήστε κείμενο ή σύνδεσμο"
+        ],
+        [
+          "Υπενθυμίσεις επανάληψης",
+          "Οι λέξεις που ξεχνάτε επιστρέφουν νωρίτερα"
+        ],
+        [
+          "Παρακολουθήστε την πρόοδό σας",
+          "Ενεργές μέρες, λεπτά ακρόασης, αποθηκευμένες λέξεις"
+        ]
+      ],
+      "a11yTitle": "Μπάνερ εφαρμογής",
+      "a11yClose": "Κλείσιμο μπάνερ εφαρμογής",
+      "a11yIcon": "Εικονίδιο εφαρμογής"
+    },
+    "en": {
+      "eyebrow": "Download our <span class=\"hl\">Free</span> App",
+      "appTitle": "Subyz",
+      "hook": "Learn Spanish & English with stories",
+      "storeSmall": "Download on the",
+      "free": "Free",
+      "trust": "Start free as a guest, no sign-up needed",
+      "features": [
+        [
+          "New stories every day",
+          "Short audio stories from level A1 and up"
+        ],
+        [
+          "Tap to translate",
+          "Translate any word or sentence with one tap"
+        ],
+        [
+          "100+ word lists",
+          "Ready-made lists by CEFR level and topic"
+        ],
+        [
+          "Learn by listening",
+          "Play word lists as audio on walks or the commute"
+        ],
+        [
+          "Fun practice",
+          "Flashcards, matching, quizzes and spelling"
+        ],
+        [
+          "News & your own texts",
+          "Read the news or paste any text or link"
+        ],
+        [
+          "Review reminders",
+          "Words you miss come back sooner"
+        ],
+        [
+          "Track your progress",
+          "Active days, minutes listened, words saved"
+        ]
+      ],
+      "a11yTitle": "App banner",
+      "a11yClose": "Close app banner",
+      "a11yIcon": "App icon"
+    },
+    "es": {
+      "eyebrow": "Descarga nuestra app <span class=\"hl\">gratis</span>",
+      "appTitle": "Subyz",
+      "hook": "Aprende español e inglés con historias",
+      "storeSmall": "Descárgala en el",
+      "free": "Gratis",
+      "trust": "Empieza gratis como invitado, sin registro",
+      "features": [
+        [
+          "Nuevas historias cada día",
+          "Historias breves en audio desde el nivel A1"
+        ],
+        [
+          "Toca para traducir",
+          "Traduce cualquier palabra o frase con un toque"
+        ],
+        [
+          "Más de 100 listas de palabras",
+          "Listas preparadas por nivel CEFR y tema"
+        ],
+        [
+          "Aprende escuchando",
+          "Escucha tus listas al pasear o en el trayecto"
+        ],
+        [
+          "Práctica divertida",
+          "Tarjetas, emparejar, cuestionarios y ortografía"
+        ],
+        [
+          "Noticias y tus propios textos",
+          "Lee noticias o pega cualquier texto o enlace"
+        ],
+        [
+          "Recordatorios de repaso",
+          "Las palabras que fallas vuelven antes"
+        ],
+        [
+          "Sigue tu progreso",
+          "Días activos, minutos escuchados, palabras guardadas"
+        ]
+      ],
+      "a11yTitle": "Banner de la app",
+      "a11yClose": "Cerrar banner de la app",
+      "a11yIcon": "Icono de la app"
+    },
+    "fi": {
+      "eyebrow": "Lataa <span class=\"hl\">ilmainen</span> sovelluksemme",
+      "appTitle": "Subyz",
+      "hook": "Opi espanjaa ja englantia tarinoiden avulla",
+      "storeSmall": "Lataa",
+      "free": "Ilmainen",
+      "trust": "Aloita ilmaiseksi vieraana, ei rekisteröitymistä",
+      "features": [
+        [
+          "Uusia tarinoita joka päivä",
+          "Lyhyitä äänitarinoita tasolta A1 alkaen"
+        ],
+        [
+          "Käännä napauttamalla",
+          "Käännä mikä tahansa sana tai lause yhdellä napautuksella"
+        ],
+        [
+          "Yli 100 sanalistaa",
+          "Valmiit listat CEFR-tason ja aiheen mukaan"
+        ],
+        [
+          "Opi kuuntelemalla",
+          "Kuuntele sanalistoja kävelyllä tai työmatkalla"
+        ],
+        [
+          "Hauskaa harjoittelua",
+          "Muistikortit, yhdistely, visat ja oikeinkirjoitus"
+        ],
+        [
+          "Uutiset ja omat tekstit",
+          "Lue uutisia tai liitä mikä tahansa teksti tai linkki"
+        ],
+        [
+          "Kertausmuistutukset",
+          "Unohtuneet sanat palaavat nopeammin"
+        ],
+        [
+          "Seuraa edistymistäsi",
+          "Aktiiviset päivät, kuunnellut minuutit, tallennetut sanat"
+        ]
+      ],
+      "a11yTitle": "Sovelluksen banneri",
+      "a11yClose": "Sulje sovelluksen banneri",
+      "a11yIcon": "Sovelluksen kuvake"
+    },
+    "fr": {
+      "eyebrow": "Téléchargez notre appli <span class=\"hl\">gratuite</span>",
+      "appTitle": "Subyz",
+      "hook": "Apprenez l'espagnol et l'anglais en histoires",
+      "storeSmall": "Télécharger dans l’",
+      "free": "Gratuit",
+      "trust": "Commencez gratuitement en invité, sans inscription",
+      "features": [
+        [
+          "De nouvelles histoires chaque jour",
+          "Courtes histoires audio dès le niveau A1"
+        ],
+        [
+          "Touchez pour traduire",
+          "Traduisez un mot ou une phrase d'un simple toucher"
+        ],
+        [
+          "Plus de 100 listes de mots",
+          "Listes prêtes par niveau CEFR et par thème"
+        ],
+        [
+          "Apprenez en écoutant",
+          "Écoutez vos listes en balade ou dans les transports"
+        ],
+        [
+          "Exercices ludiques",
+          "Cartes mémoire, associations, quiz et orthographe"
+        ],
+        [
+          "Actus et vos propres textes",
+          "Lisez l'actu ou collez un texte ou un lien"
+        ],
+        [
+          "Rappels de révision",
+          "Les mots oubliés reviennent plus vite"
+        ],
+        [
+          "Suivez vos progrès",
+          "Jours actifs, minutes d'écoute, mots enregistrés"
+        ]
+      ],
+      "a11yTitle": "Bannière de l’app",
+      "a11yClose": "Fermer la bannière de l’app",
+      "a11yIcon": "Icône de l’app"
+    },
+    "gu": {
+      "eyebrow": "અમારી <span class=\"hl\">મફત</span> એપ ડાઉનલોડ કરો",
+      "appTitle": "Subyz",
+      "hook": "વાર્તાઓ સાથે સ્પેનિશ અને અંગ્રેજી શીખો",
+      "storeSmall": "ડાઉનલોડ કરો",
+      "free": "મફત",
+      "trust": "સાઇન-અપ વિના મહેમાન તરીકે મફત શરૂ કરો",
+      "features": [
+        [
+          "દરરોજ નવી વાર્તાઓ",
+          "A1 સ્તરથી ટૂંકી ઑડિયો વાર્તાઓ"
+        ],
+        [
+          "અનુવાદ માટે ટૅપ કરો",
+          "એક ટૅપમાં કોઈપણ શબ્દ કે વાક્યનો અનુવાદ કરો"
+        ],
+        [
+          "100+ શબ્દ યાદીઓ",
+          "CEFR સ્તર અને વિષય મુજબ તૈયાર યાદીઓ"
+        ],
+        [
+          "સાંભળીને શીખો",
+          "ચાલતાં કે મુસાફરીમાં શબ્દ યાદીઓ ઑડિયોમાં સાંભળો"
+        ],
+        [
+          "મજેદાર પ્રેક્ટિસ",
+          "ફ્લેશકાર્ડ, મેચિંગ, ક્વિઝ અને જોડણી"
+        ],
+        [
+          "સમાચાર અને તમારા લખાણ",
+          "સમાચાર વાંચો અથવા કોઈપણ લખાણ કે લિંક પેસ્ટ કરો"
+        ],
+        [
+          "રિવ્યૂ રિમાઇન્ડર",
+          "ભૂલાયેલા શબ્દો જલદી પાછા આવે છે"
+        ],
+        [
+          "તમારી પ્રગતિ જુઓ",
+          "સક્રિય દિવસો, સાંભળેલી મિનિટો, સાચવેલા શબ્દો"
+        ]
+      ],
+      "a11yTitle": "એપ બેનર",
+      "a11yClose": "એપ બેનર બંધ કરો",
+      "a11yIcon": "એપ આઇકન"
+    },
+    "he": {
+      "dir": "rtl",
+      "eyebrow": "הורידו את האפליקציה <span class=\"hl\">החינמית</span> שלנו",
+      "appTitle": "Subyz",
+      "hook": "למדו ספרדית ואנגלית עם סיפורים",
+      "storeSmall": "הורידו מ־",
+      "free": "חינם",
+      "trust": "התחילו בחינם כאורחים, ללא הרשמה",
+      "features": [
+        [
+          "סיפורים חדשים בכל יום",
+          "סיפורי אודיו קצרים מרמה A1 ומעלה"
+        ],
+        [
+          "הקישו לתרגום",
+          "תרגמו כל מילה או משפט בהקשה אחת"
+        ],
+        [
+          "100+ רשימות מילים",
+          "רשימות מוכנות לפי רמת CEFR ולפי נושא"
+        ],
+        [
+          "למידה בהאזנה",
+          "האזינו לרשימות מילים בהליכה או בדרך לעבודה"
+        ],
+        [
+          "תרגול מהנה",
+          "כרטיסיות, התאמה, חידונים ואיות"
+        ],
+        [
+          "חדשות וטקסטים משלכם",
+          "קראו חדשות או הדביקו כל טקסט או קישור"
+        ],
+        [
+          "תזכורות לחזרה",
+          "מילים שטעיתם בהן חוזרות מהר יותר"
+        ],
+        [
+          "עקבו אחר ההתקדמות",
+          "ימים פעילים, דקות האזנה, מילים שנשמרו"
+        ]
+      ],
+      "a11yTitle": "באנר האפליקציה",
+      "a11yClose": "סגירת באנר האפליקציה",
+      "a11yIcon": "סמל האפליקציה"
+    },
+    "hi": {
+      "eyebrow": "हमारा <span class=\"hl\">मुफ़्त</span> ऐप डाउनलोड करें",
+      "appTitle": "Subyz",
+      "hook": "कहानियों से स्पेनिश और अंग्रेज़ी सीखें",
+      "storeSmall": "डाउनलोड करें",
+      "free": "मुफ़्त",
+      "trust": "गेस्ट के रूप में मुफ़्त शुरू करें, साइन-अप नहीं",
+      "features": [
+        [
+          "हर दिन नई कहानियाँ",
+          "A1 स्तर और उससे आगे की छोटी ऑडियो कहानियाँ"
+        ],
+        [
+          "टैप करें, अनुवाद पाएँ",
+          "एक टैप में किसी भी शब्द या वाक्य का अनुवाद"
+        ],
+        [
+          "100+ शब्द सूचियाँ",
+          "CEFR स्तर और विषय के अनुसार तैयार सूचियाँ"
+        ],
+        [
+          "सुनकर सीखें",
+          "सैर या सफ़र में शब्द सूचियाँ ऑडियो में सुनें"
+        ],
+        [
+          "मज़ेदार अभ्यास",
+          "फ़्लैशकार्ड, मिलान, क्विज़ और वर्तनी"
+        ],
+        [
+          "समाचार और आपके अपने टेक्स्ट",
+          "समाचार पढ़ें या कोई भी टेक्स्ट या लिंक पेस्ट करें"
+        ],
+        [
+          "दोहराने के रिमाइंडर",
+          "भूले हुए शब्द जल्दी वापस आते हैं"
+        ],
+        [
+          "अपनी प्रगति देखें",
+          "सक्रिय दिन, सुने गए मिनट, सहेजे गए शब्द"
+        ]
+      ],
+      "a11yTitle": "ऐप बैनर",
+      "a11yClose": "ऐप बैनर बंद करें",
+      "a11yIcon": "ऐप आइकन"
+    },
+    "hr": {
+      "eyebrow": "Preuzmite našu <span class=\"hl\">besplatnu</span> aplikaciju",
+      "appTitle": "Subyz",
+      "hook": "Učite španjolski i engleski uz priče",
+      "storeSmall": "Preuzmite na",
+      "free": "Besplatno",
+      "trust": "Počnite besplatno kao gost, bez registracije",
+      "features": [
+        [
+          "Nove priče svaki dan",
+          "Kratke audiopriče od razine A1 naviše"
+        ],
+        [
+          "Dodirnite za prijevod",
+          "Prevedite bilo koju riječ ili rečenicu jednim dodirom"
+        ],
+        [
+          "100+ popisa riječi",
+          "Gotovi popisi po CEFR razini i temi"
+        ],
+        [
+          "Učite slušanjem",
+          "Slušajte popise riječi u šetnji ili na putu"
+        ],
+        [
+          "Zabavna vježba",
+          "Kartice, spajanje parova, kvizovi i pravopis"
+        ],
+        [
+          "Vijesti i vaši tekstovi",
+          "Čitajte vijesti ili zalijepite bilo koji tekst ili poveznicu"
+        ],
+        [
+          "Podsjetnici za ponavljanje",
+          "Riječi koje ne znate vraćaju se ranije"
+        ],
+        [
+          "Pratite svoj napredak",
+          "Aktivni dani, minute slušanja, spremljene riječi"
+        ]
+      ],
+      "a11yTitle": "Banner aplikacije",
+      "a11yClose": "Zatvori banner aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "hu": {
+      "eyebrow": "Töltsd le <span class=\"hl\">ingyenes</span> alkalmazásunkat",
+      "appTitle": "Subyz",
+      "hook": "Tanulj spanyolul és angolul történetekkel",
+      "storeSmall": "Töltsd le innen:",
+      "free": "Ingyenes",
+      "trust": "Kezdd ingyen vendégként, regisztráció nélkül",
+      "features": [
+        [
+          "Új történetek minden nap",
+          "Rövid hangos történetek A1 szinttől felfelé"
+        ],
+        [
+          "Koppints a fordításhoz",
+          "Bármely szó vagy mondat fordítása egy koppintással"
+        ],
+        [
+          "100+ szólista",
+          "Kész listák CEFR szint és téma szerint"
+        ],
+        [
+          "Tanulj hallgatva",
+          "Hallgasd a szólistákat sétán vagy útközben"
+        ],
+        [
+          "Szórakoztató gyakorlás",
+          "Szókártyák, párosítás, kvízek és helyesírás"
+        ],
+        [
+          "Hírek és saját szövegek",
+          "Olvass híreket, vagy illessz be bármilyen szöveget, linket"
+        ],
+        [
+          "Ismétlési emlékeztetők",
+          "A nehéz szavak hamarabb visszatérnek"
+        ],
+        [
+          "Kövesd a fejlődésed",
+          "Aktív napok, hallgatott percek, mentett szavak"
+        ]
+      ],
+      "a11yTitle": "Alkalmazásbanner",
+      "a11yClose": "Alkalmazásbanner bezárása",
+      "a11yIcon": "Alkalmazásikon"
+    },
+    "id": {
+      "eyebrow": "Unduh aplikasi <span class=\"hl\">gratis</span> kami",
+      "appTitle": "Subyz",
+      "hook": "Belajar bahasa Spanyol & Inggris lewat cerita",
+      "storeSmall": "Unduh di",
+      "free": "Gratis",
+      "trust": "Mulai gratis sebagai tamu, tanpa daftar",
+      "features": [
+        [
+          "Cerita baru setiap hari",
+          "Cerita audio pendek mulai dari level A1"
+        ],
+        [
+          "Ketuk untuk menerjemahkan",
+          "Terjemahkan kata atau kalimat apa pun dengan sekali ketuk"
+        ],
+        [
+          "100+ daftar kata",
+          "Daftar siap pakai menurut level CEFR dan topik"
+        ],
+        [
+          "Belajar sambil mendengar",
+          "Putar daftar kata sebagai audio saat jalan atau di perjalanan"
+        ],
+        [
+          "Latihan seru",
+          "Kartu kilat, mencocokkan, kuis, dan ejaan"
+        ],
+        [
+          "Berita & teks Anda sendiri",
+          "Baca berita atau tempel teks atau tautan apa pun"
+        ],
+        [
+          "Pengingat mengulang",
+          "Kata yang terlewat muncul lagi lebih cepat"
+        ],
+        [
+          "Pantau kemajuan Anda",
+          "Hari aktif, menit mendengar, kata tersimpan"
+        ]
+      ],
+      "a11yTitle": "Banner aplikasi",
+      "a11yClose": "Tutup banner aplikasi",
+      "a11yIcon": "Ikon aplikasi"
+    },
+    "it": {
+      "eyebrow": "Scarica la nostra app <span class=\"hl\">gratuita</span>",
+      "appTitle": "Subyz",
+      "hook": "Impara spagnolo e inglese con le storie",
+      "storeSmall": "Scarica su",
+      "free": "Gratis",
+      "trust": "Inizia gratis come ospite, senza registrazione",
+      "features": [
+        [
+          "Nuove storie ogni giorno",
+          "Brevi storie audio dal livello A1 in su"
+        ],
+        [
+          "Tocca per tradurre",
+          "Traduci qualsiasi parola o frase con un tocco"
+        ],
+        [
+          "Oltre 100 liste di parole",
+          "Liste pronte per livello CEFR e argomento"
+        ],
+        [
+          "Impara ascoltando",
+          "Ascolta le liste di parole a passeggio o in viaggio"
+        ],
+        [
+          "Esercizi divertenti",
+          "Flashcard, abbinamenti, quiz e dettati"
+        ],
+        [
+          "Notizie e testi tuoi",
+          "Leggi le notizie o incolla un testo o un link"
+        ],
+        [
+          "Promemoria di ripasso",
+          "Le parole che sbagli tornano prima"
+        ],
+        [
+          "Segui i tuoi progressi",
+          "Giorni attivi, minuti di ascolto, parole salvate"
+        ]
+      ],
+      "a11yTitle": "Banner dell’app",
+      "a11yClose": "Chiudi il banner dell’app",
+      "a11yIcon": "Icona dell’app"
+    },
+    "ja": {
+      "eyebrow": "<span class=\"hl\">無料</span>アプリをダウンロード",
+      "appTitle": "Subyz",
+      "hook": "物語でスペイン語と英語を学ぼう",
+      "storeSmall": "ダウンロード：",
+      "free": "無料",
+      "trust": "ゲストとして無料で開始、登録不要",
+      "features": [
+        [
+          "毎日新しいストーリー",
+          "A1レベルから楽しめる短いオーディオ物語"
+        ],
+        [
+          "タップで翻訳",
+          "単語も文もワンタップで翻訳"
+        ],
+        [
+          "100以上の単語リスト",
+          "CEFRレベル・トピック別の既製リスト"
+        ],
+        [
+          "聴いて覚える",
+          "散歩や通勤中に単語リストを音声で再生"
+        ],
+        [
+          "楽しい練習",
+          "単語カード、マッチング、クイズ、スペル"
+        ],
+        [
+          "ニュースと自分のテキスト",
+          "ニュースを読む、またはテキストやリンクを貼り付け"
+        ],
+        [
+          "復習リマインダー",
+          "間違えた単語は早めに再出題"
+        ],
+        [
+          "学習の進捗を確認",
+          "学習日数、リスニング時間、保存した単語"
+        ]
+      ],
+      "a11yTitle": "アプリバナー",
+      "a11yClose": "アプリバナーを閉じる",
+      "a11yIcon": "アプリアイコン"
+    },
+    "kn": {
+      "eyebrow": "ನಮ್ಮ <span class=\"hl\">ಉಚಿತ</span> ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "appTitle": "Subyz",
+      "hook": "ಕಥೆಗಳ ಮೂಲಕ ಸ್ಪ್ಯಾನಿಷ್ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಕಲಿಯಿರಿ",
+      "storeSmall": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "free": "ಉಚಿತ",
+      "trust": "ಅತಿಥಿಯಾಗಿ ಉಚಿತವಾಗಿ ಪ್ರಾರಂಭಿಸಿ, ಸೈನ್-ಅಪ್ ಬೇಡ",
+      "features": [
+        [
+          "ಪ್ರತಿದಿನ ಹೊಸ ಕಥೆಗಳು",
+          "A1 ಹಂತದಿಂದ ಮೇಲಿನ ಸಣ್ಣ ಆಡಿಯೊ ಕಥೆಗಳು"
+        ],
+        [
+          "ಅನುವಾದಕ್ಕೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+          "ಯಾವುದೇ ಪದ ಅಥವಾ ವಾಕ್ಯವನ್ನು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಅನುವಾದಿಸಿ"
+        ],
+        [
+          "100+ ಪದ ಪಟ್ಟಿಗಳು",
+          "CEFR ಹಂತ ಮತ್ತು ವಿಷಯದ ಪ್ರಕಾರ ಸಿದ್ಧ ಪಟ್ಟಿಗಳು"
+        ],
+        [
+          "ಆಲಿಸುತ್ತಾ ಕಲಿಯಿರಿ",
+          "ನಡಿಗೆ ಅಥವಾ ಪ್ರಯಾಣದಲ್ಲಿ ಪದ ಪಟ್ಟಿಗಳನ್ನು ಆಡಿಯೊ ಆಗಿ ಕೇಳಿ"
+        ],
+        [
+          "ಮೋಜಿನ ಅಭ್ಯಾಸ",
+          "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳು, ಹೊಂದಿಸುವಿಕೆ, ಕ್ವಿಜ್ ಮತ್ತು ಕಾಗುಣಿತ"
+        ],
+        [
+          "ಸುದ್ದಿ ಮತ್ತು ನಿಮ್ಮ ಸ್ವಂತ ಪಠ್ಯ",
+          "ಸುದ್ದಿ ಓದಿ ಅಥವಾ ಯಾವುದೇ ಪಠ್ಯ ಅಥವಾ ಲಿಂಕ್ ಅಂಟಿಸಿ"
+        ],
+        [
+          "ಪುನರಾವರ್ತನೆ ಜ್ಞಾಪನೆಗಳು",
+          "ತಪ್ಪಿದ ಪದಗಳು ಬೇಗನೆ ಮತ್ತೆ ಬರುತ್ತವೆ"
+        ],
+        [
+          "ನಿಮ್ಮ ಪ್ರಗತಿ ಗಮನಿಸಿ",
+          "ಸಕ್ರಿಯ ದಿನಗಳು, ಆಲಿಸಿದ ನಿಮಿಷಗಳು, ಉಳಿಸಿದ ಪದಗಳು"
+        ]
+      ],
+      "a11yTitle": "ಆ್ಯಪ್ ಬ್ಯಾನರ್",
+      "a11yClose": "ಆ್ಯಪ್ ಬ್ಯಾನರ್ ಮುಚ್ಚಿ",
+      "a11yIcon": "ಆ್ಯಪ್ ಐಕಾನ್"
+    },
+    "ko": {
+      "eyebrow": "<span class=\"hl\">무료</span> 앱을 다운로드하세요",
+      "appTitle": "Subyz",
+      "hook": "이야기로 스페인어와 영어 배우기",
+      "storeSmall": "다운로드:",
+      "free": "무료",
+      "trust": "가입 없이 게스트로 무료 시작",
+      "features": [
+        [
+          "매일 새로운 이야기",
+          "A1 레벨부터 즐기는 짧은 오디오 이야기"
+        ],
+        [
+          "탭하여 번역",
+          "단어나 문장을 한 번의 탭으로 번역"
+        ],
+        [
+          "100개 이상의 단어장",
+          "CEFR 레벨과 주제별로 준비된 단어장"
+        ],
+        [
+          "들으며 배우기",
+          "산책이나 출퇴근길에 단어장을 오디오로 재생"
+        ],
+        [
+          "재미있는 연습",
+          "플래시카드, 짝 맞추기, 퀴즈, 철자 연습"
+        ],
+        [
+          "뉴스와 나만의 텍스트",
+          "뉴스를 읽거나 원하는 텍스트나 링크 붙여넣기"
+        ],
+        [
+          "복습 알림",
+          "틀린 단어는 더 빨리 다시 나와요"
+        ],
+        [
+          "학습 진행 상황 확인",
+          "학습한 날, 들은 시간, 저장한 단어"
+        ]
+      ],
+      "a11yTitle": "앱 배너",
+      "a11yClose": "앱 배너 닫기",
+      "a11yIcon": "앱 아이콘"
+    },
+    "ml": {
+      "eyebrow": "ഞങ്ങളുടെ <span class=\"hl\">സൗജന്യ</span> ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ",
+      "appTitle": "Subyz",
+      "hook": "കഥകളിലൂടെ സ്പാനിഷും ഇംഗ്ലീഷും പഠിക്കൂ",
+      "storeSmall": "ഡൗൺലോഡ് ചെയ്യൂ",
+      "free": "സൗജന്യം",
+      "trust": "അതിഥിയായി സൗജന്യമായി തുടങ്ങൂ, സൈൻ-അപ്പ് വേണ്ട",
+      "features": [
+        [
+          "എല്ലാ ദിവസവും പുതിയ കഥകൾ",
+          "A1 ലെവൽ മുതലുള്ള ചെറിയ ഓഡിയോ കഥകൾ"
+        ],
+        [
+          "വിവർത്തനത്തിന് ടാപ്പ് ചെയ്യൂ",
+          "ഏത് വാക്കും വാക്യവും ഒറ്റ ടാപ്പിൽ വിവർത്തനം ചെയ്യൂ"
+        ],
+        [
+          "100+ വാക്ക് ലിസ്റ്റുകൾ",
+          "CEFR ലെവലും വിഷയവും അനുസരിച്ച് തയ്യാറായ ലിസ്റ്റുകൾ"
+        ],
+        [
+          "കേട്ട് പഠിക്കൂ",
+          "നടത്തത്തിലും യാത്രയിലും വാക്ക് ലിസ്റ്റുകൾ ഓഡിയോയായി കേൾക്കൂ"
+        ],
+        [
+          "രസകരമായ പരിശീലനം",
+          "ഫ്ലാഷ്‌കാർഡുകൾ, പൊരുത്തപ്പെടുത്തൽ, ക്വിസുകൾ, സ്പെല്ലിംഗ്"
+        ],
+        [
+          "വാർത്തകളും സ്വന്തം ടെക്സ്റ്റും",
+          "വാർത്ത വായിക്കൂ അല്ലെങ്കിൽ ഏത് ടെക്സ്റ്റും ലിങ്കും ഒട്ടിക്കൂ"
+        ],
+        [
+          "ആവർത്തന ഓർമ്മപ്പെടുത്തലുകൾ",
+          "തെറ്റിയ വാക്കുകൾ വേഗം വീണ്ടും വരും"
+        ],
+        [
+          "നിങ്ങളുടെ പുരോഗതി അറിയൂ",
+          "സജീവ ദിവസങ്ങൾ, കേട്ട മിനിറ്റുകൾ, സേവ് ചെയ്ത വാക്കുകൾ"
+        ]
+      ],
+      "a11yTitle": "ആപ്പ് ബാനർ",
+      "a11yClose": "ആപ്പ് ബാനർ അടയ്ക്കുക",
+      "a11yIcon": "ആപ്പ് ഐക്കൺ"
+    },
+    "mr": {
+      "eyebrow": "आमचे <span class=\"hl\">मोफत</span> अ‍ॅप डाउनलोड करा",
+      "appTitle": "Subyz",
+      "hook": "कथांमधून स्पॅनिश आणि इंग्रजी शिका",
+      "storeSmall": "डाउनलोड करा",
+      "free": "मोफत",
+      "trust": "पाहुणे म्हणून मोफत सुरू करा, साइन-अप नको",
+      "features": [
+        [
+          "दररोज नवीन कथा",
+          "A1 स्तरापासून पुढच्या छोट्या ऑडिओ कथा"
+        ],
+        [
+          "अनुवादासाठी टॅप करा",
+          "कोणताही शब्द किंवा वाक्य एका टॅपमध्ये अनुवादित करा"
+        ],
+        [
+          "100+ शब्दसूची",
+          "CEFR स्तर आणि विषयानुसार तयार सूची"
+        ],
+        [
+          "ऐकून शिका",
+          "फिरताना किंवा प्रवासात शब्दसूची ऑडिओमध्ये ऐका"
+        ],
+        [
+          "मजेदार सराव",
+          "फ्लॅशकार्ड, जोड्या लावणे, क्विझ आणि स्पेलिंग"
+        ],
+        [
+          "बातम्या आणि तुमचे स्वतःचे मजकूर",
+          "बातम्या वाचा किंवा कोणताही मजकूर किंवा लिंक पेस्ट करा"
+        ],
+        [
+          "उजळणी रिमाइंडर",
+          "चुकलेले शब्द लवकर परत येतात"
+        ],
+        [
+          "तुमची प्रगती पाहा",
+          "सक्रिय दिवस, ऐकलेली मिनिटे, जतन केलेले शब्द"
+        ]
+      ],
+      "a11yTitle": "अ‍ॅप बॅनर",
+      "a11yClose": "अ‍ॅप बॅनर बंद करा",
+      "a11yIcon": "अ‍ॅप आयकॉन"
+    },
+    "ms": {
+      "eyebrow": "Muat turun apl <span class=\"hl\">percuma</span> kami",
+      "appTitle": "Subyz",
+      "hook": "Belajar bahasa Sepanyol & Inggeris melalui cerita",
+      "storeSmall": "Muat turun di",
+      "free": "Percuma",
+      "trust": "Mula percuma sebagai tetamu, tanpa daftar",
+      "features": [
+        [
+          "Cerita baharu setiap hari",
+          "Cerita audio pendek dari tahap A1 ke atas"
+        ],
+        [
+          "Ketik untuk terjemah",
+          "Terjemah sebarang perkataan atau ayat dengan satu ketikan"
+        ],
+        [
+          "100+ senarai perkataan",
+          "Senarai sedia ada mengikut tahap CEFR dan topik"
+        ],
+        [
+          "Belajar sambil mendengar",
+          "Dengar senarai perkataan semasa berjalan atau dalam perjalanan"
+        ],
+        [
+          "Latihan yang seronok",
+          "Kad imbas, padanan, kuiz dan ejaan"
+        ],
+        [
+          "Berita & teks anda sendiri",
+          "Baca berita atau tampal sebarang teks atau pautan"
+        ],
+        [
+          "Peringatan ulang kaji",
+          "Perkataan yang anda terlepas kembali lebih cepat"
+        ],
+        [
+          "Jejak kemajuan anda",
+          "Hari aktif, minit didengar, perkataan disimpan"
+        ]
+      ],
+      "a11yTitle": "Sepanduk apl",
+      "a11yClose": "Tutup sepanduk apl",
+      "a11yIcon": "Ikon apl"
+    },
+    "nb": {
+      "eyebrow": "Last ned vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "Subyz",
+      "hook": "Lær spansk og engelsk med historier",
+      "storeSmall": "Last ned på",
+      "free": "Gratis",
+      "trust": "Start gratis som gjest, ingen registrering",
+      "features": [
+        [
+          "Nye historier hver dag",
+          "Korte lydhistorier fra nivå A1 og oppover"
+        ],
+        [
+          "Trykk for å oversette",
+          "Oversett ord eller setninger med ett trykk"
+        ],
+        [
+          "100+ ordlister",
+          "Ferdige lister etter CEFR-nivå og tema"
+        ],
+        [
+          "Lær ved å lytte",
+          "Lytt til ordlister på tur eller til og fra jobb"
+        ],
+        [
+          "Morsom øving",
+          "Ordkort, parøvelser, quizer og staving"
+        ],
+        [
+          "Nyheter og egne tekster",
+          "Les nyheter eller lim inn tekst eller lenke"
+        ],
+        [
+          "Repetisjonspåminnelser",
+          "Ord du bommer på, kommer raskere tilbake"
+        ],
+        [
+          "Følg fremgangen din",
+          "Aktive dager, lyttede minutter, lagrede ord"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Lukk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "nl": {
+      "eyebrow": "Download onze <span class=\"hl\">gratis</span> app",
+      "appTitle": "Subyz",
+      "hook": "Leer Spaans en Engels met verhalen",
+      "storeSmall": "Downloaden in de",
+      "free": "Gratis",
+      "trust": "Begin gratis als gast, geen account nodig",
+      "features": [
+        [
+          "Elke dag nieuwe verhalen",
+          "Korte audioverhalen vanaf niveau A1"
+        ],
+        [
+          "Tik om te vertalen",
+          "Vertaal elk woord of elke zin met één tik"
+        ],
+        [
+          "100+ woordenlijsten",
+          "Kant-en-klare lijsten per CEFR-niveau en thema"
+        ],
+        [
+          "Leer door te luisteren",
+          "Luister woordenlijsten tijdens het wandelen of reizen"
+        ],
+        [
+          "Leuk oefenen",
+          "Flashcards, koppelen, quizzen en spelling"
+        ],
+        [
+          "Nieuws & eigen teksten",
+          "Lees het nieuws of plak een tekst of link"
+        ],
+        [
+          "Herhaalherinneringen",
+          "Woorden die je fout hebt, komen sneller terug"
+        ],
+        [
+          "Volg je voortgang",
+          "Actieve dagen, geluisterde minuten, bewaarde woorden"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "App-banner sluiten",
+      "a11yIcon": "App-pictogram"
+    },
+    "or": {
+      "eyebrow": "ଆମର <span class=\"hl\">ମାଗଣା</span> ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "appTitle": "Subyz",
+      "hook": "କାହାଣୀ ସହ ସ୍ପାନିଶ୍ ଓ ଇଂରାଜୀ ଶିଖନ୍ତୁ",
+      "storeSmall": "ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "free": "ମାଗଣା",
+      "trust": "ଅତିଥି ଭାବେ ମାଗଣାରେ ଆରମ୍ଭ କରନ୍ତୁ, ସାଇନ୍ ଅପ୍ ଦରକାର ନାହିଁ",
+      "features": [
+        [
+          "ପ୍ରତିଦିନ ନୂଆ କାହାଣୀ",
+          "A1 ସ୍ତରରୁ ଆରମ୍ଭ କରି ଛୋଟ ଅଡିଓ କାହାଣୀ"
+        ],
+        [
+          "ଅନୁବାଦ ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ",
+          "ଗୋଟିଏ ଟ୍ୟାପରେ ଯେକୌଣସି ଶବ୍ଦ ବା ବାକ୍ୟ ଅନୁବାଦ କରନ୍ତୁ"
+        ],
+        [
+          "100+ ଶବ୍ଦ ତାଲିକା",
+          "CEFR ସ୍ତର ଓ ବିଷୟ ଅନୁସାରେ ପ୍ରସ୍ତୁତ ତାଲିକା"
+        ],
+        [
+          "ଶୁଣି ଶିଖନ୍ତୁ",
+          "ବୁଲିବା ବା ଯାତ୍ରା ସମୟରେ ଶବ୍ଦ ତାଲିକା ଅଡିଓରେ ଶୁଣନ୍ତୁ"
+        ],
+        [
+          "ମଜାଦାର ଅଭ୍ୟାସ",
+          "ଫ୍ଲାସକାର୍ଡ, ମେଳ, କୁଇଜ୍ ଓ ବନାନ"
+        ],
+        [
+          "ଖବର ଓ ନିଜ ଲେଖା",
+          "ଖବର ପଢ଼ନ୍ତୁ ବା ଯେକୌଣସି ଲେଖା କିମ୍ବା ଲିଙ୍କ୍ ପେଷ୍ଟ କରନ୍ତୁ"
+        ],
+        [
+          "ପୁନରାବୃତ୍ତି ରିମାଇଣ୍ଡର",
+          "ଭୁଲିଯାଇଥିବା ଶବ୍ଦ ଶୀଘ୍ର ଫେରି ଆସେ"
+        ],
+        [
+          "ଆପଣଙ୍କ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ",
+          "ସକ୍ରିୟ ଦିନ, ଶୁଣିଥିବା ମିନିଟ୍, ସେଭ୍ ହୋଇଥିବା ଶବ୍ଦ"
+        ]
+      ],
+      "a11yTitle": "ଆପ୍ ବ୍ୟାନର୍",
+      "a11yClose": "ଆପ୍ ବ୍ୟାନର୍ ବନ୍ଦ କରନ୍ତୁ",
+      "a11yIcon": "ଆପ୍ ଆଇକନ୍"
+    },
+    "pa": {
+      "eyebrow": "ਸਾਡੀ <span class=\"hl\">ਮੁਫ਼ਤ</span> ਐਪ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "appTitle": "Subyz",
+      "hook": "ਕਹਾਣੀਆਂ ਨਾਲ ਸਪੈਨਿਸ਼ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖੋ",
+      "storeSmall": "ਡਾਊਨਲੋਡ ਕਰੋ",
+      "free": "ਮੁਫ਼ਤ",
+      "trust": "ਮਹਿਮਾਨ ਵਜੋਂ ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ, ਸਾਈਨ-ਅੱਪ ਦੀ ਲੋੜ ਨਹੀਂ",
+      "features": [
+        [
+          "ਹਰ ਰੋਜ਼ ਨਵੀਆਂ ਕਹਾਣੀਆਂ",
+          "A1 ਪੱਧਰ ਤੋਂ ਸ਼ੁਰੂ ਛੋਟੀਆਂ ਆਡੀਓ ਕਹਾਣੀਆਂ"
+        ],
+        [
+          "ਅਨੁਵਾਦ ਲਈ ਟੈਪ ਕਰੋ",
+          "ਇੱਕ ਟੈਪ ਨਾਲ ਕਿਸੇ ਵੀ ਸ਼ਬਦ ਜਾਂ ਵਾਕ ਦਾ ਅਨੁਵਾਦ ਕਰੋ"
+        ],
+        [
+          "100+ ਸ਼ਬਦ ਸੂਚੀਆਂ",
+          "CEFR ਪੱਧਰ ਅਤੇ ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਤਿਆਰ ਸੂਚੀਆਂ"
+        ],
+        [
+          "ਸੁਣ ਕੇ ਸਿੱਖੋ",
+          "ਸੈਰ ਜਾਂ ਸਫ਼ਰ ਦੌਰਾਨ ਸ਼ਬਦ ਸੂਚੀਆਂ ਆਡੀਓ ਵਜੋਂ ਸੁਣੋ"
+        ],
+        [
+          "ਮਜ਼ੇਦਾਰ ਅਭਿਆਸ",
+          "ਫਲੈਸ਼ਕਾਰਡ, ਮਿਲਾਨ, ਕੁਇਜ਼ ਅਤੇ ਸ਼ਬਦ-ਜੋੜ"
+        ],
+        [
+          "ਖ਼ਬਰਾਂ ਅਤੇ ਆਪਣੇ ਟੈਕਸਟ",
+          "ਖ਼ਬਰਾਂ ਪੜ੍ਹੋ ਜਾਂ ਕੋਈ ਵੀ ਟੈਕਸਟ ਜਾਂ ਲਿੰਕ ਪੇਸਟ ਕਰੋ"
+        ],
+        [
+          "ਦੁਹਰਾਈ ਰੀਮਾਈਂਡਰ",
+          "ਜਿਹੜੇ ਸ਼ਬਦ ਭੁੱਲਦੇ ਹੋ, ਉਹ ਜਲਦੀ ਵਾਪਸ ਆਉਂਦੇ ਹਨ"
+        ],
+        [
+          "ਆਪਣੀ ਤਰੱਕੀ ਟਰੈਕ ਕਰੋ",
+          "ਸਰਗਰਮ ਦਿਨ, ਸੁਣੇ ਮਿੰਟ, ਸੇਵ ਕੀਤੇ ਸ਼ਬਦ"
+        ]
+      ],
+      "a11yTitle": "ਐਪ ਬੈਨਰ",
+      "a11yClose": "ਐਪ ਬੈਨਰ ਬੰਦ ਕਰੋ",
+      "a11yIcon": "ਐਪ ਆਈਕਨ"
+    },
+    "pl": {
+      "eyebrow": "Pobierz naszą <span class=\"hl\">darmową</span> aplikację",
+      "appTitle": "Subyz",
+      "hook": "Hiszpański i angielski z opowiadaniami",
+      "storeSmall": "Pobierz z",
+      "free": "Za darmo",
+      "trust": "Zacznij za darmo jako gość, bez rejestracji",
+      "features": [
+        [
+          "Nowe opowiadania codziennie",
+          "Krótkie historie audio od poziomu A1 wzwyż"
+        ],
+        [
+          "Stuknij, by przetłumaczyć",
+          "Tłumacz dowolne słowo lub zdanie jednym stuknięciem"
+        ],
+        [
+          "100+ list słówek",
+          "Gotowe listy według poziomu CEFR i tematu"
+        ],
+        [
+          "Ucz się, słuchając",
+          "Słuchaj list słówek na spacerze lub w drodze"
+        ],
+        [
+          "Zabawne ćwiczenia",
+          "Fiszki, dopasowywanie, quizy i pisownia"
+        ],
+        [
+          "Wiadomości i własne teksty",
+          "Czytaj wiadomości lub wklej dowolny tekst lub link"
+        ],
+        [
+          "Przypomnienia o powtórkach",
+          "Słowa, które Ci umykają, wracają szybciej"
+        ],
+        [
+          "Śledź swoje postępy",
+          "Aktywne dni, minuty słuchania, zapisane słowa"
+        ]
+      ],
+      "a11yTitle": "Baner aplikacji",
+      "a11yClose": "Zamknij baner aplikacji",
+      "a11yIcon": "Ikona aplikacji"
+    },
+    "pt": {
+      "eyebrow": "Baixe nosso app <span class=\"hl\">grátis</span>",
+      "appTitle": "Subyz",
+      "hook": "Aprenda espanhol e inglês com histórias",
+      "storeSmall": "Baixe na",
+      "free": "Grátis",
+      "trust": "Comece grátis como convidado, sem cadastro",
+      "features": [
+        [
+          "Novas histórias todos os dias",
+          "Histórias curtas em áudio a partir do nível A1"
+        ],
+        [
+          "Toque para traduzir",
+          "Traduza qualquer palavra ou frase com um toque"
+        ],
+        [
+          "100+ listas de palavras",
+          "Listas prontas por nível CEFR e tema"
+        ],
+        [
+          "Aprenda ouvindo",
+          "Ouça listas de palavras na caminhada ou no trajeto"
+        ],
+        [
+          "Prática divertida",
+          "Flashcards, associação, quizzes e ortografia"
+        ],
+        [
+          "Notícias e seus próprios textos",
+          "Leia notícias ou cole qualquer texto ou link"
+        ],
+        [
+          "Lembretes de revisão",
+          "Palavras que você erra voltam mais cedo"
+        ],
+        [
+          "Acompanhe seu progresso",
+          "Dias ativos, minutos ouvidos, palavras salvas"
+        ]
+      ],
+      "a11yTitle": "Banner do app",
+      "a11yClose": "Fechar banner do app",
+      "a11yIcon": "Ícone do app"
+    },
+    "ro": {
+      "eyebrow": "Descarcă aplicația noastră <span class=\"hl\">gratuită</span>",
+      "appTitle": "Subyz",
+      "hook": "Învață spaniolă și engleză cu povești",
+      "storeSmall": "Descarcă din",
+      "free": "Gratuit",
+      "trust": "Începe gratuit ca invitat, fără înregistrare",
+      "features": [
+        [
+          "Povești noi în fiecare zi",
+          "Povești audio scurte de la nivelul A1 în sus"
+        ],
+        [
+          "Atinge pentru a traduce",
+          "Tradu orice cuvânt sau propoziție cu o atingere"
+        ],
+        [
+          "100+ liste de cuvinte",
+          "Liste gata făcute pe niveluri CEFR și teme"
+        ],
+        [
+          "Învață ascultând",
+          "Ascultă listele de cuvinte la plimbare sau pe drum"
+        ],
+        [
+          "Exerciții distractive",
+          "Cartonașe, asocieri, teste și ortografie"
+        ],
+        [
+          "Știri și textele tale",
+          "Citește știri sau lipește orice text sau link"
+        ],
+        [
+          "Mementouri de recapitulare",
+          "Cuvintele greșite revin mai repede"
+        ],
+        [
+          "Urmărește-ți progresul",
+          "Zile active, minute ascultate, cuvinte salvate"
+        ]
+      ],
+      "a11yTitle": "Banner aplicație",
+      "a11yClose": "Închide bannerul aplicației",
+      "a11yIcon": "Pictogramă aplicație"
+    },
+    "ru": {
+      "eyebrow": "Скачайте наше <span class=\"hl\">бесплатное</span> приложение",
+      "appTitle": "Subyz",
+      "hook": "Учите испанский и английский по рассказам",
+      "storeSmall": "Загрузите в",
+      "free": "Бесплатно",
+      "trust": "Начните бесплатно как гость, без регистрации",
+      "features": [
+        [
+          "Новые рассказы каждый день",
+          "Короткие аудиорассказы от уровня A1 и выше"
+        ],
+        [
+          "Перевод одним касанием",
+          "Переводите любое слово или фразу одним касанием"
+        ],
+        [
+          "100+ списков слов",
+          "Готовые списки по уровням CEFR и темам"
+        ],
+        [
+          "Учите на слух",
+          "Слушайте списки слов на прогулке или в дороге"
+        ],
+        [
+          "Увлекательная практика",
+          "Карточки, сопоставление, тесты и правописание"
+        ],
+        [
+          "Новости и свои тексты",
+          "Читайте новости или вставьте любой текст или ссылку"
+        ],
+        [
+          "Напоминания о повторении",
+          "Слова с ошибками возвращаются быстрее"
+        ],
+        [
+          "Следите за прогрессом",
+          "Активные дни, минуты прослушивания, сохранённые слова"
+        ]
+      ],
+      "a11yTitle": "Баннер приложения",
+      "a11yClose": "Закрыть баннер приложения",
+      "a11yIcon": "Значок приложения"
+    },
+    "sk": {
+      "eyebrow": "Stiahnite si našu <span class=\"hl\">bezplatnú</span> aplikáciu",
+      "appTitle": "Subyz",
+      "hook": "Učte sa španielčinu a angličtinu s príbehmi",
+      "storeSmall": "Stiahnuť z",
+      "free": "Zadarmo",
+      "trust": "Začnite zadarmo ako hosť, bez registrácie",
+      "features": [
+        [
+          "Nové príbehy každý deň",
+          "Krátke audio príbehy od úrovne A1 vyššie"
+        ],
+        [
+          "Ťuknutím preložíte",
+          "Preložte akékoľvek slovo či vetu jedným ťuknutím"
+        ],
+        [
+          "100+ zoznamov slovíčok",
+          "Hotové zoznamy podľa úrovne CEFR a témy"
+        ],
+        [
+          "Učte sa počúvaním",
+          "Počúvajte slovíčka na prechádzke či cestou do práce"
+        ],
+        [
+          "Zábavné precvičovanie",
+          "Kartičky, priraďovanie, kvízy a pravopis"
+        ],
+        [
+          "Správy a vlastné texty",
+          "Čítajte správy alebo vložte akýkoľvek text či odkaz"
+        ],
+        [
+          "Pripomienky opakovania",
+          "Slová, ktoré neviete, sa vracajú skôr"
+        ],
+        [
+          "Sledujte svoj pokrok",
+          "Aktívne dni, vypočuté minúty, uložené slová"
+        ]
+      ],
+      "a11yTitle": "Banner aplikácie",
+      "a11yClose": "Zavrieť banner aplikácie",
+      "a11yIcon": "Ikona aplikácie"
+    },
+    "sl": {
+      "eyebrow": "Prenesite našo <span class=\"hl\">brezplačno</span> aplikacijo",
+      "appTitle": "Subyz",
+      "hook": "Učite se španščine in angleščine z zgodbami",
+      "storeSmall": "Prenesite v",
+      "free": "Brezplačno",
+      "trust": "Začnite brezplačno kot gost, brez registracije",
+      "features": [
+        [
+          "Nove zgodbe vsak dan",
+          "Kratke zvočne zgodbe od ravni A1 naprej"
+        ],
+        [
+          "Tapnite za prevod",
+          "Prevedite katerokoli besedo ali stavek z enim tapom"
+        ],
+        [
+          "100+ seznamov besed",
+          "Pripravljeni seznami po ravni CEFR in temah"
+        ],
+        [
+          "Učite se s poslušanjem",
+          "Poslušajte sezname besed na sprehodu ali poti"
+        ],
+        [
+          "Zabavno utrjevanje",
+          "Kartice, povezovanje, kvizi in črkovanje"
+        ],
+        [
+          "Novice in lastna besedila",
+          "Berite novice ali prilepite besedilo ali povezavo"
+        ],
+        [
+          "Opomniki za ponavljanje",
+          "Besede, ki jih zgrešite, se vrnejo prej"
+        ],
+        [
+          "Spremljajte napredek",
+          "Aktivni dnevi, minute poslušanja, shranjene besede"
+        ]
+      ],
+      "a11yTitle": "Pasica aplikacije",
+      "a11yClose": "Zapri pasico aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "sv": {
+      "eyebrow": "Ladda ner vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "Subyz",
+      "hook": "Lär dig spanska och engelska med berättelser",
+      "storeSmall": "Ladda ner på",
+      "free": "Gratis",
+      "trust": "Börja gratis som gäst, inget konto behövs",
+      "features": [
+        [
+          "Nya berättelser varje dag",
+          "Korta ljudberättelser från nivå A1 och uppåt"
+        ],
+        [
+          "Tryck för att översätta",
+          "Översätt valfritt ord eller mening med ett tryck"
+        ],
+        [
+          "100+ ordlistor",
+          "Färdiga listor efter CEFR-nivå och ämne"
+        ],
+        [
+          "Lär dig genom att lyssna",
+          "Lyssna på ordlistor på promenaden eller pendeln"
+        ],
+        [
+          "Rolig övning",
+          "Flashcards, para ihop, quiz och stavning"
+        ],
+        [
+          "Nyheter och egna texter",
+          "Läs nyheter eller klistra in text eller länk"
+        ],
+        [
+          "Påminnelser om repetition",
+          "Ord du missar kommer tillbaka snabbare"
+        ],
+        [
+          "Följ dina framsteg",
+          "Aktiva dagar, lyssnade minuter, sparade ord"
+        ]
+      ],
+      "a11yTitle": "Appbanner",
+      "a11yClose": "Stäng appbanner",
+      "a11yIcon": "Appikon"
+    },
+    "ta": {
+      "eyebrow": "எங்கள் <span class=\"hl\">இலவச</span> ஆப்பைப் பதிவிறக்குங்கள்",
+      "appTitle": "Subyz",
+      "hook": "கதைகள் மூலம் ஸ்பானிஷ் & ஆங்கிலம் கற்றுக்கொள்ளுங்கள்",
+      "storeSmall": "பதிவிறக்குங்கள்",
+      "free": "இலவசம்",
+      "trust": "விருந்தினராக இலவசமாகத் தொடங்குங்கள், பதிவு தேவையில்லை",
+      "features": [
+        [
+          "தினமும் புதிய கதைகள்",
+          "A1 நிலை முதல் சிறிய ஆடியோ கதைகள்"
+        ],
+        [
+          "தட்டி மொழிபெயருங்கள்",
+          "ஒரே தட்டலில் எந்தச் சொல்லையும் வாக்கியத்தையும் மொழிபெயருங்கள்"
+        ],
+        [
+          "100+ சொல் பட்டியல்கள்",
+          "CEFR நிலை மற்றும் தலைப்பு வாரியான தயார் பட்டியல்கள்"
+        ],
+        [
+          "கேட்டுக் கற்றுக்கொள்ளுங்கள்",
+          "நடைப்பயிற்சி அல்லது பயணத்தில் சொல் பட்டியல்களைக் கேளுங்கள்"
+        ],
+        [
+          "சுவாரஸ்யமான பயிற்சி",
+          "ஃபிளாஷ் கார்டுகள், பொருத்துதல், வினாடி வினா, எழுத்துப்பிழை"
+        ],
+        [
+          "செய்திகள் & உங்கள் உரைகள்",
+          "செய்திகளைப் படியுங்கள் அல்லது உரை, இணைப்பை ஒட்டுங்கள்"
+        ],
+        [
+          "மறுபார்வை நினைவூட்டல்கள்",
+          "தவறவிட்ட சொற்கள் விரைவில் மீண்டும் வரும்"
+        ],
+        [
+          "உங்கள் முன்னேற்றத்தைக் கண்காணியுங்கள்",
+          "செயலில் உள்ள நாட்கள், கேட்ட நிமிடங்கள், சேமித்த சொற்கள்"
+        ]
+      ],
+      "a11yTitle": "ஆப் பேனர்",
+      "a11yClose": "ஆப் பேனரை மூடு",
+      "a11yIcon": "ஆப் ஐகான்"
+    },
+    "te": {
+      "eyebrow": "మా <span class=\"hl\">ఉచిత</span> యాప్‌ను డౌన్‌లోడ్ చేయండి",
+      "appTitle": "Subyz",
+      "hook": "కథలతో స్పానిష్ & ఇంగ్లీష్ నేర్చుకోండి",
+      "storeSmall": "డౌన్‌లోడ్ చేయండి",
+      "free": "ఉచితం",
+      "trust": "అతిథిగా ఉచితంగా ప్రారంభించండి, సైన్-అప్ అవసరం లేదు",
+      "features": [
+        [
+          "ప్రతిరోజూ కొత్త కథలు",
+          "A1 స్థాయి నుండి చిన్న ఆడియో కథలు"
+        ],
+        [
+          "అనువదించడానికి ట్యాప్ చేయండి",
+          "ఒక్క ట్యాప్‌తో ఏ పదాన్నైనా, వాక్యాన్నైనా అనువదించండి"
+        ],
+        [
+          "100+ పద జాబితాలు",
+          "CEFR స్థాయి, అంశం వారీగా సిద్ధమైన జాబితాలు"
+        ],
+        [
+          "వింటూ నేర్చుకోండి",
+          "నడకలో లేదా ప్రయాణంలో పద జాబితాలను ఆడియోగా వినండి"
+        ],
+        [
+          "సరదా సాధన",
+          "ఫ్లాష్‌కార్డ్‌లు, జతపరచడం, క్విజ్‌లు, స్పెల్లింగ్"
+        ],
+        [
+          "వార్తలు & మీ సొంత పాఠ్యాలు",
+          "వార్తలు చదవండి లేదా ఏదైనా పాఠ్యం, లింక్ అతికించండి"
+        ],
+        [
+          "రివ్యూ రిమైండర్‌లు",
+          "మీరు మర్చిపోయిన పదాలు త్వరగా మళ్లీ వస్తాయి"
+        ],
+        [
+          "మీ ప్రగతిని ట్రాక్ చేయండి",
+          "యాక్టివ్ రోజులు, విన్న నిమిషాలు, సేవ్ చేసిన పదాలు"
+        ]
+      ],
+      "a11yTitle": "యాప్ బ్యానర్",
+      "a11yClose": "యాప్ బ్యానర్ మూసివేయండి",
+      "a11yIcon": "యాప్ ఐకాన్"
+    },
+    "th": {
+      "eyebrow": "ดาวน์โหลดแอป <span class=\"hl\">ฟรี</span> ของเรา",
+      "appTitle": "Subyz",
+      "hook": "เรียนภาษาสเปนและอังกฤษผ่านเรื่องสั้น",
+      "storeSmall": "ดาวน์โหลดบน",
+      "free": "ฟรี",
+      "trust": "เริ่มใช้ฟรีแบบผู้เยี่ยมชม ไม่ต้องสมัคร",
+      "features": [
+        [
+          "เรื่องใหม่ทุกวัน",
+          "เรื่องสั้นแบบเสียงตั้งแต่ระดับ A1 ขึ้นไป"
+        ],
+        [
+          "แตะเพื่อแปล",
+          "แปลคำหรือประโยคใดก็ได้ด้วยการแตะครั้งเดียว"
+        ],
+        [
+          "รายการคำศัพท์ 100+ ชุด",
+          "รายการสำเร็จรูปตามระดับ CEFR และหัวข้อ"
+        ],
+        [
+          "เรียนด้วยการฟัง",
+          "ฟังรายการคำศัพท์ขณะเดินเล่นหรือเดินทาง"
+        ],
+        [
+          "ฝึกฝนอย่างสนุก",
+          "แฟลชการ์ด จับคู่ แบบทดสอบ และการสะกดคำ"
+        ],
+        [
+          "ข่าวและข้อความของคุณเอง",
+          "อ่านข่าว หรือวางข้อความหรือลิงก์ใดก็ได้"
+        ],
+        [
+          "แจ้งเตือนให้ทบทวน",
+          "คำที่คุณจำไม่ได้จะกลับมาเร็วขึ้น"
+        ],
+        [
+          "ติดตามความก้าวหน้า",
+          "วันที่ใช้งาน นาทีที่ฟัง คำที่บันทึก"
+        ]
+      ],
+      "a11yTitle": "แบนเนอร์แอป",
+      "a11yClose": "ปิดแบนเนอร์แอป",
+      "a11yIcon": "ไอคอนแอป"
+    },
+    "tr": {
+      "eyebrow": "<span class=\"hl\">Ücretsiz</span> uygulamamızı indirin",
+      "appTitle": "Subyz",
+      "hook": "Hikâyelerle İspanyolca ve İngilizce öğrenin",
+      "storeSmall": "Şuradan indirin:",
+      "free": "Ücretsiz",
+      "trust": "Misafir olarak ücretsiz başlayın, kayıt gerekmez",
+      "features": [
+        [
+          "Her gün yeni hikâyeler",
+          "A1 seviyesinden itibaren kısa sesli hikâyeler"
+        ],
+        [
+          "Çevirmek için dokunun",
+          "Her kelimeyi veya cümleyi tek dokunuşla çevirin"
+        ],
+        [
+          "100+ kelime listesi",
+          "CEFR seviyesine ve konuya göre hazır listeler"
+        ],
+        [
+          "Dinleyerek öğrenin",
+          "Yürürken veya yolda kelime listelerini dinleyin"
+        ],
+        [
+          "Eğlenceli alıştırmalar",
+          "Kartlar, eşleştirme, testler ve yazım"
+        ],
+        [
+          "Haberler ve kendi metinleriniz",
+          "Haber okuyun ya da herhangi bir metin veya bağlantı yapıştırın"
+        ],
+        [
+          "Tekrar hatırlatıcıları",
+          "Bilemediğiniz kelimeler daha erken geri gelir"
+        ],
+        [
+          "İlerlemenizi takip edin",
+          "Aktif günler, dinlenen dakikalar, kaydedilen kelimeler"
+        ]
+      ],
+      "a11yTitle": "Uygulama afişi",
+      "a11yClose": "Uygulama afişini kapat",
+      "a11yIcon": "Uygulama simgesi"
+    },
+    "uk": {
+      "eyebrow": "Завантажте наш <span class=\"hl\">безкоштовний</span> застосунок",
+      "appTitle": "Subyz",
+      "hook": "Вчіть іспанську та англійську з історіями",
+      "storeSmall": "Завантажте в",
+      "free": "Безкоштовно",
+      "trust": "Почніть безкоштовно як гість, без реєстрації",
+      "features": [
+        [
+          "Нові історії щодня",
+          "Короткі аудіоісторії від рівня A1 і вище"
+        ],
+        [
+          "Торкніться, щоб перекласти",
+          "Перекладайте будь-яке слово чи речення одним дотиком"
+        ],
+        [
+          "100+ списків слів",
+          "Готові списки за рівнями CEFR і темами"
+        ],
+        [
+          "Вчіться на слух",
+          "Слухайте списки слів на прогулянці чи в дорозі"
+        ],
+        [
+          "Цікаві вправи",
+          "Картки, пари, вікторини та правопис"
+        ],
+        [
+          "Новини та власні тексти",
+          "Читайте новини або вставте будь-який текст чи посилання"
+        ],
+        [
+          "Нагадування про повторення",
+          "Слова, які ви не згадали, повертаються раніше"
+        ],
+        [
+          "Стежте за прогресом",
+          "Активні дні, хвилини прослуховування, збережені слова"
+        ]
+      ],
+      "a11yTitle": "Банер застосунку",
+      "a11yClose": "Закрити банер застосунку",
+      "a11yIcon": "Значок застосунку"
+    },
+    "ur": {
+      "dir": "rtl",
+      "eyebrow": "ہماری <span class=\"hl\">مفت</span> ایپ ڈاؤن لوڈ کریں",
+      "appTitle": "Subyz",
+      "hook": "کہانیوں کے ذریعے ہسپانوی اور انگریزی سیکھیں",
+      "storeSmall": "ڈاؤن لوڈ کریں",
+      "free": "مفت",
+      "trust": "مہمان کے طور پر مفت شروع کریں، سائن اپ کی ضرورت نہیں",
+      "features": [
+        [
+          "ہر روز نئی کہانیاں",
+          "A1 لیول سے آگے مختصر آڈیو کہانیاں"
+        ],
+        [
+          "ترجمے کے لیے ٹیپ کریں",
+          "ایک ٹیپ سے کسی بھی لفظ یا جملے کا ترجمہ کریں"
+        ],
+        [
+          "100+ الفاظ کی فہرستیں",
+          "CEFR لیول اور موضوع کے لحاظ سے تیار فہرستیں"
+        ],
+        [
+          "سن کر سیکھیں",
+          "سیر یا سفر میں الفاظ کی فہرستیں آڈیو میں سنیں"
+        ],
+        [
+          "دلچسپ مشق",
+          "فلیش کارڈز، جوڑ ملانا، کوئز اور ہجے"
+        ],
+        [
+          "خبریں اور آپ کے اپنے متن",
+          "خبریں پڑھیں یا کوئی بھی متن یا لنک پیسٹ کریں"
+        ],
+        [
+          "دہرائی کی یاد دہانیاں",
+          "جو الفاظ آپ بھول جائیں وہ جلد واپس آتے ہیں"
+        ],
+        [
+          "اپنی پیش رفت دیکھیں",
+          "فعال دن، سنے گئے منٹ، محفوظ الفاظ"
+        ]
+      ],
+      "a11yTitle": "ایپ بینر",
+      "a11yClose": "ایپ بینر بند کریں",
+      "a11yIcon": "ایپ آئیکن"
+    },
+    "vi": {
+      "eyebrow": "Tải ứng dụng <span class=\"hl\">miễn phí</span> của chúng tôi",
+      "appTitle": "Subyz",
+      "hook": "Học tiếng Tây Ban Nha & Anh qua truyện",
+      "storeSmall": "Tải xuống trên",
+      "free": "Miễn phí",
+      "trust": "Bắt đầu miễn phí với tư cách khách, không cần đăng ký",
+      "features": [
+        [
+          "Truyện mới mỗi ngày",
+          "Truyện audio ngắn từ trình độ A1 trở lên"
+        ],
+        [
+          "Chạm để dịch",
+          "Dịch bất kỳ từ hay câu nào chỉ với một chạm"
+        ],
+        [
+          "100+ danh sách từ",
+          "Danh sách soạn sẵn theo trình độ CEFR và chủ đề"
+        ],
+        [
+          "Học qua nghe",
+          "Nghe danh sách từ khi đi dạo hoặc trên đường"
+        ],
+        [
+          "Luyện tập vui nhộn",
+          "Thẻ ghi nhớ, nối từ, câu đố và chính tả"
+        ],
+        [
+          "Tin tức & văn bản của bạn",
+          "Đọc tin tức hoặc dán văn bản, liên kết bất kỳ"
+        ],
+        [
+          "Nhắc ôn tập",
+          "Từ bạn hay quên sẽ quay lại sớm hơn"
+        ],
+        [
+          "Theo dõi tiến độ",
+          "Ngày học, số phút đã nghe, từ đã lưu"
+        ]
+      ],
+      "a11yTitle": "Biểu ngữ ứng dụng",
+      "a11yClose": "Đóng biểu ngữ ứng dụng",
+      "a11yIcon": "Biểu tượng ứng dụng"
+    },
+    "zh-Hans": {
+      "eyebrow": "下载我们的<span class=\"hl\">免费</span>应用",
+      "appTitle": "Subyz",
+      "hook": "通过故事学习西班牙语和英语",
+      "storeSmall": "下载于",
+      "free": "免费",
+      "trust": "以访客身份免费开始，无需注册",
+      "features": [
+        [
+          "每天都有新故事",
+          "从 A1 级别起步的简短有声故事"
+        ],
+        [
+          "轻点即可翻译",
+          "轻点一下，翻译任意单词或句子"
+        ],
+        [
+          "100+ 个单词表",
+          "按 CEFR 级别和主题分类的现成词表"
+        ],
+        [
+          "边听边学",
+          "散步或通勤时收听单词表音频"
+        ],
+        [
+          "趣味练习",
+          "单词卡、配对、测验和拼写"
+        ],
+        [
+          "新闻与自选文本",
+          "阅读新闻，或粘贴任意文本或链接"
+        ],
+        [
+          "复习提醒",
+          "答错的单词会更早再次出现"
+        ],
+        [
+          "追踪学习进度",
+          "活跃天数、收听分钟数、已存单词"
+        ]
+      ],
+      "a11yTitle": "应用横幅",
+      "a11yClose": "关闭应用横幅",
+      "a11yIcon": "应用图标"
+    },
+    "zh-Hant": {
+      "eyebrow": "下載我們的<span class=\"hl\">免費</span>應用程式",
+      "appTitle": "Subyz",
+      "hook": "透過故事學習西班牙文和英文",
+      "storeSmall": "下載於",
+      "free": "免費",
+      "trust": "以訪客身分免費開始，無需註冊",
+      "features": [
+        [
+          "每天都有新故事",
+          "從 A1 程度起步的簡短有聲故事"
+        ],
+        [
+          "點一下即可翻譯",
+          "點一下，翻譯任何單字或句子"
+        ],
+        [
+          "100+ 個單字表",
+          "依 CEFR 程度與主題分類的現成單字表"
+        ],
+        [
+          "邊聽邊學",
+          "散步或通勤時聆聽單字表音訊"
+        ],
+        [
+          "趣味練習",
+          "字卡、配對、測驗和拼字"
+        ],
+        [
+          "新聞與自選文字",
+          "閱讀新聞，或貼上任何文字或連結"
+        ],
+        [
+          "複習提醒",
+          "答錯的單字會更快再次出現"
+        ],
+        [
+          "追蹤學習進度",
+          "活躍天數、聆聽分鐘數、已存單字"
+        ]
+      ],
+      "a11yTitle": "應用程式橫幅",
+      "a11yClose": "關閉應用程式橫幅",
+      "a11yIcon": "應用程式圖示"
+    }
+  }
+}

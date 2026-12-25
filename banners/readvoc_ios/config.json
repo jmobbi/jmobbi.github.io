@@ -1,0 +1,2000 @@
+{
+  "id": 9,
+  "version": 1,
+  "appId": "6823780966",
+  "scheme": "jmobbireadvoc",
+  "bundleID": "com.jmobbi.lingbo",
+  "storeUrl": "https://apps.apple.com/app/id6823780966",
+  "webSiteURL": "https://jmobbi.com",
+  "clickUrl": "action://click",
+  "closeUrl": "action://close",
+  "imageUrl": "action://image",
+  "indexPath": "index.html",
+  "iconPath": "resources/appicon.jpg",
+  "defaultLang": "en",
+  "languages": {
+    "ar": {
+      "dir": "rtl",
+      "eyebrow": "حمّل تطبيقنا <span class=\"hl\">المجاني</span>",
+      "appTitle": "Readvoc",
+      "hook": "اقرأ كتبًا إنجليزية وتعلّم كلمات جديدة",
+      "storeSmall": "حمّله من",
+      "free": "مجاني",
+      "trust": "مجاني · دون تسجيل · يعمل دون اتصال",
+      "features": [
+        [
+          "أكثر من 6000 كتاب كلاسيكي مجاني",
+          "Sherlock Holmes و«كبرياء وتحامل» والمزيد"
+        ],
+        [
+          "اضغط على أي كلمة لترجمتها",
+          "المعنى والأمثلة والنطق على الصفحة نفسها"
+        ],
+        [
+          "احتفظ بالكلمات التي تتعلمها",
+          "تُحفظ كل كلمة مع الجملة التي وردت فيها"
+        ],
+        [
+          "استمع إلى كلماتك أو اطبعها",
+          "شغّل قائمة كلماتك صوتيًا أو صدّرها بصيغة PDF"
+        ],
+        [
+          "اقرأ قليلًا كل يوم",
+          "أهداف يومية وتذكيرات وإحصاءات وسلاسل متتالية"
+        ],
+        [
+          "خصّص صفحتك",
+          "5 سمات و6 خطوط ونص وتباعد قابلان للتعديل"
+        ],
+        [
+          "كتبك الخاصة أيضًا",
+          "افتح ملفات EPUB وFB2 وTXT وPDF"
+        ],
+        [
+          "دون اتصال ودون حساب",
+          "اقرأ على متن الطائرة دون تسجيل"
+        ]
+      ],
+      "a11yTitle": "لافتة التطبيق",
+      "a11yClose": "إغلاق لافتة التطبيق",
+      "a11yIcon": "أيقونة التطبيق"
+    },
+    "bn": {
+      "eyebrow": "আমাদের <span class=\"hl\">ফ্রি</span> অ্যাপ ডাউনলোড করুন",
+      "appTitle": "Readvoc",
+      "hook": "ইংরেজি বই পড়ুন, নতুন শব্দ শিখুন",
+      "storeSmall": "ডাউনলোড করুন",
+      "free": "ফ্রি",
+      "trust": "বিনামূল্যে · সাইন-আপ নেই · অফলাইনে চলে",
+      "features": [
+        [
+          "৬,০০০+ বিনামূল্যের ক্লাসিক",
+          "Sherlock Holmes, প্রাইড অ্যান্ড প্রেজুডিস এবং আরও"
+        ],
+        [
+          "যেকোনো শব্দে ট্যাপ করে অনুবাদ",
+          "পাতাতেই অর্থ, উদাহরণ ও উচ্চারণ"
+        ],
+        [
+          "শেখা শব্দগুলো রেখে দিন",
+          "প্রতিটি শব্দ তার মূল বাক্যসহ সংরক্ষিত হয়"
+        ],
+        [
+          "শব্দ শুনুন বা প্রিন্ট করুন",
+          "শব্দতালিকা অডিওতে শুনুন বা PDF এক্সপোর্ট করুন"
+        ],
+        [
+          "প্রতিদিন একটু করে পড়ুন",
+          "দৈনিক লক্ষ্য, রিমাইন্ডার, পরিসংখ্যান ও স্ট্রিক"
+        ],
+        [
+          "পাতা সাজান নিজের মতো",
+          "৫টি থিম, ৬টি ফন্ট, পরিবর্তনযোগ্য লেখা ও ব্যবধান"
+        ],
+        [
+          "নিজের বইও পড়ুন",
+          "EPUB, FB2, TXT ও PDF ফাইল খুলুন"
+        ],
+        [
+          "অফলাইন, অ্যাকাউন্ট ছাড়াই",
+          "বিমানেও পড়ুন, সাইন-আপের দরকার নেই"
+        ]
+      ],
+      "a11yTitle": "অ্যাপ ব্যানার",
+      "a11yClose": "অ্যাপ ব্যানার বন্ধ করুন",
+      "a11yIcon": "অ্যাপ আইকন"
+    },
+    "ca": {
+      "eyebrow": "Baixa la nostra app <span class=\"hl\">gratuïta</span>",
+      "appTitle": "Readvoc",
+      "hook": "Llegeix llibres en anglès i aprèn paraules noves",
+      "storeSmall": "Baixa-la a l’",
+      "free": "Gratis",
+      "trust": "Gratis · Sense registre · Funciona fora de línia",
+      "features": [
+        [
+          "Més de 6.000 clàssics gratis",
+          "Sherlock Holmes, Orgull i prejudici i més"
+        ],
+        [
+          "Toca una paraula per traduir-la",
+          "Significat, exemples i pronúncia a la pàgina"
+        ],
+        [
+          "Desa les paraules que aprens",
+          "Cada paraula es desa amb la frase d'on surt"
+        ],
+        [
+          "Escolta o imprimeix les paraules",
+          "Escolta la llista en àudio o exporta-la en PDF"
+        ],
+        [
+          "Llegeix una mica cada dia",
+          "Objectius diaris, recordatoris, estadístiques i ratxes"
+        ],
+        [
+          "Personalitza la pàgina",
+          "5 temes, 6 tipus de lletra, text i espaiat ajustables"
+        ],
+        [
+          "També els teus llibres",
+          "Obre fitxers EPUB, FB2, TXT i PDF"
+        ],
+        [
+          "Fora de línia, sense compte",
+          "Llegeix a l'avió, sense registre"
+        ]
+      ],
+      "a11yTitle": "Bàner de l’app",
+      "a11yClose": "Tanca el bàner de l’app",
+      "a11yIcon": "Icona de l’app"
+    },
+    "cs": {
+      "eyebrow": "Stáhněte si naši <span class=\"hl\">bezplatnou</span> aplikaci",
+      "appTitle": "Readvoc",
+      "hook": "Čtěte anglické knihy a učte se nová slova",
+      "storeSmall": "Stáhnout na",
+      "free": "Zdarma",
+      "trust": "Zdarma · Bez registrace · Funguje offline",
+      "features": [
+        [
+          "6 000+ klasických knih zdarma",
+          "Sherlock Holmes, Pýcha a předsudek a další"
+        ],
+        [
+          "Klepnutím přeložte jakékoli slovo",
+          "Význam, příklady a výslovnost přímo na stránce"
+        ],
+        [
+          "Uchovejte si naučená slova",
+          "Každé slovo se uloží s větou, ze které pochází"
+        ],
+        [
+          "Poslouchejte nebo tiskněte slova",
+          "Přehrajte si seznam slov nebo ho exportujte do PDF"
+        ],
+        [
+          "Čtěte každý den kousek",
+          "Denní cíle, připomínky, statistiky a série"
+        ],
+        [
+          "Stránka podle vás",
+          "5 motivů, 6 písem, nastavitelný text a řádkování"
+        ],
+        [
+          "I vaše vlastní knihy",
+          "Otevírejte soubory EPUB, FB2, TXT a PDF"
+        ],
+        [
+          "Offline, bez účtu",
+          "Čtěte v letadle, bez registrace"
+        ]
+      ],
+      "a11yTitle": "Banner aplikace",
+      "a11yClose": "Zavřít banner aplikace",
+      "a11yIcon": "Ikona aplikace"
+    },
+    "da": {
+      "eyebrow": "Download vores <span class=\"hl\">gratis</span> app",
+      "appTitle": "Readvoc",
+      "hook": "Læs engelske bøger, og lær nye ord",
+      "storeSmall": "Hent i",
+      "free": "Gratis",
+      "trust": "Gratis · Ingen tilmelding · Virker offline",
+      "features": [
+        [
+          "6.000+ gratis klassikere",
+          "Sherlock Holmes, Stolthed og fordom og mere"
+        ],
+        [
+          "Tryk på et ord for at oversætte",
+          "Betydning, eksempler og udtale på siden"
+        ],
+        [
+          "Gem de ord, du lærer",
+          "Hvert ord gemmes med den sætning, det stammer fra"
+        ],
+        [
+          "Lyt til eller udskriv dine ord",
+          "Afspil ordlisten som lyd, eller eksportér en PDF"
+        ],
+        [
+          "Læs lidt hver dag",
+          "Daglige mål, påmindelser, statistik og stimer"
+        ],
+        [
+          "Gør siden til din egen",
+          "5 temaer, 6 skrifttyper, justerbar tekst og afstand"
+        ],
+        [
+          "Også dine egne bøger",
+          "Åbn EPUB-, FB2-, TXT- og PDF-filer"
+        ],
+        [
+          "Offline, ingen konto",
+          "Læs i flyet – uden tilmelding"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Luk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "de": {
+      "eyebrow": "Lade unsere <span class=\"hl\">kostenlose</span> App",
+      "appTitle": "Readvoc",
+      "hook": "Englische Bücher lesen, neue Wörter lernen",
+      "storeSmall": "Laden im",
+      "free": "Gratis",
+      "trust": "Kostenlos · Ohne Anmeldung · Funktioniert offline",
+      "features": [
+        [
+          "6.000+ kostenlose Klassiker",
+          "Sherlock Holmes, Stolz und Vorurteil u. v. m."
+        ],
+        [
+          "Jedes Wort per Tipp übersetzen",
+          "Bedeutung, Beispiele und Aussprache auf der Seite"
+        ],
+        [
+          "Gelernte Wörter behalten",
+          "Jedes Wort wird mit seinem Satz gespeichert"
+        ],
+        [
+          "Wörter anhören oder drucken",
+          "Wortliste als Audio abspielen oder als PDF exportieren"
+        ],
+        [
+          "Jeden Tag ein bisschen lesen",
+          "Tagesziele, Erinnerungen, Statistiken und Serien"
+        ],
+        [
+          "Deine Seite, dein Stil",
+          "5 Themes, 6 Schriften, anpassbarer Text und Abstand"
+        ],
+        [
+          "Auch deine eigenen Bücher",
+          "EPUB-, FB2-, TXT- und PDF-Dateien öffnen"
+        ],
+        [
+          "Offline, ohne Konto",
+          "Im Flugzeug lesen, ohne Anmeldung"
+        ]
+      ],
+      "a11yTitle": "App-Banner",
+      "a11yClose": "App-Banner schließen",
+      "a11yIcon": "App-Symbol"
+    },
+    "el": {
+      "eyebrow": "Κατεβάστε τη <span class=\"hl\">δωρεάν</span> εφαρμογή μας",
+      "appTitle": "Readvoc",
+      "hook": "Διαβάστε αγγλικά βιβλία, μάθετε νέες λέξεις",
+      "storeSmall": "Κατεβάστε το από το",
+      "free": "Δωρεάν",
+      "trust": "Δωρεάν · Χωρίς εγγραφή · Λειτουργεί εκτός σύνδεσης",
+      "features": [
+        [
+          "6.000+ δωρεάν κλασικά έργα",
+          "Sherlock Holmes, Περηφάνια και προκατάληψη κ.ά."
+        ],
+        [
+          "Πατήστε μια λέξη για μετάφραση",
+          "Σημασία, παραδείγματα και προφορά στη σελίδα"
+        ],
+        [
+          "Κρατήστε τις λέξεις που μαθαίνετε",
+          "Κάθε λέξη αποθηκεύεται με την πρότασή της"
+        ],
+        [
+          "Ακούστε ή εκτυπώστε τις λέξεις",
+          "Ακούστε τη λίστα σας ή εξαγάγετέ τη σε PDF"
+        ],
+        [
+          "Διαβάζετε λίγο κάθε μέρα",
+          "Ημερήσιοι στόχοι, υπενθυμίσεις, στατιστικά, σερί"
+        ],
+        [
+          "Η σελίδα όπως τη θέλετε",
+          "5 θέματα, 6 γραμματοσειρές, ρυθμιζόμενο κείμενο και διάστιχο"
+        ],
+        [
+          "Και τα δικά σας βιβλία",
+          "Ανοίξτε αρχεία EPUB, FB2, TXT και PDF"
+        ],
+        [
+          "Εκτός σύνδεσης, χωρίς λογαριασμό",
+          "Διαβάστε στο αεροπλάνο, χωρίς εγγραφή"
+        ]
+      ],
+      "a11yTitle": "Μπάνερ εφαρμογής",
+      "a11yClose": "Κλείσιμο μπάνερ εφαρμογής",
+      "a11yIcon": "Εικονίδιο εφαρμογής"
+    },
+    "en": {
+      "eyebrow": "Download our <span class=\"hl\">Free</span> App",
+      "appTitle": "Readvoc",
+      "hook": "Read English books and learn new words",
+      "storeSmall": "Download on the",
+      "free": "Free",
+      "trust": "Free · No sign-up · Works offline",
+      "features": [
+        [
+          "6,000+ free classics",
+          "Sherlock Holmes, Pride and Prejudice and more"
+        ],
+        [
+          "Tap any word to translate",
+          "Meaning, examples and pronunciation on the page"
+        ],
+        [
+          "Keep the words you learn",
+          "Each word is saved with the sentence it came from"
+        ],
+        [
+          "Listen or print your words",
+          "Play your word list as audio or export a PDF"
+        ],
+        [
+          "Read a little every day",
+          "Daily goals, reminders, stats and streaks"
+        ],
+        [
+          "Make the page yours",
+          "5 themes, 6 fonts, adjustable text and spacing"
+        ],
+        [
+          "Your own books too",
+          "Open EPUB, FB2, TXT and PDF files"
+        ],
+        [
+          "Offline, no account",
+          "Read on a plane, no sign-up needed"
+        ]
+      ],
+      "a11yTitle": "App banner",
+      "a11yClose": "Close app banner",
+      "a11yIcon": "App icon"
+    },
+    "es": {
+      "eyebrow": "Descarga nuestra app <span class=\"hl\">gratis</span>",
+      "appTitle": "Readvoc",
+      "hook": "Lee libros en inglés y aprende palabras nuevas",
+      "storeSmall": "Descárgala en el",
+      "free": "Gratis",
+      "trust": "Gratis · Sin registro · Funciona sin conexión",
+      "features": [
+        [
+          "Más de 6000 clásicos gratis",
+          "Sherlock Holmes, Orgullo y prejuicio y más"
+        ],
+        [
+          "Toca una palabra para traducirla",
+          "Significado, ejemplos y pronunciación en la página"
+        ],
+        [
+          "Guarda las palabras que aprendes",
+          "Cada palabra se guarda con su frase original"
+        ],
+        [
+          "Escucha o imprime tus palabras",
+          "Escucha tu lista en audio o expórtala en PDF"
+        ],
+        [
+          "Lee un poco cada día",
+          "Metas diarias, recordatorios, estadísticas y rachas"
+        ],
+        [
+          "Personaliza la página",
+          "5 temas, 6 fuentes, texto y espaciado ajustables"
+        ],
+        [
+          "También tus propios libros",
+          "Abre archivos EPUB, FB2, TXT y PDF"
+        ],
+        [
+          "Sin conexión ni cuenta",
+          "Lee en el avión, sin registro"
+        ]
+      ],
+      "a11yTitle": "Banner de la app",
+      "a11yClose": "Cerrar banner de la app",
+      "a11yIcon": "Icono de la app"
+    },
+    "fi": {
+      "eyebrow": "Lataa <span class=\"hl\">ilmainen</span> sovelluksemme",
+      "appTitle": "Readvoc",
+      "hook": "Lue kirjoja englanniksi ja opi uusia sanoja",
+      "storeSmall": "Lataa",
+      "free": "Ilmainen",
+      "trust": "Ilmainen · Ei rekisteröitymistä · Toimii offline",
+      "features": [
+        [
+          "Yli 6 000 ilmaista klassikkoa",
+          "Sherlock Holmes, Ylpeys ja ennakkoluulo ja muita"
+        ],
+        [
+          "Käännä sana napauttamalla",
+          "Merkitys, esimerkit ja ääntämys sivulla"
+        ],
+        [
+          "Säilytä oppimasi sanat",
+          "Jokainen sana tallentuu lauseineen"
+        ],
+        [
+          "Kuuntele tai tulosta sanasi",
+          "Toista sanalista äänenä tai vie se PDF-tiedostoksi"
+        ],
+        [
+          "Lue vähän joka päivä",
+          "Päivätavoitteet, muistutukset, tilastot ja putket"
+        ],
+        [
+          "Tee sivusta omasi",
+          "5 teemaa, 6 fonttia, säädettävä teksti ja välistys"
+        ],
+        [
+          "Myös omat kirjasi",
+          "Avaa EPUB-, FB2-, TXT- ja PDF-tiedostoja"
+        ],
+        [
+          "Offline, ilman tiliä",
+          "Lue lentokoneessa, ei rekisteröitymistä"
+        ]
+      ],
+      "a11yTitle": "Sovelluksen banneri",
+      "a11yClose": "Sulje sovelluksen banneri",
+      "a11yIcon": "Sovelluksen kuvake"
+    },
+    "fr": {
+      "eyebrow": "Téléchargez notre appli <span class=\"hl\">gratuite</span>",
+      "appTitle": "Readvoc",
+      "hook": "Lisez en anglais et apprenez de nouveaux mots",
+      "storeSmall": "Télécharger dans l’",
+      "free": "Gratuit",
+      "trust": "Gratuit · Sans inscription · Hors ligne",
+      "features": [
+        [
+          "Plus de 6 000 classiques gratuits",
+          "Sherlock Holmes, Orgueil et Préjugés et plus"
+        ],
+        [
+          "Touchez un mot pour le traduire",
+          "Sens, exemples et prononciation sur la page"
+        ],
+        [
+          "Gardez les mots appris",
+          "Chaque mot est enregistré avec sa phrase d'origine"
+        ],
+        [
+          "Écoutez ou imprimez vos mots",
+          "Écoutez votre liste en audio ou exportez-la en PDF"
+        ],
+        [
+          "Lisez un peu chaque jour",
+          "Objectifs, rappels, stats et séries quotidiennes"
+        ],
+        [
+          "Une page à votre goût",
+          "5 thèmes, 6 polices, texte et interligne réglables"
+        ],
+        [
+          "Vos propres livres aussi",
+          "Ouvrez des fichiers EPUB, FB2, TXT et PDF"
+        ],
+        [
+          "Hors ligne, sans compte",
+          "Lisez en avion, sans inscription"
+        ]
+      ],
+      "a11yTitle": "Bannière de l’app",
+      "a11yClose": "Fermer la bannière de l’app",
+      "a11yIcon": "Icône de l’app"
+    },
+    "gu": {
+      "eyebrow": "અમારી <span class=\"hl\">મફત</span> એપ ડાઉનલોડ કરો",
+      "appTitle": "Readvoc",
+      "hook": "અંગ્રેજી પુસ્તકો વાંચો અને નવા શબ્દો શીખો",
+      "storeSmall": "ડાઉનલોડ કરો",
+      "free": "મફત",
+      "trust": "મફત · સાઇન-અપ નહીં · ઑફલાઇન ચાલે",
+      "features": [
+        [
+          "6,000+ મફત ક્લાસિક પુસ્તકો",
+          "Sherlock Holmes, પ્રાઇડ એન્ડ પ્રેજુડિસ અને વધુ"
+        ],
+        [
+          "અનુવાદ માટે કોઈપણ શબ્દ પર ટૅપ કરો",
+          "પેજ પર જ અર્થ, ઉદાહરણો અને ઉચ્ચાર"
+        ],
+        [
+          "શીખેલા શબ્દો સાચવો",
+          "દરેક શબ્દ તેના મૂળ વાક્ય સાથે સચવાય છે"
+        ],
+        [
+          "શબ્દો સાંભળો અથવા પ્રિન્ટ કરો",
+          "શબ્દ યાદી ઑડિયોમાં સાંભળો અથવા PDF એક્સપોર્ટ કરો"
+        ],
+        [
+          "દરરોજ થોડું વાંચો",
+          "દૈનિક લક્ષ્ય, રિમાઇન્ડર, આંકડા અને સ્ટ્રીક"
+        ],
+        [
+          "પેજને તમારી રીતે સજાવો",
+          "5 થીમ, 6 ફોન્ટ, એડજસ્ટ થાય તેવું લખાણ અને અંતર"
+        ],
+        [
+          "તમારા પોતાના પુસ્તકો પણ",
+          "EPUB, FB2, TXT અને PDF ફાઇલો ખોલો"
+        ],
+        [
+          "ઑફલાઇન, એકાઉન્ટ વિના",
+          "વિમાનમાં વાંચો, સાઇન-અપની જરૂર નથી"
+        ]
+      ],
+      "a11yTitle": "એપ બેનર",
+      "a11yClose": "એપ બેનર બંધ કરો",
+      "a11yIcon": "એપ આઇકન"
+    },
+    "he": {
+      "dir": "rtl",
+      "eyebrow": "הורידו את האפליקציה <span class=\"hl\">החינמית</span> שלנו",
+      "appTitle": "Readvoc",
+      "hook": "קראו ספרים באנגלית ולמדו מילים חדשות",
+      "storeSmall": "הורידו מ־",
+      "free": "חינם",
+      "trust": "חינם · ללא הרשמה · עובד במצב לא מקוון",
+      "features": [
+        [
+          "6,000+ קלאסיקות בחינם",
+          "Sherlock Holmes, גאווה ודעה קדומה ועוד"
+        ],
+        [
+          "הקישו על מילה לתרגום",
+          "פירוש, דוגמאות והגייה ישירות בעמוד"
+        ],
+        [
+          "שמרו את המילים שלמדתם",
+          "כל מילה נשמרת עם המשפט שממנו הגיעה"
+        ],
+        [
+          "האזינו למילים או הדפיסו",
+          "השמיעו את רשימת המילים או ייצאו ל-PDF"
+        ],
+        [
+          "קראו קצת בכל יום",
+          "יעדים יומיים, תזכורות, סטטיסטיקות ורצפים"
+        ],
+        [
+          "עצבו את העמוד כרצונכם",
+          "5 ערכות נושא, 6 גופנים, גודל טקסט ומרווחים"
+        ],
+        [
+          "גם הספרים שלכם",
+          "פתחו קובצי EPUB, FB2, TXT ו-PDF"
+        ],
+        [
+          "לא מקוון, ללא חשבון",
+          "קראו גם בטיסה, ללא הרשמה"
+        ]
+      ],
+      "a11yTitle": "באנר האפליקציה",
+      "a11yClose": "סגירת באנר האפליקציה",
+      "a11yIcon": "סמל האפליקציה"
+    },
+    "hi": {
+      "eyebrow": "हमारा <span class=\"hl\">मुफ़्त</span> ऐप डाउनलोड करें",
+      "appTitle": "Readvoc",
+      "hook": "अंग्रेज़ी किताबें पढ़ें और नए शब्द सीखें",
+      "storeSmall": "डाउनलोड करें",
+      "free": "मुफ़्त",
+      "trust": "मुफ़्त · साइन-अप नहीं · ऑफ़लाइन चलता है",
+      "features": [
+        [
+          "6,000+ मुफ़्त क्लासिक्स",
+          "Sherlock Holmes, Pride and Prejudice और भी बहुत कुछ"
+        ],
+        [
+          "अनुवाद के लिए शब्द पर टैप करें",
+          "अर्थ, उदाहरण और उच्चारण उसी पेज पर"
+        ],
+        [
+          "सीखे गए शब्द सहेजें",
+          "हर शब्द अपने मूल वाक्य के साथ सहेजा जाता है"
+        ],
+        [
+          "शब्द सुनें या प्रिंट करें",
+          "शब्द सूची ऑडियो में सुनें या PDF एक्सपोर्ट करें"
+        ],
+        [
+          "रोज़ थोड़ा-थोड़ा पढ़ें",
+          "दैनिक लक्ष्य, रिमाइंडर, आँकड़े और स्ट्रीक"
+        ],
+        [
+          "पेज को अपने अनुसार बनाएँ",
+          "5 थीम, 6 फ़ॉन्ट, टेक्स्ट और स्पेसिंग समायोजित करें"
+        ],
+        [
+          "आपकी अपनी किताबें भी",
+          "EPUB, FB2, TXT और PDF फ़ाइलें खोलें"
+        ],
+        [
+          "ऑफ़लाइन, बिना अकाउंट",
+          "हवाई जहाज़ में भी पढ़ें, साइन-अप की ज़रूरत नहीं"
+        ]
+      ],
+      "a11yTitle": "ऐप बैनर",
+      "a11yClose": "ऐप बैनर बंद करें",
+      "a11yIcon": "ऐप आइकन"
+    },
+    "hr": {
+      "eyebrow": "Preuzmite našu <span class=\"hl\">besplatnu</span> aplikaciju",
+      "appTitle": "Readvoc",
+      "hook": "Čitajte knjige na engleskom i učite nove riječi",
+      "storeSmall": "Preuzmite na",
+      "free": "Besplatno",
+      "trust": "Besplatno · Bez registracije · Radi izvanmrežno",
+      "features": [
+        [
+          "6.000+ besplatnih klasika",
+          "Sherlock Holmes, Ponos i predrasude i drugi"
+        ],
+        [
+          "Dodirnite riječ za prijevod",
+          "Značenje, primjeri i izgovor na samoj stranici"
+        ],
+        [
+          "Čuvajte naučene riječi",
+          "Svaka riječ sprema se s rečenicom iz koje potječe"
+        ],
+        [
+          "Slušajte ili ispišite riječi",
+          "Slušajte popis riječi ili ga izvezite u PDF"
+        ],
+        [
+          "Čitajte pomalo svaki dan",
+          "Dnevni ciljevi, podsjetnici, statistika i nizovi"
+        ],
+        [
+          "Prilagodite stranicu sebi",
+          "5 tema, 6 fontova, prilagodljiv tekst i razmak"
+        ],
+        [
+          "I vaše vlastite knjige",
+          "Otvarajte EPUB, FB2, TXT i PDF datoteke"
+        ],
+        [
+          "Izvanmrežno, bez računa",
+          "Čitajte i u avionu, bez registracije"
+        ]
+      ],
+      "a11yTitle": "Banner aplikacije",
+      "a11yClose": "Zatvori banner aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "hu": {
+      "eyebrow": "Töltsd le <span class=\"hl\">ingyenes</span> alkalmazásunkat",
+      "appTitle": "Readvoc",
+      "hook": "Olvass angol könyveket, tanulj új szavakat",
+      "storeSmall": "Töltsd le innen:",
+      "free": "Ingyenes",
+      "trust": "Ingyenes · Regisztráció nélkül · Offline is működik",
+      "features": [
+        [
+          "6000+ ingyenes klasszikus",
+          "Sherlock Holmes, Büszkeség és balítélet és még sok más"
+        ],
+        [
+          "Koppints a szóra a fordításhoz",
+          "Jelentés, példák és kiejtés az oldalon"
+        ],
+        [
+          "Őrizd meg a tanult szavakat",
+          "Minden szó a saját mondatával együtt mentődik"
+        ],
+        [
+          "Hallgasd vagy nyomtasd ki",
+          "Hallgasd a szólistát, vagy exportáld PDF-be"
+        ],
+        [
+          "Olvass egy kicsit minden nap",
+          "Napi célok, emlékeztetők, statisztikák, sorozatok"
+        ],
+        [
+          "Szabd magadra az oldalt",
+          "5 téma, 6 betűtípus, állítható szöveg és térköz"
+        ],
+        [
+          "A saját könyveid is",
+          "Nyiss meg EPUB, FB2, TXT és PDF fájlokat"
+        ],
+        [
+          "Offline, fiók nélkül",
+          "Olvass a repülőn is, regisztráció nélkül"
+        ]
+      ],
+      "a11yTitle": "Alkalmazásbanner",
+      "a11yClose": "Alkalmazásbanner bezárása",
+      "a11yIcon": "Alkalmazásikon"
+    },
+    "id": {
+      "eyebrow": "Unduh aplikasi <span class=\"hl\">gratis</span> kami",
+      "appTitle": "Readvoc",
+      "hook": "Baca buku bahasa Inggris dan pelajari kata baru",
+      "storeSmall": "Unduh di",
+      "free": "Gratis",
+      "trust": "Gratis · Tanpa daftar · Bisa offline",
+      "features": [
+        [
+          "6.000+ buku klasik gratis",
+          "Sherlock Holmes, Pride and Prejudice, dan lainnya"
+        ],
+        [
+          "Ketuk kata untuk menerjemahkan",
+          "Arti, contoh, dan pelafalan langsung di halaman"
+        ],
+        [
+          "Simpan kata yang Anda pelajari",
+          "Setiap kata disimpan bersama kalimat asalnya"
+        ],
+        [
+          "Dengarkan atau cetak kata",
+          "Putar daftar kata sebagai audio atau ekspor ke PDF"
+        ],
+        [
+          "Membaca sedikit setiap hari",
+          "Target harian, pengingat, statistik, dan streak"
+        ],
+        [
+          "Atur halaman sesuka Anda",
+          "5 tema, 6 font, ukuran teks dan spasi yang bisa diatur"
+        ],
+        [
+          "Buku Anda sendiri juga bisa",
+          "Buka file EPUB, FB2, TXT, dan PDF"
+        ],
+        [
+          "Offline, tanpa akun",
+          "Baca di pesawat, tanpa perlu daftar"
+        ]
+      ],
+      "a11yTitle": "Banner aplikasi",
+      "a11yClose": "Tutup banner aplikasi",
+      "a11yIcon": "Ikon aplikasi"
+    },
+    "it": {
+      "eyebrow": "Scarica la nostra app <span class=\"hl\">gratuita</span>",
+      "appTitle": "Readvoc",
+      "hook": "Leggi libri in inglese e impara nuove parole",
+      "storeSmall": "Scarica su",
+      "free": "Gratis",
+      "trust": "Gratis · Senza registrazione · Funziona offline",
+      "features": [
+        [
+          "Oltre 6.000 classici gratis",
+          "Sherlock Holmes, Orgoglio e pregiudizio e altri"
+        ],
+        [
+          "Tocca una parola per tradurla",
+          "Significato, esempi e pronuncia sulla pagina"
+        ],
+        [
+          "Conserva le parole imparate",
+          "Ogni parola è salvata con la frase da cui proviene"
+        ],
+        [
+          "Ascolta o stampa le parole",
+          "Ascolta la tua lista in audio o esportala in PDF"
+        ],
+        [
+          "Leggi un po' ogni giorno",
+          "Obiettivi giornalieri, promemoria, statistiche e serie"
+        ],
+        [
+          "Personalizza la pagina",
+          "5 temi, 6 font, testo e spaziatura regolabili"
+        ],
+        [
+          "Anche i tuoi libri",
+          "Apri file EPUB, FB2, TXT e PDF"
+        ],
+        [
+          "Offline, senza account",
+          "Leggi anche in aereo, senza registrazione"
+        ]
+      ],
+      "a11yTitle": "Banner dell’app",
+      "a11yClose": "Chiudi il banner dell’app",
+      "a11yIcon": "Icona dell’app"
+    },
+    "ja": {
+      "eyebrow": "<span class=\"hl\">無料</span>アプリをダウンロード",
+      "appTitle": "Readvoc",
+      "hook": "英語の本を読んで新しい単語を覚えよう",
+      "storeSmall": "ダウンロード：",
+      "free": "無料",
+      "trust": "無料 · 登録不要 · オフライン対応",
+      "features": [
+        [
+          "6,000冊以上の無料名作",
+          "Sherlock Holmes、『高慢と偏見』など"
+        ],
+        [
+          "単語をタップして翻訳",
+          "意味・例文・発音をページ上で確認"
+        ],
+        [
+          "覚えた単語を保存",
+          "単語は出てきた文と一緒に保存"
+        ],
+        [
+          "単語を聴く・印刷する",
+          "単語リストを音声で再生、PDFで書き出し"
+        ],
+        [
+          "毎日少しずつ読書",
+          "毎日の目標、リマインダー、統計、連続記録"
+        ],
+        [
+          "ページを自分好みに",
+          "5つのテーマ、6種類のフォント、文字と行間を調整"
+        ],
+        [
+          "手持ちの本も読める",
+          "EPUB、FB2、TXT、PDFファイルに対応"
+        ],
+        [
+          "オフライン、アカウント不要",
+          "機内でも読める、登録不要"
+        ]
+      ],
+      "a11yTitle": "アプリバナー",
+      "a11yClose": "アプリバナーを閉じる",
+      "a11yIcon": "アプリアイコン"
+    },
+    "kn": {
+      "eyebrow": "ನಮ್ಮ <span class=\"hl\">ಉಚಿತ</span> ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "appTitle": "Readvoc",
+      "hook": "ಇಂಗ್ಲಿಷ್ ಪುಸ್ತಕ ಓದಿ, ಹೊಸ ಪದಗಳನ್ನು ಕಲಿಯಿರಿ",
+      "storeSmall": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "free": "ಉಚಿತ",
+      "trust": "ಉಚಿತ · ಸೈನ್-ಅಪ್ ಬೇಡ · ಆಫ್‌ಲೈನ್‌ನಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+      "features": [
+        [
+          "6,000+ ಉಚಿತ ಕ್ಲಾಸಿಕ್‌ಗಳು",
+          "Sherlock Holmes, Pride and Prejudice ಮತ್ತು ಇನ್ನಷ್ಟು"
+        ],
+        [
+          "ಅನುವಾದಕ್ಕೆ ಪದವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ",
+          "ಅರ್ಥ, ಉದಾಹರಣೆ ಮತ್ತು ಉಚ್ಚಾರಣೆ ಅದೇ ಪುಟದಲ್ಲಿ"
+        ],
+        [
+          "ಕಲಿತ ಪದಗಳನ್ನು ಉಳಿಸಿ",
+          "ಪ್ರತಿ ಪದವೂ ಅದರ ಮೂಲ ವಾಕ್ಯದೊಂದಿಗೆ ಉಳಿಯುತ್ತದೆ"
+        ],
+        [
+          "ಪದಗಳನ್ನು ಆಲಿಸಿ ಅಥವಾ ಮುದ್ರಿಸಿ",
+          "ಪದ ಪಟ್ಟಿಯನ್ನು ಆಡಿಯೊ ಆಗಿ ಕೇಳಿ ಅಥವಾ PDF ರಫ್ತು ಮಾಡಿ"
+        ],
+        [
+          "ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಓದಿ",
+          "ದೈನಂದಿನ ಗುರಿಗಳು, ಜ್ಞಾಪನೆಗಳು, ಅಂಕಿಅಂಶ ಮತ್ತು ಸ್ಟ್ರೀಕ್‌ಗಳು"
+        ],
+        [
+          "ಪುಟವನ್ನು ನಿಮ್ಮಂತೆ ಮಾಡಿ",
+          "5 ಥೀಮ್, 6 ಫಾಂಟ್, ಪಠ್ಯ ಮತ್ತು ಅಂತರ ಹೊಂದಿಸಿ"
+        ],
+        [
+          "ನಿಮ್ಮ ಸ್ವಂತ ಪುಸ್ತಕಗಳೂ",
+          "EPUB, FB2, TXT ಮತ್ತು PDF ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ"
+        ],
+        [
+          "ಆಫ್‌ಲೈನ್, ಖಾತೆ ಬೇಡ",
+          "ವಿಮಾನದಲ್ಲೂ ಓದಿ, ಸೈನ್-ಅಪ್ ಬೇಡ"
+        ]
+      ],
+      "a11yTitle": "ಆ್ಯಪ್ ಬ್ಯಾನರ್",
+      "a11yClose": "ಆ್ಯಪ್ ಬ್ಯಾನರ್ ಮುಚ್ಚಿ",
+      "a11yIcon": "ಆ್ಯಪ್ ಐಕಾನ್"
+    },
+    "ko": {
+      "eyebrow": "<span class=\"hl\">무료</span> 앱을 다운로드하세요",
+      "appTitle": "Readvoc",
+      "hook": "영어 원서를 읽고 새 단어를 배우세요",
+      "storeSmall": "다운로드:",
+      "free": "무료",
+      "trust": "무료 · 가입 불필요 · 오프라인 지원",
+      "features": [
+        [
+          "6,000권 이상의 무료 고전",
+          "Sherlock Holmes, 오만과 편견 등"
+        ],
+        [
+          "단어를 탭하여 번역",
+          "뜻, 예문, 발음을 페이지에서 바로 확인"
+        ],
+        [
+          "배운 단어 저장",
+          "단어마다 원래 문장과 함께 저장"
+        ],
+        [
+          "단어 듣기 또는 인쇄",
+          "단어장을 오디오로 듣거나 PDF로 내보내기"
+        ],
+        [
+          "매일 조금씩 읽기",
+          "일일 목표, 알림, 통계, 연속 기록"
+        ],
+        [
+          "나만의 페이지 꾸미기",
+          "테마 5개, 글꼴 6개, 글자 크기와 간격 조절"
+        ],
+        [
+          "내 책도 읽기",
+          "EPUB, FB2, TXT, PDF 파일 열기"
+        ],
+        [
+          "오프라인, 계정 불필요",
+          "비행기에서도 가입 없이 읽기"
+        ]
+      ],
+      "a11yTitle": "앱 배너",
+      "a11yClose": "앱 배너 닫기",
+      "a11yIcon": "앱 아이콘"
+    },
+    "ml": {
+      "eyebrow": "ഞങ്ങളുടെ <span class=\"hl\">സൗജന്യ</span> ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ",
+      "appTitle": "Readvoc",
+      "hook": "ഇംഗ്ലീഷ് പുസ്തകങ്ങൾ വായിച്ച് പുതിയ വാക്കുകൾ പഠിക്കൂ",
+      "storeSmall": "ഡൗൺലോഡ് ചെയ്യൂ",
+      "free": "സൗജന്യം",
+      "trust": "സൗജന്യം · സൈൻ-അപ്പ് വേണ്ട · ഓഫ്‌ലൈനിലും പ്രവർത്തിക്കും",
+      "features": [
+        [
+          "6,000+ സൗജന്യ ക്ലാസിക്കുകൾ",
+          "Sherlock Holmes, Pride and Prejudice എന്നിവയും മറ്റും"
+        ],
+        [
+          "വിവർത്തനത്തിന് വാക്കിൽ ടാപ്പ് ചെയ്യൂ",
+          "അർത്ഥം, ഉദാഹരണങ്ങൾ, ഉച്ചാരണം അതേ പേജിൽ"
+        ],
+        [
+          "പഠിച്ച വാക്കുകൾ സൂക്ഷിക്കൂ",
+          "ഓരോ വാക്കും അത് വന്ന വാക്യത്തോടൊപ്പം സേവ് ആകും"
+        ],
+        [
+          "വാക്കുകൾ കേൾക്കൂ, പ്രിന്റ് ചെയ്യൂ",
+          "വാക്ക് ലിസ്റ്റ് ഓഡിയോയായി കേൾക്കൂ അല്ലെങ്കിൽ PDF ആക്കൂ"
+        ],
+        [
+          "ദിവസവും അൽപം വായിക്കൂ",
+          "ദൈനംദിന ലക്ഷ്യങ്ങൾ, ഓർമ്മപ്പെടുത്തലുകൾ, സ്ഥിതിവിവരം, സ്ട്രീക്കുകൾ"
+        ],
+        [
+          "പേജ് നിങ്ങളുടേതാക്കൂ",
+          "5 തീമുകൾ, 6 ഫോണ്ടുകൾ, ടെക്സ്റ്റും അകലവും ക്രമീകരിക്കാം"
+        ],
+        [
+          "സ്വന്തം പുസ്തകങ്ങളും",
+          "EPUB, FB2, TXT, PDF ഫയലുകൾ തുറക്കൂ"
+        ],
+        [
+          "ഓഫ്‌ലൈൻ, അക്കൗണ്ട് വേണ്ട",
+          "വിമാനത്തിലും വായിക്കൂ, സൈൻ-അപ്പ് വേണ്ട"
+        ]
+      ],
+      "a11yTitle": "ആപ്പ് ബാനർ",
+      "a11yClose": "ആപ്പ് ബാനർ അടയ്ക്കുക",
+      "a11yIcon": "ആപ്പ് ഐക്കൺ"
+    },
+    "mr": {
+      "eyebrow": "आमचे <span class=\"hl\">मोफत</span> अ‍ॅप डाउनलोड करा",
+      "appTitle": "Readvoc",
+      "hook": "इंग्रजी पुस्तके वाचा आणि नवीन शब्द शिका",
+      "storeSmall": "डाउनलोड करा",
+      "free": "मोफत",
+      "trust": "मोफत · साइन-अप नको · ऑफलाइन चालते",
+      "features": [
+        [
+          "6,000+ मोफत क्लासिक्स",
+          "Sherlock Holmes, Pride and Prejudice आणि बरेच काही"
+        ],
+        [
+          "अनुवादासाठी शब्दावर टॅप करा",
+          "अर्थ, उदाहरणे आणि उच्चार त्याच पानावर"
+        ],
+        [
+          "शिकलेले शब्द जतन करा",
+          "प्रत्येक शब्द त्याच्या मूळ वाक्यासह जतन होतो"
+        ],
+        [
+          "शब्द ऐका किंवा प्रिंट करा",
+          "शब्दसूची ऑडिओमध्ये ऐका किंवा PDF एक्सपोर्ट करा"
+        ],
+        [
+          "दररोज थोडे वाचा",
+          "दैनिक लक्ष्य, रिमाइंडर, आकडेवारी आणि स्ट्रीक"
+        ],
+        [
+          "पान तुमच्या आवडीनुसार",
+          "5 थीम, 6 फॉन्ट, मजकूर आणि अंतर समायोजित करा"
+        ],
+        [
+          "तुमची स्वतःची पुस्तकेही",
+          "EPUB, FB2, TXT आणि PDF फाइल्स उघडा"
+        ],
+        [
+          "ऑफलाइन, खात्याशिवाय",
+          "विमानातही वाचा, साइन-अप नको"
+        ]
+      ],
+      "a11yTitle": "अ‍ॅप बॅनर",
+      "a11yClose": "अ‍ॅप बॅनर बंद करा",
+      "a11yIcon": "अ‍ॅप आयकॉन"
+    },
+    "ms": {
+      "eyebrow": "Muat turun apl <span class=\"hl\">percuma</span> kami",
+      "appTitle": "Readvoc",
+      "hook": "Baca buku Inggeris dan pelajari perkataan baharu",
+      "storeSmall": "Muat turun di",
+      "free": "Percuma",
+      "trust": "Percuma · Tanpa daftar · Berfungsi luar talian",
+      "features": [
+        [
+          "6,000+ karya klasik percuma",
+          "Sherlock Holmes, Pride and Prejudice dan banyak lagi"
+        ],
+        [
+          "Ketik perkataan untuk terjemah",
+          "Makna, contoh dan sebutan terus di halaman"
+        ],
+        [
+          "Simpan perkataan yang dipelajari",
+          "Setiap perkataan disimpan bersama ayat asalnya"
+        ],
+        [
+          "Dengar atau cetak perkataan anda",
+          "Mainkan senarai perkataan sebagai audio atau eksport PDF"
+        ],
+        [
+          "Baca sedikit setiap hari",
+          "Matlamat harian, peringatan, statistik dan rentetan"
+        ],
+        [
+          "Halaman mengikut citarasa anda",
+          "5 tema, 6 fon, saiz teks dan jarak boleh laras"
+        ],
+        [
+          "Buku anda sendiri juga",
+          "Buka fail EPUB, FB2, TXT dan PDF"
+        ],
+        [
+          "Luar talian, tanpa akaun",
+          "Baca dalam kapal terbang, tanpa perlu daftar"
+        ]
+      ],
+      "a11yTitle": "Sepanduk apl",
+      "a11yClose": "Tutup sepanduk apl",
+      "a11yIcon": "Ikon apl"
+    },
+    "nb": {
+      "eyebrow": "Last ned vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "Readvoc",
+      "hook": "Les engelske bøker og lær nye ord",
+      "storeSmall": "Last ned på",
+      "free": "Gratis",
+      "trust": "Gratis · Ingen registrering · Fungerer frakoblet",
+      "features": [
+        [
+          "6 000+ gratis klassikere",
+          "Sherlock Holmes, Stolthet og fordom og mer"
+        ],
+        [
+          "Trykk på et ord for å oversette",
+          "Betydning, eksempler og uttale rett på siden"
+        ],
+        [
+          "Ta vare på ordene du lærer",
+          "Hvert ord lagres med setningen det kom fra"
+        ],
+        [
+          "Lytt til eller skriv ut ordene",
+          "Spill ordlisten som lyd eller eksporter PDF"
+        ],
+        [
+          "Les litt hver dag",
+          "Daglige mål, påminnelser, statistikk og rekker"
+        ],
+        [
+          "Gjør siden til din egen",
+          "5 temaer, 6 fonter, justerbar tekst og avstand"
+        ],
+        [
+          "Dine egne bøker også",
+          "Åpne EPUB-, FB2-, TXT- og PDF-filer"
+        ],
+        [
+          "Frakoblet, uten konto",
+          "Les på flyet, ingen registrering nødvendig"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Lukk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "nl": {
+      "eyebrow": "Download onze <span class=\"hl\">gratis</span> app",
+      "appTitle": "Readvoc",
+      "hook": "Lees Engelse boeken en leer nieuwe woorden",
+      "storeSmall": "Downloaden in de",
+      "free": "Gratis",
+      "trust": "Gratis · Geen account · Werkt offline",
+      "features": [
+        [
+          "6.000+ gratis klassiekers",
+          "Sherlock Holmes, Trots en vooroordeel en meer"
+        ],
+        [
+          "Tik op een woord om te vertalen",
+          "Betekenis, voorbeelden en uitspraak op de pagina"
+        ],
+        [
+          "Bewaar de woorden die je leert",
+          "Elk woord wordt bewaard met de zin waarin het stond"
+        ],
+        [
+          "Beluister of print je woorden",
+          "Speel je woordenlijst af of exporteer een PDF"
+        ],
+        [
+          "Lees elke dag een beetje",
+          "Dagdoelen, herinneringen, statistieken en reeksen"
+        ],
+        [
+          "Pas de pagina aan",
+          "5 thema's, 6 lettertypen, instelbare tekst en witruimte"
+        ],
+        [
+          "Ook je eigen boeken",
+          "Open EPUB-, FB2-, TXT- en PDF-bestanden"
+        ],
+        [
+          "Offline, zonder account",
+          "Lees in het vliegtuig, geen registratie nodig"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "App-banner sluiten",
+      "a11yIcon": "App-pictogram"
+    },
+    "or": {
+      "eyebrow": "ଆମର <span class=\"hl\">ମାଗଣା</span> ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "appTitle": "Readvoc",
+      "hook": "ଇଂରାଜୀ ବହି ପଢ଼ନ୍ତୁ ଓ ନୂଆ ଶବ୍ଦ ଶିଖନ୍ତୁ",
+      "storeSmall": "ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "free": "ମାଗଣା",
+      "trust": "ମାଗଣା · ସାଇନ୍ ଅପ୍ ନାହିଁ · ଅଫଲାଇନ୍ କାମ କରେ",
+      "features": [
+        [
+          "6,000+ ମାଗଣା କ୍ଲାସିକ୍",
+          "Sherlock Holmes, Pride and Prejudice ଓ ଆହୁରି"
+        ],
+        [
+          "ଅନୁବାଦ ପାଇଁ ଯେକୌଣସି ଶବ୍ଦ ଟ୍ୟାପ୍ କରନ୍ତୁ",
+          "ପୃଷ୍ଠାରେ ହିଁ ଅର୍ଥ, ଉଦାହରଣ ଓ ଉଚ୍ଚାରଣ"
+        ],
+        [
+          "ଶିଖିଥିବା ଶବ୍ଦ ସାଇତି ରଖନ୍ତୁ",
+          "ପ୍ରତ୍ୟେକ ଶବ୍ଦ ତା’ର ମୂଳ ବାକ୍ୟ ସହ ସେଭ୍ ହୁଏ"
+        ],
+        [
+          "ଶବ୍ଦ ଶୁଣନ୍ତୁ ବା ପ୍ରିଣ୍ଟ କରନ୍ତୁ",
+          "ଶବ୍ଦ ତାଲିକା ଅଡିଓରେ ଶୁଣନ୍ତୁ ବା PDF ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ"
+        ],
+        [
+          "ପ୍ରତିଦିନ ଟିକିଏ ପଢ଼ନ୍ତୁ",
+          "ଦୈନିକ ଲକ୍ଷ୍ୟ, ରିମାଇଣ୍ଡର, ପରିସଂଖ୍ୟାନ ଓ ଷ୍ଟ୍ରିକ୍"
+        ],
+        [
+          "ପୃଷ୍ଠାକୁ ନିଜ ପସନ୍ଦରେ ସଜାନ୍ତୁ",
+          "5ଟି ଥିମ୍, 6ଟି ଫଣ୍ଟ, ଲେଖା ଓ ବ୍ୟବଧାନ ବଦଳାନ୍ତୁ"
+        ],
+        [
+          "ଆପଣଙ୍କ ନିଜ ବହି ମଧ୍ୟ",
+          "EPUB, FB2, TXT ଓ PDF ଫାଇଲ ଖୋଲନ୍ତୁ"
+        ],
+        [
+          "ଅଫଲାଇନ୍, ଆକାଉଣ୍ଟ ବିନା",
+          "ବିମାନରେ ପଢ଼ନ୍ତୁ, ସାଇନ୍ ଅପ୍ ଦରକାର ନାହିଁ"
+        ]
+      ],
+      "a11yTitle": "ଆପ୍ ବ୍ୟାନର୍",
+      "a11yClose": "ଆପ୍ ବ୍ୟାନର୍ ବନ୍ଦ କରନ୍ତୁ",
+      "a11yIcon": "ଆପ୍ ଆଇକନ୍"
+    },
+    "pa": {
+      "eyebrow": "ਸਾਡੀ <span class=\"hl\">ਮੁਫ਼ਤ</span> ਐਪ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "appTitle": "Readvoc",
+      "hook": "ਅੰਗਰੇਜ਼ੀ ਕਿਤਾਬਾਂ ਪੜ੍ਹੋ ਅਤੇ ਨਵੇਂ ਸ਼ਬਦ ਸਿੱਖੋ",
+      "storeSmall": "ਡਾਊਨਲੋਡ ਕਰੋ",
+      "free": "ਮੁਫ਼ਤ",
+      "trust": "ਮੁਫ਼ਤ · ਸਾਈਨ-ਅੱਪ ਨਹੀਂ · ਆਫਲਾਈਨ ਚੱਲਦੀ ਹੈ",
+      "features": [
+        [
+          "6,000+ ਮੁਫ਼ਤ ਕਲਾਸਿਕ",
+          "Sherlock Holmes, Pride and Prejudice ਅਤੇ ਹੋਰ"
+        ],
+        [
+          "ਅਨੁਵਾਦ ਲਈ ਕਿਸੇ ਵੀ ਸ਼ਬਦ 'ਤੇ ਟੈਪ ਕਰੋ",
+          "ਪੰਨੇ 'ਤੇ ਹੀ ਅਰਥ, ਉਦਾਹਰਣਾਂ ਅਤੇ ਉਚਾਰਣ"
+        ],
+        [
+          "ਸਿੱਖੇ ਸ਼ਬਦ ਸਾਂਭ ਕੇ ਰੱਖੋ",
+          "ਹਰ ਸ਼ਬਦ ਆਪਣੇ ਮੂਲ ਵਾਕ ਸਮੇਤ ਸੇਵ ਹੁੰਦਾ ਹੈ"
+        ],
+        [
+          "ਆਪਣੇ ਸ਼ਬਦ ਸੁਣੋ ਜਾਂ ਪ੍ਰਿੰਟ ਕਰੋ",
+          "ਸ਼ਬਦ ਸੂਚੀ ਆਡੀਓ ਵਜੋਂ ਸੁਣੋ ਜਾਂ PDF ਐਕਸਪੋਰਟ ਕਰੋ"
+        ],
+        [
+          "ਹਰ ਰੋਜ਼ ਥੋੜ੍ਹਾ ਪੜ੍ਹੋ",
+          "ਰੋਜ਼ਾਨਾ ਟੀਚੇ, ਰੀਮਾਈਂਡਰ, ਅੰਕੜੇ ਅਤੇ ਸਟ੍ਰੀਕ"
+        ],
+        [
+          "ਪੰਨੇ ਨੂੰ ਆਪਣੇ ਮੁਤਾਬਕ ਬਣਾਓ",
+          "5 ਥੀਮ, 6 ਫੌਂਟ, ਟੈਕਸਟ ਅਤੇ ਵਿੱਥ ਵਿਵਸਥਿਤ ਕਰੋ"
+        ],
+        [
+          "ਤੁਹਾਡੀਆਂ ਆਪਣੀਆਂ ਕਿਤਾਬਾਂ ਵੀ",
+          "EPUB, FB2, TXT ਅਤੇ PDF ਫਾਈਲਾਂ ਖੋਲ੍ਹੋ"
+        ],
+        [
+          "ਆਫਲਾਈਨ, ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ",
+          "ਜਹਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ, ਸਾਈਨ-ਅੱਪ ਦੀ ਲੋੜ ਨਹੀਂ"
+        ]
+      ],
+      "a11yTitle": "ਐਪ ਬੈਨਰ",
+      "a11yClose": "ਐਪ ਬੈਨਰ ਬੰਦ ਕਰੋ",
+      "a11yIcon": "ਐਪ ਆਈਕਨ"
+    },
+    "pl": {
+      "eyebrow": "Pobierz naszą <span class=\"hl\">darmową</span> aplikację",
+      "appTitle": "Readvoc",
+      "hook": "Czytaj angielskie książki i ucz się nowych słów",
+      "storeSmall": "Pobierz z",
+      "free": "Za darmo",
+      "trust": "Za darmo · Bez rejestracji · Działa offline",
+      "features": [
+        [
+          "6000+ darmowych klasyków",
+          "Sherlock Holmes, Duma i uprzedzenie oraz inne"
+        ],
+        [
+          "Stuknij słowo, by przetłumaczyć",
+          "Znaczenie, przykłady i wymowa na stronie"
+        ],
+        [
+          "Zachowaj poznane słowa",
+          "Każde słowo zapisane ze zdaniem, z którego pochodzi"
+        ],
+        [
+          "Słuchaj lub drukuj słówka",
+          "Odtwarzaj listę słówek jako audio lub eksportuj PDF"
+        ],
+        [
+          "Czytaj trochę każdego dnia",
+          "Cele dzienne, przypomnienia, statystyki i serie"
+        ],
+        [
+          "Dopasuj stronę do siebie",
+          "5 motywów, 6 czcionek, regulowany tekst i odstępy"
+        ],
+        [
+          "Także Twoje własne książki",
+          "Otwieraj pliki EPUB, FB2, TXT i PDF"
+        ],
+        [
+          "Offline, bez konta",
+          "Czytaj w samolocie, bez rejestracji"
+        ]
+      ],
+      "a11yTitle": "Baner aplikacji",
+      "a11yClose": "Zamknij baner aplikacji",
+      "a11yIcon": "Ikona aplikacji"
+    },
+    "pt": {
+      "eyebrow": "Baixe nosso app <span class=\"hl\">grátis</span>",
+      "appTitle": "Readvoc",
+      "hook": "Leia livros em inglês e aprenda palavras novas",
+      "storeSmall": "Baixe na",
+      "free": "Grátis",
+      "trust": "Grátis · Sem cadastro · Funciona offline",
+      "features": [
+        [
+          "6.000+ clássicos grátis",
+          "Sherlock Holmes, Orgulho e Preconceito e mais"
+        ],
+        [
+          "Toque na palavra para traduzir",
+          "Significado, exemplos e pronúncia na própria página"
+        ],
+        [
+          "Guarde as palavras que aprende",
+          "Cada palavra é salva com a frase de onde veio"
+        ],
+        [
+          "Ouça ou imprima suas palavras",
+          "Ouça sua lista de palavras ou exporte em PDF"
+        ],
+        [
+          "Leia um pouco todo dia",
+          "Metas diárias, lembretes, estatísticas e sequências"
+        ],
+        [
+          "Deixe a página do seu jeito",
+          "5 temas, 6 fontes, texto e espaçamento ajustáveis"
+        ],
+        [
+          "Seus próprios livros também",
+          "Abra arquivos EPUB, FB2, TXT e PDF"
+        ],
+        [
+          "Offline e sem conta",
+          "Leia no avião, sem precisar de cadastro"
+        ]
+      ],
+      "a11yTitle": "Banner do app",
+      "a11yClose": "Fechar banner do app",
+      "a11yIcon": "Ícone do app"
+    },
+    "ro": {
+      "eyebrow": "Descarcă aplicația noastră <span class=\"hl\">gratuită</span>",
+      "appTitle": "Readvoc",
+      "hook": "Citește cărți în engleză și învață cuvinte noi",
+      "storeSmall": "Descarcă din",
+      "free": "Gratuit",
+      "trust": "Gratuit · Fără cont · Funcționează offline",
+      "features": [
+        [
+          "6.000+ clasici gratuite",
+          "Sherlock Holmes, Mândrie și prejudecată și altele"
+        ],
+        [
+          "Atinge un cuvânt pentru traducere",
+          "Sens, exemple și pronunție direct pe pagină"
+        ],
+        [
+          "Păstrează cuvintele învățate",
+          "Fiecare cuvânt e salvat cu propoziția din care provine"
+        ],
+        [
+          "Ascultă sau tipărește cuvintele",
+          "Redă lista de cuvinte audio sau exportă un PDF"
+        ],
+        [
+          "Citește puțin în fiecare zi",
+          "Obiective zilnice, mementouri, statistici și serii"
+        ],
+        [
+          "Pagina, așa cum îți place",
+          "5 teme, 6 fonturi, text și spațiere ajustabile"
+        ],
+        [
+          "Și propriile tale cărți",
+          "Deschide fișiere EPUB, FB2, TXT și PDF"
+        ],
+        [
+          "Offline, fără cont",
+          "Citește în avion, fără înregistrare"
+        ]
+      ],
+      "a11yTitle": "Banner aplicație",
+      "a11yClose": "Închide bannerul aplicației",
+      "a11yIcon": "Pictogramă aplicație"
+    },
+    "ru": {
+      "eyebrow": "Скачайте наше <span class=\"hl\">бесплатное</span> приложение",
+      "appTitle": "Readvoc",
+      "hook": "Читайте книги на английском и учите слова",
+      "storeSmall": "Загрузите в",
+      "free": "Бесплатно",
+      "trust": "Бесплатно · Без регистрации · Работает офлайн",
+      "features": [
+        [
+          "6 000+ книг классики бесплатно",
+          "Sherlock Holmes, «Гордость и предубеждение» и другие"
+        ],
+        [
+          "Нажмите на слово для перевода",
+          "Значение, примеры и произношение прямо на странице"
+        ],
+        [
+          "Сохраняйте изученные слова",
+          "Каждое слово сохраняется с исходным предложением"
+        ],
+        [
+          "Слушайте или печатайте слова",
+          "Слушайте список слов или экспортируйте в PDF"
+        ],
+        [
+          "Читайте понемногу каждый день",
+          "Цели на день, напоминания, статистика и серии"
+        ],
+        [
+          "Настройте страницу под себя",
+          "5 тем, 6 шрифтов, настройка текста и интервалов"
+        ],
+        [
+          "И ваши собственные книги",
+          "Открывайте файлы EPUB, FB2, TXT и PDF"
+        ],
+        [
+          "Офлайн, без аккаунта",
+          "Читайте в самолёте, без регистрации"
+        ]
+      ],
+      "a11yTitle": "Баннер приложения",
+      "a11yClose": "Закрыть баннер приложения",
+      "a11yIcon": "Значок приложения"
+    },
+    "sk": {
+      "eyebrow": "Stiahnite si našu <span class=\"hl\">bezplatnú</span> aplikáciu",
+      "appTitle": "Readvoc",
+      "hook": "Čítajte anglické knihy a učte sa nové slová",
+      "storeSmall": "Stiahnuť z",
+      "free": "Zadarmo",
+      "trust": "Zadarmo · Bez registrácie · Funguje offline",
+      "features": [
+        [
+          "6 000+ klasík zadarmo",
+          "Sherlock Holmes, Pýcha a predsudok a ďalšie"
+        ],
+        [
+          "Ťuknite na slovo a preložte ho",
+          "Význam, príklady a výslovnosť priamo na stránke"
+        ],
+        [
+          "Uchovajte si naučené slová",
+          "Každé slovo sa uloží s vetou, z ktorej pochádza"
+        ],
+        [
+          "Počúvajte alebo vytlačte slová",
+          "Prehrajte zoznam slov ako audio alebo exportujte PDF"
+        ],
+        [
+          "Čítajte každý deň trochu",
+          "Denné ciele, pripomienky, štatistiky a série"
+        ],
+        [
+          "Prispôsobte si stránku",
+          "5 tém, 6 písiem, nastaviteľný text a riadkovanie"
+        ],
+        [
+          "Aj vaše vlastné knihy",
+          "Otvárajte súbory EPUB, FB2, TXT a PDF"
+        ],
+        [
+          "Offline, bez účtu",
+          "Čítajte v lietadle, bez registrácie"
+        ]
+      ],
+      "a11yTitle": "Banner aplikácie",
+      "a11yClose": "Zavrieť banner aplikácie",
+      "a11yIcon": "Ikona aplikácie"
+    },
+    "sl": {
+      "eyebrow": "Prenesite našo <span class=\"hl\">brezplačno</span> aplikacijo",
+      "appTitle": "Readvoc",
+      "hook": "Berite angleške knjige in se učite novih besed",
+      "storeSmall": "Prenesite v",
+      "free": "Brezplačno",
+      "trust": "Brezplačno · Brez registracije · Deluje brez povezave",
+      "features": [
+        [
+          "6.000+ brezplačnih klasik",
+          "Sherlock Holmes, Prevzetnost in pristranost in več"
+        ],
+        [
+          "Tapnite besedo za prevod",
+          "Pomen, primeri in izgovorjava kar na strani"
+        ],
+        [
+          "Ohranite naučene besede",
+          "Vsaka beseda se shrani s stavkom, iz katerega izvira"
+        ],
+        [
+          "Poslušajte ali natisnite besede",
+          "Predvajajte seznam besed ali izvozite PDF"
+        ],
+        [
+          "Vsak dan malo branja",
+          "Dnevni cilji, opomniki, statistika in nizi"
+        ],
+        [
+          "Prilagodite si stran",
+          "5 tem, 6 pisav, nastavljivo besedilo in razmiki"
+        ],
+        [
+          "Tudi vaše lastne knjige",
+          "Odprite datoteke EPUB, FB2, TXT in PDF"
+        ],
+        [
+          "Brez povezave in računa",
+          "Berite na letalu, brez registracije"
+        ]
+      ],
+      "a11yTitle": "Pasica aplikacije",
+      "a11yClose": "Zapri pasico aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "sv": {
+      "eyebrow": "Ladda ner vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "Readvoc",
+      "hook": "Läs engelska böcker och lär dig nya ord",
+      "storeSmall": "Ladda ner på",
+      "free": "Gratis",
+      "trust": "Gratis · Inget konto · Fungerar offline",
+      "features": [
+        [
+          "6 000+ gratis klassiker",
+          "Sherlock Holmes, Stolthet och fördom med flera"
+        ],
+        [
+          "Tryck på ett ord för att översätta",
+          "Betydelse, exempel och uttal direkt på sidan"
+        ],
+        [
+          "Spara orden du lär dig",
+          "Varje ord sparas med meningen det kom ifrån"
+        ],
+        [
+          "Lyssna på eller skriv ut orden",
+          "Spela ordlistan som ljud eller exportera PDF"
+        ],
+        [
+          "Läs lite varje dag",
+          "Dagliga mål, påminnelser, statistik och sviter"
+        ],
+        [
+          "Gör sidan till din",
+          "5 teman, 6 typsnitt, justerbar text och radavstånd"
+        ],
+        [
+          "Även dina egna böcker",
+          "Öppna EPUB-, FB2-, TXT- och PDF-filer"
+        ],
+        [
+          "Offline, utan konto",
+          "Läs på flyget, ingen registrering behövs"
+        ]
+      ],
+      "a11yTitle": "Appbanner",
+      "a11yClose": "Stäng appbanner",
+      "a11yIcon": "Appikon"
+    },
+    "ta": {
+      "eyebrow": "எங்கள் <span class=\"hl\">இலவச</span> ஆப்பைப் பதிவிறக்குங்கள்",
+      "appTitle": "Readvoc",
+      "hook": "ஆங்கிலப் புத்தகங்களைப் படித்து புதிய சொற்களைக் கற்றுக்கொள்ளுங்கள்",
+      "storeSmall": "பதிவிறக்குங்கள்",
+      "free": "இலவசம்",
+      "trust": "இலவசம் · பதிவு தேவையில்லை · ஆஃப்லைனில் இயங்கும்",
+      "features": [
+        [
+          "6,000+ இலவச கிளாசிக்குகள்",
+          "Sherlock Holmes, Pride and Prejudice மற்றும் பல"
+        ],
+        [
+          "எந்தச் சொல்லையும் தட்டி மொழிபெயருங்கள்",
+          "பக்கத்திலேயே பொருள், உதாரணங்கள், உச்சரிப்பு"
+        ],
+        [
+          "கற்ற சொற்களைச் சேமியுங்கள்",
+          "ஒவ்வொரு சொல்லும் அதன் வாக்கியத்துடன் சேமிக்கப்படும்"
+        ],
+        [
+          "சொற்களைக் கேளுங்கள் அல்லது அச்சிடுங்கள்",
+          "சொல் பட்டியலை ஆடியோவாகக் கேளுங்கள் அல்லது PDF ஏற்றுமதி"
+        ],
+        [
+          "தினமும் கொஞ்சம் படியுங்கள்",
+          "தினசரி இலக்குகள், நினைவூட்டல்கள், புள்ளிவிவரங்கள், தொடர்கள்"
+        ],
+        [
+          "பக்கத்தை உங்களுக்கேற்ப மாற்றுங்கள்",
+          "5 தீம்கள், 6 எழுத்துருக்கள், சரிசெய்யக்கூடிய உரை, இடைவெளி"
+        ],
+        [
+          "உங்கள் சொந்தப் புத்தகங்களும்",
+          "EPUB, FB2, TXT மற்றும் PDF கோப்புகளைத் திறக்கலாம்"
+        ],
+        [
+          "ஆஃப்லைன், கணக்கு தேவையில்லை",
+          "விமானத்திலும் படியுங்கள், பதிவு தேவையில்லை"
+        ]
+      ],
+      "a11yTitle": "ஆப் பேனர்",
+      "a11yClose": "ஆப் பேனரை மூடு",
+      "a11yIcon": "ஆப் ஐகான்"
+    },
+    "te": {
+      "eyebrow": "మా <span class=\"hl\">ఉచిత</span> యాప్‌ను డౌన్‌లోడ్ చేయండి",
+      "appTitle": "Readvoc",
+      "hook": "ఇంగ్లీష్ పుస్తకాలు చదివి కొత్త పదాలు నేర్చుకోండి",
+      "storeSmall": "డౌన్‌లోడ్ చేయండి",
+      "free": "ఉచితం",
+      "trust": "ఉచితం · సైన్-అప్ లేదు · ఆఫ్‌లైన్‌లో పనిచేస్తుంది",
+      "features": [
+        [
+          "6,000+ ఉచిత క్లాసిక్‌లు",
+          "Sherlock Holmes, Pride and Prejudice మరియు మరిన్ని"
+        ],
+        [
+          "అనువాదానికి ఏ పదాన్నైనా ట్యాప్ చేయండి",
+          "పేజీలోనే అర్థం, ఉదాహరణలు, ఉచ్చారణ"
+        ],
+        [
+          "నేర్చుకున్న పదాలను దాచుకోండి",
+          "ప్రతి పదం దాని వాక్యంతో పాటు సేవ్ అవుతుంది"
+        ],
+        [
+          "మీ పదాలను వినండి లేదా ప్రింట్ చేయండి",
+          "పద జాబితాను ఆడియోగా వినండి లేదా PDF ఎగుమతి చేయండి"
+        ],
+        [
+          "ప్రతిరోజూ కొంచెం చదవండి",
+          "రోజువారీ లక్ష్యాలు, రిమైండర్‌లు, గణాంకాలు, స్ట్రీక్‌లు"
+        ],
+        [
+          "పేజీని మీకు నచ్చినట్లు మార్చుకోండి",
+          "5 థీమ్‌లు, 6 ఫాంట్‌లు, సర్దుబాటు చేయగల టెక్స్ట్, అంతరం"
+        ],
+        [
+          "మీ సొంత పుస్తకాలు కూడా",
+          "EPUB, FB2, TXT మరియు PDF ఫైల్‌లను తెరవండి"
+        ],
+        [
+          "ఆఫ్‌లైన్, ఖాతా అవసరం లేదు",
+          "విమానంలోనూ చదవండి, సైన్-అప్ అవసరం లేదు"
+        ]
+      ],
+      "a11yTitle": "యాప్ బ్యానర్",
+      "a11yClose": "యాప్ బ్యానర్ మూసివేయండి",
+      "a11yIcon": "యాప్ ఐకాన్"
+    },
+    "th": {
+      "eyebrow": "ดาวน์โหลดแอป <span class=\"hl\">ฟรี</span> ของเรา",
+      "appTitle": "Readvoc",
+      "hook": "อ่านหนังสือภาษาอังกฤษและเรียนคำศัพท์ใหม่",
+      "storeSmall": "ดาวน์โหลดบน",
+      "free": "ฟรี",
+      "trust": "ฟรี · ไม่ต้องสมัคร · ใช้งานออฟไลน์ได้",
+      "features": [
+        [
+          "หนังสือคลาสสิกฟรี 6,000+ เล่ม",
+          "Sherlock Holmes, ทิฐิและอคติ และอีกมากมาย"
+        ],
+        [
+          "แตะคำใดก็ได้เพื่อแปล",
+          "ความหมาย ตัวอย่าง และการออกเสียงบนหน้าเดียว"
+        ],
+        [
+          "เก็บคำที่คุณเรียนรู้",
+          "ทุกคำถูกบันทึกพร้อมประโยคต้นทาง"
+        ],
+        [
+          "ฟังหรือพิมพ์คำศัพท์ของคุณ",
+          "เล่นรายการคำศัพท์เป็นเสียงหรือส่งออกเป็น PDF"
+        ],
+        [
+          "อ่านวันละนิดทุกวัน",
+          "เป้าหมายรายวัน การแจ้งเตือน สถิติ และสถิติต่อเนื่อง"
+        ],
+        [
+          "ปรับหน้าให้เป็นแบบของคุณ",
+          "5 ธีม 6 ฟอนต์ ปรับขนาดตัวอักษรและระยะห่างได้"
+        ],
+        [
+          "หนังสือของคุณเองก็ได้",
+          "เปิดไฟล์ EPUB, FB2, TXT และ PDF"
+        ],
+        [
+          "ออฟไลน์ ไม่ต้องมีบัญชี",
+          "อ่านบนเครื่องบินได้ ไม่ต้องสมัคร"
+        ]
+      ],
+      "a11yTitle": "แบนเนอร์แอป",
+      "a11yClose": "ปิดแบนเนอร์แอป",
+      "a11yIcon": "ไอคอนแอป"
+    },
+    "tr": {
+      "eyebrow": "<span class=\"hl\">Ücretsiz</span> uygulamamızı indirin",
+      "appTitle": "Readvoc",
+      "hook": "İngilizce kitaplar okuyun, yeni kelimeler öğrenin",
+      "storeSmall": "Şuradan indirin:",
+      "free": "Ücretsiz",
+      "trust": "Ücretsiz · Kayıt yok · Çevrimdışı çalışır",
+      "features": [
+        [
+          "6.000+ ücretsiz klasik",
+          "Sherlock Holmes, Aşk ve Gurur ve daha fazlası"
+        ],
+        [
+          "Çeviri için kelimeye dokunun",
+          "Anlam, örnekler ve telaffuz aynı sayfada"
+        ],
+        [
+          "Öğrendiğiniz kelimeleri saklayın",
+          "Her kelime geçtiği cümleyle birlikte kaydedilir"
+        ],
+        [
+          "Kelimelerinizi dinleyin veya yazdırın",
+          "Kelime listenizi sesli dinleyin veya PDF olarak aktarın"
+        ],
+        [
+          "Her gün biraz okuyun",
+          "Günlük hedefler, hatırlatıcılar, istatistikler ve seriler"
+        ],
+        [
+          "Sayfayı kendinize göre ayarlayın",
+          "5 tema, 6 yazı tipi, ayarlanabilir metin ve aralık"
+        ],
+        [
+          "Kendi kitaplarınız da",
+          "EPUB, FB2, TXT ve PDF dosyalarını açın"
+        ],
+        [
+          "Çevrimdışı, hesap yok",
+          "Uçakta bile okuyun, kayıt gerekmez"
+        ]
+      ],
+      "a11yTitle": "Uygulama afişi",
+      "a11yClose": "Uygulama afişini kapat",
+      "a11yIcon": "Uygulama simgesi"
+    },
+    "uk": {
+      "eyebrow": "Завантажте наш <span class=\"hl\">безкоштовний</span> застосунок",
+      "appTitle": "Readvoc",
+      "hook": "Читайте книги англійською та вчіть нові слова",
+      "storeSmall": "Завантажте в",
+      "free": "Безкоштовно",
+      "trust": "Безкоштовно · Без реєстрації · Працює офлайн",
+      "features": [
+        [
+          "6 000+ безкоштовних класичних книг",
+          "Sherlock Holmes, «Гордість і упередження» та інші"
+        ],
+        [
+          "Торкніться слова для перекладу",
+          "Значення, приклади та вимова прямо на сторінці"
+        ],
+        [
+          "Зберігайте вивчені слова",
+          "Кожне слово зберігається разом із реченням"
+        ],
+        [
+          "Слухайте або друкуйте слова",
+          "Слухайте список слів як аудіо або експортуйте в PDF"
+        ],
+        [
+          "Читайте потроху щодня",
+          "Щоденні цілі, нагадування, статистика й серії"
+        ],
+        [
+          "Налаштуйте сторінку під себе",
+          "5 тем, 6 шрифтів, розмір тексту та інтервали"
+        ],
+        [
+          "І ваші власні книги",
+          "Відкривайте файли EPUB, FB2, TXT і PDF"
+        ],
+        [
+          "Офлайн, без акаунта",
+          "Читайте в літаку, реєстрація не потрібна"
+        ]
+      ],
+      "a11yTitle": "Банер застосунку",
+      "a11yClose": "Закрити банер застосунку",
+      "a11yIcon": "Значок застосунку"
+    },
+    "ur": {
+      "dir": "rtl",
+      "eyebrow": "ہماری <span class=\"hl\">مفت</span> ایپ ڈاؤن لوڈ کریں",
+      "appTitle": "Readvoc",
+      "hook": "انگریزی کتابیں پڑھیں اور نئے الفاظ سیکھیں",
+      "storeSmall": "ڈاؤن لوڈ کریں",
+      "free": "مفت",
+      "trust": "مفت · سائن اپ نہیں · آف لائن کام کرتی ہے",
+      "features": [
+        [
+          "6,000+ مفت کلاسیکی کتابیں",
+          "Sherlock Holmes، غرور و تعصب اور بہت کچھ"
+        ],
+        [
+          "ترجمے کے لیے کسی بھی لفظ پر ٹیپ کریں",
+          "معنی، مثالیں اور تلفظ اسی صفحے پر"
+        ],
+        [
+          "سیکھے ہوئے الفاظ محفوظ رکھیں",
+          "ہر لفظ اپنے جملے کے ساتھ محفوظ ہوتا ہے"
+        ],
+        [
+          "اپنے الفاظ سنیں یا پرنٹ کریں",
+          "الفاظ کی فہرست آڈیو میں سنیں یا PDF ایکسپورٹ کریں"
+        ],
+        [
+          "ہر روز تھوڑا پڑھیں",
+          "روزانہ اہداف، یاد دہانیاں، اعداد و شمار اور سلسلے"
+        ],
+        [
+          "صفحہ اپنی پسند کا بنائیں",
+          "5 تھیمز، 6 فونٹس، قابلِ ترتیب متن اور فاصلہ"
+        ],
+        [
+          "آپ کی اپنی کتابیں بھی",
+          "EPUB، FB2، TXT اور PDF فائلیں کھولیں"
+        ],
+        [
+          "آف لائن، اکاؤنٹ کے بغیر",
+          "ہوائی جہاز میں پڑھیں، سائن اپ کی ضرورت نہیں"
+        ]
+      ],
+      "a11yTitle": "ایپ بینر",
+      "a11yClose": "ایپ بینر بند کریں",
+      "a11yIcon": "ایپ آئیکن"
+    },
+    "vi": {
+      "eyebrow": "Tải ứng dụng <span class=\"hl\">miễn phí</span> của chúng tôi",
+      "appTitle": "Readvoc",
+      "hook": "Đọc sách tiếng Anh và học từ mới",
+      "storeSmall": "Tải xuống trên",
+      "free": "Miễn phí",
+      "trust": "Miễn phí · Không cần đăng ký · Dùng ngoại tuyến",
+      "features": [
+        [
+          "6.000+ tác phẩm kinh điển miễn phí",
+          "Sherlock Holmes, Kiêu hãnh và định kiến…"
+        ],
+        [
+          "Chạm vào từ bất kỳ để dịch",
+          "Nghĩa, ví dụ và phát âm ngay trên trang"
+        ],
+        [
+          "Lưu lại từ bạn đã học",
+          "Mỗi từ được lưu kèm câu chứa nó"
+        ],
+        [
+          "Nghe hoặc in danh sách từ",
+          "Phát danh sách từ dạng audio hoặc xuất PDF"
+        ],
+        [
+          "Đọc một chút mỗi ngày",
+          "Mục tiêu hằng ngày, lời nhắc, thống kê và chuỗi ngày"
+        ],
+        [
+          "Tùy chỉnh trang theo ý bạn",
+          "5 giao diện, 6 phông chữ, chỉnh cỡ chữ và giãn dòng"
+        ],
+        [
+          "Cả sách của riêng bạn",
+          "Mở tệp EPUB, FB2, TXT và PDF"
+        ],
+        [
+          "Ngoại tuyến, không cần tài khoản",
+          "Đọc trên máy bay, không cần đăng ký"
+        ]
+      ],
+      "a11yTitle": "Biểu ngữ ứng dụng",
+      "a11yClose": "Đóng biểu ngữ ứng dụng",
+      "a11yIcon": "Biểu tượng ứng dụng"
+    },
+    "zh-Hans": {
+      "eyebrow": "下载我们的<span class=\"hl\">免费</span>应用",
+      "appTitle": "Readvoc",
+      "hook": "阅读英文书籍，学习新单词",
+      "storeSmall": "下载于",
+      "free": "免费",
+      "trust": "免费 · 无需注册 · 支持离线",
+      "features": [
+        [
+          "6,000+ 本免费经典名著",
+          "Sherlock Holmes、《傲慢与偏见》等"
+        ],
+        [
+          "轻点任意单词即可翻译",
+          "释义、例句和发音，就在页面上"
+        ],
+        [
+          "保存你学到的单词",
+          "每个单词都会连同原句一起保存"
+        ],
+        [
+          "收听或打印你的单词",
+          "以音频播放单词表，或导出为 PDF"
+        ],
+        [
+          "每天读一点",
+          "每日目标、提醒、统计和连续打卡"
+        ],
+        [
+          "打造专属阅读页面",
+          "5 种主题、6 种字体，可调文字和间距"
+        ],
+        [
+          "也能读你自己的书",
+          "可打开 EPUB、FB2、TXT 和 PDF 文件"
+        ],
+        [
+          "离线可用，无需账号",
+          "在飞机上也能读，无需注册"
+        ]
+      ],
+      "a11yTitle": "应用横幅",
+      "a11yClose": "关闭应用横幅",
+      "a11yIcon": "应用图标"
+    },
+    "zh-Hant": {
+      "eyebrow": "下載我們的<span class=\"hl\">免費</span>應用程式",
+      "appTitle": "Readvoc",
+      "hook": "閱讀英文書籍，學習新單字",
+      "storeSmall": "下載於",
+      "free": "免費",
+      "trust": "免費 · 無需註冊 · 支援離線",
+      "features": [
+        [
+          "6,000+ 本免費經典名著",
+          "Sherlock Holmes、《傲慢與偏見》等"
+        ],
+        [
+          "點一下任何單字即可翻譯",
+          "釋義、例句和發音，就在頁面上"
+        ],
+        [
+          "保存你學到的單字",
+          "每個單字都會連同原句一起儲存"
+        ],
+        [
+          "聆聽或列印你的單字",
+          "以音訊播放單字表，或匯出為 PDF"
+        ],
+        [
+          "每天讀一點",
+          "每日目標、提醒、統計和連續紀錄"
+        ],
+        [
+          "打造專屬閱讀頁面",
+          "5 種主題、6 種字型，可調文字與間距"
+        ],
+        [
+          "也能讀你自己的書",
+          "可開啟 EPUB、FB2、TXT 和 PDF 檔案"
+        ],
+        [
+          "離線可用，無需帳號",
+          "在飛機上也能讀，無需註冊"
+        ]
+      ],
+      "a11yTitle": "應用程式橫幅",
+      "a11yClose": "關閉應用程式橫幅",
+      "a11yIcon": "應用程式圖示"
+    }
+  }
+}

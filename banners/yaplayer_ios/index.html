@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <title>YaPlayer — Offline Music Player</title>
+    <script>
+      // Hold the CSS entrance animation until every image and font has loaded,
+      // so the banner never animates in over half-loaded artwork. Added here,
+      // before the body renders, so nothing ever flashes un-paused.
+      document.documentElement.classList.add("ls-preload");
+    </script>
+    <style>
+      /* ---- App brand font (DM Sans, variable) ---- */
+      @font-face {
+        font-family: "DM Sans";
+        src: url("resources/fonts/DMSans.ttf") format("truetype");
+        font-weight: 100 1000;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --bg: #141108;
+        --accent: #ffc83d;
+        --accent-soft: rgba(255, 200, 61, 0.14);
+        --fg: #ffffff;
+        --muted: #c3ccdb;
+        --hint: #8a90a0;
+        --gold: #ffc24b;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html,
+      body {
+        height: 100%;
+        background: var(--bg);
+        font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+        color: var(--fg);
+        overflow: hidden;
+        overflow-x: hidden;
+      }
+
+      /* Full-screen interstitial takeover */
+      .interstitial {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 100vh; /* fallback */
+        height: 100dvh; /* fits the visible area, excluding browser toolbars */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background:
+          radial-gradient(
+            120% 70% at 50% 0%,
+            rgba(255, 200, 61, 0.22) 0%,
+            rgba(255, 200, 61, 0.07) 32%,
+            rgba(20, 17, 8, 0) 62%
+          ),
+          var(--bg);
+        padding:
+          calc(env(safe-area-inset-top) + 12px)
+          clamp(16px, 4.5vw, 38px)
+          calc(env(safe-area-inset-bottom) + 16px);
+        overflow: hidden;
+      }
+      @media (max-height: 620px) {
+        .interstitial { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+      }
+
+
+      /* ---- Top bar: Skip (right) ---- */
+      .topbar {
+        width: 100%;
+        max-width: 760px;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        z-index: 3;
+        flex: 0 0 auto;
+      }
+      .free-badge {
+        font-size: clamp(11px, 3vw, 12.5px);
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        background: var(--accent-soft);
+        border: 1px solid rgba(255, 200, 61, 0.35);
+        padding: 6px 12px;
+        border-radius: 999px;
+        text-transform: uppercase;
+      }
+      .skip {
+        position: absolute;
+        top: calc(env(safe-area-inset-top, 0px) + 12px);
+        right: calc(env(safe-area-inset-right, 0px) + 12px);
+        z-index: 5;
+        appearance: none;
+        border: none;
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--muted);
+        font-family: inherit;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background 0.18s ease, color 0.18s ease;
+      }
+      .skip:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+      .skip svg { width: 18px; height: 18px; }
+      [dir="rtl"] .skip { right: auto; left: calc(env(safe-area-inset-left, 0px) + 12px); }
+
+      /* ---- Centered content column ---- */
+      .content {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 760px;
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(10px, 2vh, 18px);
+        min-height: 0;
+        padding: clamp(6px, 1.4vh, 14px) 0;
+      }
+
+      /* Eyebrow — large, thin, elegant headline with a accent on "Free" */
+      .eyebrow {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 10px;
+        flex: 0 0 auto;
+        z-index: 3;
+        margin: 50px 0 2px;
+        font-size: clamp(32px, 7.2vw, 46px);
+        font-weight: 600;
+        letter-spacing: 0.005em;
+        color: #eef3fb;
+        white-space: nowrap;
+      }
+      .eyebrow .hl {
+        color: var(--accent);
+        font-weight: 600;
+        text-shadow: 0 0 20px rgba(255, 200, 61, 0.45);
+      }
+      .eyebrow .spark {
+        align-self: center;
+        color: var(--accent);
+        font-size: 0.62em;
+        font-weight: 600;
+        line-height: 1;
+        text-shadow: 0 0 16px rgba(255, 200, 61, 0.8);
+        animation: sparkle 2.6s ease-in-out infinite;
+      }
+
+      /* ---- Hero: centered feature list ---- */
+      .hero {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: clamp(6px, 1.8vh, 20px);
+      }
+
+      /* Centered brand header */
+      .header {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: clamp(8px, 1.6vh, 13px);
+      }
+      .features { flex: 0 1 auto; min-width: 0; }
+      .brandrow { display: flex; align-items: center; justify-content: center; gap: 14px; }
+      .app-icon-link { display: contents; cursor: pointer; }
+      a.skip, a.app-icon-link { text-decoration: none; }
+      .brand-text { display: flex; flex-direction: column; gap: 4px; text-align: left; min-width: 0; }
+      .app-icon {
+        flex: 0 0 auto;
+        width: clamp(62px, 16vw, 84px);
+        height: clamp(62px, 16vw, 84px);
+        border-radius: 22.5%;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 200, 61, 0.3);
+      }
+      .title {
+        font-size: clamp(28px, 7.2vw, 44px);
+        font-weight: 800;
+        letter-spacing: -0.035em;
+        line-height: 1.02;
+        overflow-wrap: break-word;
+      }
+      .hook {
+        font-size: clamp(13.5px, 3.7vw, 17px);
+        font-weight: 500;
+        color: var(--muted);
+        line-height: 1.25;
+        text-align: left;
+      }
+      .hook b { color: var(--accent); font-weight: 700; }
+
+      /* Star rating */
+      .rating { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; font-size: clamp(12.5px, 3.4vw, 14px); color: var(--muted); font-weight: 500; }
+      .stars { display: inline-flex; gap: 2px; }
+      .stars svg { width: clamp(15px, 4vw, 17px); height: clamp(15px, 4vw, 17px); fill: var(--gold); }
+      .rating b { color: #fff; font-weight: 700; }
+
+      /* Feature checklist */
+      .features { display: flex; flex-direction: column; gap: clamp(7px, 1.4vh, 11px); list-style: none; margin-top: 2px; }
+      .feature { display: flex; align-items: center; gap: 11px; }
+      .feature .ic {
+        flex: 0 0 auto;
+        width: clamp(26px, 7vw, 30px);
+        height: clamp(26px, 7vw, 30px);
+        border-radius: 9px;
+        background: var(--accent-soft);
+        display: grid;
+        place-items: center;
+      }
+      .feature .ic svg { width: 62%; height: 62%; color: var(--accent); }
+      .features { max-width: 520px; gap: clamp(8px, 1.6vh, 14px); }
+      .feature { gap: 13px; }
+      .feature .ic { width: clamp(32px, 8.6vw, 38px); height: clamp(32px, 8.6vw, 38px); border-radius: 11px; }
+      .feature .lbl { font-size: clamp(15px, 4.1vw, 17.5px); }
+      .feature .sub { font-size: clamp(12px, 3.4vw, 14px); margin-top: 2px; }
+      .feature .txt { min-width: 0; display: flex; flex-direction: column; }
+      .feature .lbl { font-size: clamp(14px, 3.8vw, 16px); font-weight: 600; line-height: 1.15; }
+      .feature .sub { font-size: clamp(11.5px, 3.2vw, 13px); font-weight: 400; color: var(--hint); line-height: 1.2; margin-top: 1px; }
+
+      /* ---- App Store download button (shimmering, pulsing) ---- */
+      .cta-group {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 760px;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: clamp(8px, 1.6vh, 14px);
+      }
+      .cta { width: 100%; text-decoration: none; }
+      .store-btn {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+        width: 100%;
+        background: linear-gradient(180deg, #ffffff 0%, #eef0f3 100%);
+        color: #070b18;
+        border-radius: 16px;
+        padding: clamp(9px, 1.3vh, 12px) 20px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease;
+        animation: ctaglow 3.2s ease-in-out infinite;
+        will-change: transform, box-shadow;
+      }
+      /* smooth glossy sweep (white sheen, no hard color edge) */
+      .store-btn::after {
+        content: "";
+        position: absolute;
+        top: -20%;
+        left: -80%;
+        width: 60%;
+        height: 140%;
+        /* wide, soft sheen tinted with the app accent */
+        background: linear-gradient(105deg, transparent 0%, rgba(255, 216, 119, 0.55) 50%, transparent 100%);
+        transform: skewX(-16deg);
+        animation: sheen 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        animation-delay: 1.4s;
+        pointer-events: none;
+      }
+      .cta:hover .store-btn { transform: translateY(-2px); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.4), 0 0 42px rgba(255, 200, 61, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+      .cta:active .store-btn { transform: translateY(0) scale(0.985); transition-duration: 0.12s; }
+      .store-btn .apple { width: clamp(52px, 13.5vw, 62px); height: clamp(52px, 13.5vw, 62px); fill: #070b18; flex: 0 0 auto; z-index: 1; }
+      .store-btn .lines { display: flex; flex-direction: column; line-height: 1.08; text-align: left; z-index: 1; }
+      .store-btn .small { font-size: clamp(10px, 2.7vw, 11px); font-weight: 600; opacity: 0.62; letter-spacing: 0.04em; text-transform: uppercase; }
+      .store-btn .big { font-size: clamp(18px, 4.8vw, 21px); font-weight: 800; letter-spacing: -0.015em; }
+      .store-btn .freepill {
+        margin-left: 10px;
+        font-size: clamp(11px, 3vw, 12.5px);
+        font-weight: 800;
+        color: #1f1807;
+        background: linear-gradient(180deg, #ffd260 0%, #dbac34 100%);
+        padding: 5px 13px;
+        border-radius: 999px;
+        z-index: 1;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        box-shadow: 0 4px 12px rgba(255, 200, 61, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      }
+      .trust { font-size: clamp(10.5px, 3.2vw, 12px); color: var(--hint); text-align: center; margin-top: 9px; text-transform: uppercase; }
+
+      /* ---- Keyframes ---- */
+      @keyframes pop { 0% { opacity: 0; transform: scale(0.55) rotate(-8deg); } 70% { opacity: 1; transform: scale(1.04) rotate(1deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+      @keyframes rise { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0); } }
+      @keyframes sheen { 0% { left: -80%; } 42%, 100% { left: 150%; } }
+      @keyframes ctaglow {
+        0%, 100% { box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34), 0 0 20px rgba(255, 200, 61, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+        50% { box-shadow: 0 14px 38px rgba(0, 0, 0, 0.4), 0 0 38px rgba(255, 200, 61, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+      }
+
+      /* Close button reveals last, after every other element has animated in */
+      .skip { animation: rise 0.4s ease both 0.2s; }
+      .eyebrow { animation: rise 0.5s ease both 0.25s; }
+      @keyframes sparkle {
+        0%, 100% { transform: scale(1) rotate(0); opacity: 0.85; }
+        50% { transform: scale(1.25) rotate(18deg); opacity: 1; }
+      }
+      .brandrow { animation: rise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both 0.5s; }
+      .app-icon { animation: pop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both 0.5s; }
+      .hook { animation: rise 0.5s ease both 0.62s; }
+      .rating { animation: rise 0.5s ease both 0.72s; }
+      .feature { animation: rise 0.5s cubic-bezier(0.16, 1, 0.3, 1) both; }
+      .feature:nth-child(1) { animation-delay: 0.82s; }
+      .feature:nth-child(2) { animation-delay: 0.89s; }
+      .feature:nth-child(3) { animation-delay: 0.96s; }
+      .feature:nth-child(4) { animation-delay: 1.03s; }
+      .feature:nth-child(5) { animation-delay: 1.10s; }
+      .feature:nth-child(6) { animation-delay: 1.17s; }
+      .feature:nth-child(7) { animation-delay: 1.24s; }
+      .feature:nth-child(8) { animation-delay: 1.31s; }
+      .cta { animation: rise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both 1.34s; }
+      .trust { animation: rise 0.5s ease both 1.62s; }
+      /* Hold every entrance animation at its first frame until the page is
+         fully loaded (see the ls-preload script) so the sequence plays with all
+         artwork already on screen instead of over half-loaded images. */
+      html.ls-preload .eyebrow,
+      html.ls-preload .brandrow,
+      html.ls-preload .app-icon,
+      html.ls-preload .hook,
+      html.ls-preload .rating,
+      html.ls-preload .feature,
+      html.ls-preload .cta,
+      html.ls-preload .trust { animation-play-state: paused !important; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation-duration: 0.001s !important; animation-iteration-count: 1 !important; }
+      }
+
+      /* ---- Narrow phones: tighter feature column ---- */
+      /* ultra-narrow (iPhone SE/mini): shrink the 32px headline so it never clips */
+      @media (max-width: 384px) {
+        .eyebrow { font-size: 27px; }
+      }
+
+      @media (max-width: 560px) {
+        .title { font-size: clamp(26px, 7.6vw, 34px); }
+        .features { gap: clamp(7px, 1.3vh, 11px); }
+        .feature { gap: 11px; }
+      }
+
+      /* ---- Very short: drop the headline, then the subtitles, so the column still fits ---- */
+      @media (max-height: 740px) {
+        .eyebrow { display: none; }   /* frees space so the header/CTA don't overlap on short screens */
+        .content { gap: 8px; }
+        .features { gap: 7px; }
+      }
+      @media (max-height: 600px) {
+        .feature .sub { display: none; }
+      }
+      /* ---- Medium height (e.g. a 1024x768 Mac window): headline shown, so tighten a little ---- */
+      @media (min-height: 741px) and (max-height: 860px) {
+        .eyebrow { margin-top: 28px; }
+        .content { gap: 10px; }
+        .features { gap: 8px; }
+      }
+
+      /* ---- Large / iPad: roomier, full feature subtext ---- */
+      @media (min-width: 760px) {
+        .content { max-width: 820px; gap: 22px; }
+      }
+
+      /* RTL: mirror the left-aligned text columns */
+      [dir="rtl"] .brand-text,
+      [dir="rtl"] .hook,
+      [dir="rtl"] .store-btn .lines { text-align: right; }
+      [dir="rtl"] .store-btn .freepill { margin-left: 0; margin-right: 10px; }
+    </style>
+  </head>
+  <body>
+    <div class="interstitial" role="dialog" aria-label="App banner">
+
+      <!-- Top bar -->
+      <div class="topbar">
+        <a class="skip" id="closeBtn" href="action://close" role="button" aria-label="Close app banner">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" /></svg>
+        </a>
+      </div>
+
+      <!-- Headline pinned near the top -->
+      <div class="eyebrow" data-i18n-html="eyebrow">Download our <span class="hl">Free</span> App</div>
+
+      <div class="content">
+        <!-- Centered brand header -->
+        <div class="header">
+          <div class="brandrow">
+            <a class="app-icon-link" id="iconLink" href="action://image"><img class="app-icon" src="resources/appicon.jpg" alt="App icon" /></a>
+            <div class="brand-text">
+              <div class="title" data-i18n="appTitle">YaPlayer</div>
+              <div class="hook" data-i18n="hook">Offline music player for Yandex Disk</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature list -->
+        <div class="hero">
+          <ul class="features">
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 30 30" fill="currentColor"><path d="M15,1L15,1c-0.552,0-1,0.448-1,1v4h2V2C16,1.448,15.552,1,15,1z"/><path d="M24,6h-8v12.586l2.293-2.293c0.391-0.391,1.023-0.391,1.414,0s0.391,1.023,0,1.414l-4,4C15.512,21.902,15.256,22,15,22s-0.512-0.098-0.707-0.293l-4-4c-0.391-0.391-0.391-1.023,0-1.414s1.023-0.391,1.414,0L14,18.586V6H6C4.895,6,4,6.895,4,8v17c0,1.105,0.895,2,2,2h18c1.105,0,2-0.895,2-2V8C26,6.895,25.105,6,24,6z"/></svg></span><span class="txt"><span class="lbl">Offline mode</span><span class="sub">Download songs and listen without Internet</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 30 30" fill="currentColor"><circle cx="24" cy="19" r="6"/><circle cx="6" cy="19" r="6"/><circle cx="9" cy="14" r="5"/><circle cx="18" cy="13" r="8"/><rect x="6" y="15" width="18" height="10"/></svg></span><span class="txt"><span class="lbl">Stream from Yandex Disk</span><span class="sub">Play music right from the cloud, no syncing</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 30 30" fill="currentColor"><circle cx="23" cy="19" r="2"/><path d="M24,22.859C23.679,22.942,23.347,23,23,23s-0.679-0.058-1-0.141V26h2V22.859z"/><line style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;" x1="23" y1="4" x2="23" y2="18"/><circle cx="23" cy="26" r="1"/><circle cx="15" cy="9" r="2"/><path d="M16,12.859C15.679,12.942,15.347,13,15,13s-0.679-0.058-1-0.141V26h2V12.859z"/><line style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;" x1="15" y1="4" x2="15" y2="8"/><circle cx="15" cy="26" r="1"/><circle cx="7" cy="15" r="2"/><path d="M8,18.859C7.679,18.942,7.347,19,7,19s-0.679-0.058-1-0.141V26h2V18.859z"/><line style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;" x1="7" y1="4" x2="7" y2="14"/><circle cx="7" cy="26" r="1"/></svg></span><span class="txt"><span class="lbl">Audio equalizer</span><span class="sub">Equalizer and bass booster with presets</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="23" height="14.5" rx="2.5"/><path d="M11 25.5h8"/><path d="M15 7l3.5-3.5M15 7l-3.5-3.5"/></svg></span><span class="txt"><span class="lbl">Chromecast, AirPlay, Sonos</span><span class="sub">Play your music on your TV and speakers</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 500 500" fill="currentColor" aria-hidden="true"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 100 50 C 95.539062 49.9375 91.238281 51.664062 88.0625 54.796875 C 84.882812 57.929688 83.097656 62.207031 83.097656 66.667969 C 83.097656 71.128906 84.882812 75.402344 88.0625 78.535156 C 91.238281 81.667969 95.539062 83.394531 100 83.332031 L 400 83.332031 C 404.46875 83.40625 408.78125 81.683594 411.964844 78.550781 C 415.152344 75.417969 416.945312 71.136719 416.945312 66.664062 C 416.945312 62.195312 415.152344 57.914062 411.964844 54.78125 C 408.78125 51.648438 404.46875 49.925781 400 50 Z M 83.332031 116.667969 C 78.863281 116.59375 74.554688 118.316406 71.367188 121.449219 C 68.179688 124.582031 66.386719 128.867188 66.386719 133.335938 C 66.386719 137.804688 68.179688 142.085938 71.367188 145.21875 C 74.554688 148.351562 78.863281 150.074219 83.332031 150 L 416.667969 150 C 421.128906 150.0625 425.429688 148.335938 428.605469 145.203125 C 431.78125 142.070312 433.570312 137.792969 433.570312 133.332031 C 433.570312 128.871094 431.78125 124.597656 428.605469 121.464844 C 425.429688 118.332031 421.128906 116.601562 416.667969 116.667969 Z M 83.332031 183.332031 C 64.917969 183.332031 50 198.25 50 216.667969 L 50 416.667969 C 50 435.082031 64.917969 450 83.332031 450 L 416.667969 450 C 435.082031 450 450 435.082031 450 416.667969 L 450 216.667969 C 450 198.25 435.082031 183.332031 416.667969 183.332031 Z M 83.332031 183.332031 "/></svg></span><span class="txt"><span class="lbl">Audio playlists</span><span class="sub">Create and manage your own playlists</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 500 500" fill="currentColor" aria-hidden="true"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 383.332031 450 L 250 333.332031 L 116.667969 450 L 116.667969 83.332031 C 116.667969 64.917969 131.582031 50 150 50 L 350 50 C 368.417969 50 383.332031 64.917969 383.332031 83.332031 Z M 383.332031 450 "/></svg></span><span class="txt"><span class="lbl">Bookmarks &amp; speed</span><span class="sub">Resume where you left off, change the speed</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.34 2.02C6.59 1.82 2 6.42 2 12c0 5.52 4.48 10 10 10 3.71 0 6.93-2.02 8.66-5.02-7.51-.25-12.09-8.43-8.32-14.96z"/></svg></span><span class="txt"><span class="lbl">Sleep timer</span><span class="sub">Fall asleep to music, playback stops itself</span></span></li>
+            <li class="feature"><span class="ic" aria-hidden="true"><svg viewBox="0 0 500 500" fill="currentColor" aria-hidden="true"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 100 66.667969 C 81.582031 66.667969 66.667969 81.582031 66.667969 100 L 66.667969 400 C 66.667969 418.417969 81.582031 433.332031 100 433.332031 L 400 433.332031 C 418.417969 433.332031 433.332031 418.417969 433.332031 400 L 433.332031 100 C 433.332031 81.582031 418.417969 66.667969 400 66.667969 Z M 250 100 C 332.851562 100 400 167.148438 400 250 C 400 332.851562 332.851562 400 250 400 C 167.148438 400 100 332.851562 100 250 C 100 167.148438 167.148438 100 250 100 Z M 200.292969 146.90625 C 197.109375 146.828125 193.96875 147.664062 191.242188 149.316406 C 173.914062 159.457031 159.433594 173.878906 149.285156 191.242188 C 147.019531 195.0625 146.371094 199.625 147.484375 203.921875 C 148.59375 208.21875 151.375 211.894531 155.203125 214.136719 C 159.035156 216.375 163.601562 216.996094 167.894531 215.859375 C 172.183594 214.71875 175.84375 211.917969 178.058594 208.074219 C 185.3125 195.667969 195.667969 185.351562 208.074219 178.09375 C 212.34375 175.6875 215.335938 171.523438 216.257812 166.710938 C 217.183594 161.898438 215.941406 156.925781 212.867188 153.109375 C 209.789062 149.292969 205.191406 147.027344 200.292969 146.90625 Z M 250 200 C 222.382812 200 200 222.382812 200 250 C 200 277.617188 222.382812 300 250 300 C 277.617188 300 300 277.617188 300 250 C 300 222.382812 277.617188 200 250 200 Z M 250 233.332031 C 259.199219 233.332031 266.667969 240.800781 266.667969 250 C 266.667969 259.199219 259.199219 266.667969 250 266.667969 C 240.800781 266.667969 233.332031 259.199219 233.332031 250 C 233.332031 240.800781 240.800781 233.332031 250 233.332031 Z M 336.652344 283.464844 C 333.667969 283.425781 330.726562 284.191406 328.140625 285.683594 C 325.550781 287.171875 323.410156 289.328125 321.941406 291.925781 C 314.6875 304.332031 304.332031 314.648438 291.925781 321.90625 C 288.082031 324.125 285.28125 327.785156 284.140625 332.074219 C 283.003906 336.363281 283.625 340.929688 285.863281 344.761719 C 288.105469 348.59375 291.78125 351.375 296.078125 352.484375 C 300.375 353.597656 304.9375 352.949219 308.757812 350.683594 C 326.085938 340.542969 340.566406 326.121094 350.714844 308.757812 C 352.753906 305.390625 353.53125 301.410156 352.917969 297.523438 C 352.300781 293.636719 350.332031 290.09375 347.355469 287.523438 C 344.378906 284.949219 340.589844 283.511719 336.652344 283.464844 Z M 336.652344 283.464844 "/></svg></span><span class="txt"><span class="lbl">All popular formats</span><span class="sub">MP3, FLAC, AAC, M4A, WAV, AIFF, M4R</span></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Download on the App Store -->
+      <div class="cta-group">
+      <a class="cta" id="cta" href="action://click">
+        <div class="store-btn">
+          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.42c.02 2.36 2.07 3.15 2.1 3.16-.02.06-.33 1.13-1.09 2.23-.66.95-1.34 1.9-2.42 1.92-1.06.02-1.4-.63-2.61-.63-1.21 0-1.59.61-2.59.65-1.04.04-1.83-1.03-2.5-1.98-1.36-1.96-2.4-5.55-1-7.97.69-1.2 1.93-1.96 3.27-1.98 1.02-.02 1.99.69 2.61.69.62 0 1.79-.85 3.02-.73.52.02 1.97.21 2.9 1.58-.08.05-1.73 1.01-1.71 3.01M14.4 5.27c.55-.67.92-1.6.82-2.52-.79.03-1.75.53-2.32 1.19-.51.59-.96 1.53-.84 2.43.88.07 1.79-.45 2.34-1.1"/></svg>
+          <div class="lines">
+            <span class="small" data-i18n="storeSmall">Download on the</span>
+            <span class="big">App Store</span>
+          </div>
+          <span class="freepill" data-i18n="free">Free</span>
+        </div>
+      </a>
+      <div class="trust" data-i18n="trust">Your Yandex Disk music, anywhere you go</div>
+      </div>
+    </div>
+
+    <script>
+      /* ---- Localizations and the store link live in config.json, loaded at
+             runtime. The English text baked into the markup above is the
+             fallback if the config can't be fetched (e.g. opened as a file). ---- */
+      // ---- Reveal gating ------------------------------------------------
+      // The page loads with <html class="ls-preload">, which pauses every
+      // entrance animation (see CSS). We drop the class - starting the
+      // animation - only once fonts and all images (the app icon)
+      // have loaded, so the whole sequence plays with the artwork on screen.
+      var lsRevealed = false;
+      function lsReveal() {
+        if (lsRevealed) return;
+        lsRevealed = true;
+        document.documentElement.classList.remove("ls-preload");
+      }
+      function lsWhenImagesSettled(done) {
+        var imgs = Array.prototype.slice.call(document.images || []);
+        var pending = imgs.filter(function (im) { return !im.complete; });
+        var remaining = pending.length;
+        if (remaining === 0) { done(); return; }
+        pending.forEach(function (im) {
+          function fin() {
+            im.removeEventListener("load", fin);
+            im.removeEventListener("error", fin);
+            if (--remaining <= 0) done();
+          }
+          im.addEventListener("load", fin);
+          im.addEventListener("error", fin);
+        });
+      }
+      var lsRevealArmed = false;
+      function lsRevealWhenLoaded() {
+        if (lsRevealArmed) return;
+        lsRevealArmed = true;
+        var fonts = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+        fonts.then(function () { lsWhenImagesSettled(lsReveal); });
+      }
+      // Safety net: never leave the banner hidden if a resource stalls.
+      setTimeout(lsReveal, 5000);
+
+      function applyConfig(cfg) {
+        var langs = (cfg && cfg.languages) || {};
+        var fallback = cfg && cfg.defaultLang && langs[cfg.defaultLang] ? cfg.defaultLang : "en";
+
+        // Pick a language: ?lang= override, else browser language, else default.
+        // Matching is case-insensitive; region tags fall back to the base
+        // language (e.g. "pt-BR" -> "pt"), and Chinese resolves by script
+        // (zh-CN/SG -> zh-Hans, zh-TW/HK/MO -> zh-Hant).
+        var byLower = {}; // lowercased locale code -> actual key in config
+        Object.keys(langs).forEach(function (k) { byLower[k.toLowerCase()] = k; });
+        var zhMap = {
+          "zh": "zh-hans", "zh-cn": "zh-hans", "zh-sg": "zh-hans", "zh-hans": "zh-hans",
+          "zh-tw": "zh-hant", "zh-hk": "zh-hant", "zh-mo": "zh-hant", "zh-hant": "zh-hant"
+        };
+        var alias = { "iw": "he", "in": "id", "no": "nb" }; // legacy / macro codes
+
+        var params = new URLSearchParams(location.search);
+        var raw = String(params.get("lang") || navigator.language || fallback).toLowerCase();
+        var base = raw.split("-")[0];
+        var code = byLower[raw]
+                || (zhMap[raw] && byLower[zhMap[raw]])
+                || (alias[raw] && byLower[alias[raw]])
+                || byLower[base]
+                || (zhMap[base] && byLower[zhMap[base]])
+                || (alias[base] && byLower[alias[base]])
+                || fallback;
+
+        var t = langs[code];
+
+        // The download, close, and app-icon taps navigate to action:// URLs
+        // that the native app intercepts and handles internally.
+        (function (c) {
+          function setHref(id, u) { var el = document.getElementById(id); if (el && u) el.setAttribute("href", u); }
+          setHref("cta", c.clickUrl); setHref("closeBtn", c.closeUrl); setHref("iconLink", c.imageUrl);
+        })(cfg || {});
+
+        if (!t) return; // no matching language block -> keep baked-in English
+
+        var root = document.documentElement;
+        root.lang = code;
+        root.dir = t.dir || "ltr";
+
+        // Plain-text nodes
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (t[key] != null) el.textContent = t[key];
+        });
+        // Rich-text nodes (headline keeps the accent "Free" highlight span)
+        document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n-html");
+          if (t[key] != null) el.innerHTML = t[key];
+        });
+        // Accessibility labels (dialog, close button, app icon alt)
+        var dialog = document.querySelector(".interstitial");
+        if (dialog && t.a11yTitle) dialog.setAttribute("aria-label", t.a11yTitle);
+        var skipBtn = document.querySelector(".skip");
+        if (skipBtn && t.a11yClose) skipBtn.setAttribute("aria-label", t.a11yClose);
+        var appIcon = document.querySelector(".app-icon");
+        if (appIcon && t.a11yIcon) appIcon.setAttribute("alt", t.a11yIcon);
+        // Feature list (label + subtitle by index)
+        var lbls = document.querySelectorAll(".feature .lbl");
+        var subs = document.querySelectorAll(".feature .sub");
+        (t.features || []).forEach(function (f, i) {
+          if (lbls[i]) lbls[i].textContent = f[0];
+          if (subs[i]) subs[i].textContent = f[1];
+        });
+      }
+
+      // The headline is one line (white-space: nowrap); long translations
+      // (ru, ml, ta, el, ...) would run off-screen, so shrink the font just
+      // enough to fit. Short languages keep the stylesheet size untouched.
+      function fitEyebrow() {
+        var e = document.querySelector(".eyebrow");
+        if (!e) return;
+        e.style.fontSize = "";
+        e.style.whiteSpace = ""; e.style.display = ""; e.style.textAlign = ""; e.style.lineHeight = "";
+        if (getComputedStyle(e).display === "none") return;
+        var p = e.parentElement, cs = getComputedStyle(p);
+        var max = p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        var fs = parseFloat(getComputedStyle(e).fontSize);
+        while (e.scrollWidth > max && fs > 18) { fs -= 1; e.style.fontSize = fs + "px"; }
+        if (e.scrollWidth > max) { e.style.display = "block"; e.style.whiteSpace = "normal"; e.style.textAlign = "center"; e.style.lineHeight = "1.2"; }
+      }
+      window.addEventListener("resize", fitEyebrow);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitEyebrow);
+
+      fetch("config.json", { cache: "no-cache" })
+        .then(function (r) { return r.json(); })
+        .then(function (cfg) { applyConfig(cfg); fitEyebrow(); lsRevealWhenLoaded(); })
+        .catch(function () { fitEyebrow(); lsRevealWhenLoaded(); }); // config unavailable -> baked-in English
+    </script>
+  </body>
+</html>

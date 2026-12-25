@@ -1,0 +1,2000 @@
+{
+  "id": 7,
+  "version": 1,
+  "appId": "1212543917",
+  "scheme": "lsfireplayer",
+  "bundleID": "com.jmobbi.fireplayer",
+  "storeUrl": "https://apps.apple.com/app/id1212543917",
+  "webSiteURL": "https://jmobbi.com/fireplayer.html",
+  "clickUrl": "action://click",
+  "closeUrl": "action://close",
+  "imageUrl": "action://image",
+  "indexPath": "index.html",
+  "iconPath": "resources/appicon.jpg",
+  "defaultLang": "en",
+  "languages": {
+    "ar": {
+      "dir": "rtl",
+      "eyebrow": "حمّل تطبيقنا <span class=\"hl\">المجاني</span>",
+      "appTitle": "FirePlayer",
+      "hook": "مشغل موسيقى لحساب MediaFire",
+      "storeSmall": "حمّله من",
+      "free": "مجاني",
+      "trust": "موسيقاك على MediaFire معك أينما ذهبت",
+      "features": [
+        [
+          "البث من MediaFire",
+          "شغّل الموسيقى مباشرةً من السحابة دون مزامنة"
+        ],
+        [
+          "وفّر المساحة على iPhone",
+          "لا حاجة للاحتفاظ بملفات صوتية كبيرة على جهازك"
+        ],
+        [
+          "الوضع دون اتصال",
+          "نزّل الأغاني واستمع دون إنترنت"
+        ],
+        [
+          "معادل الصوت",
+          "معادل صوت ومعزز جهير مع إعدادات مسبقة"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "شغّل موسيقاك على التلفاز ومكبرات الصوت"
+        ],
+        [
+          "قوائم التشغيل",
+          "أنشئ قوائم التشغيل الخاصة بك وأدرها"
+        ],
+        [
+          "الإشارات المرجعية والسرعة",
+          "تابع من حيث توقفت وغيّر سرعة التشغيل"
+        ],
+        [
+          "مؤقت النوم",
+          "نم على أنغام الموسيقى ويتوقف التشغيل تلقائيًا"
+        ]
+      ],
+      "a11yTitle": "لافتة التطبيق",
+      "a11yClose": "إغلاق لافتة التطبيق",
+      "a11yIcon": "أيقونة التطبيق"
+    },
+    "bn": {
+      "eyebrow": "আমাদের <span class=\"hl\">ফ্রি</span> অ্যাপ ডাউনলোড করুন",
+      "appTitle": "FirePlayer",
+      "hook": "আপনার MediaFire-এর জন্য মিউজিক প্লেয়ার",
+      "storeSmall": "ডাউনলোড করুন",
+      "free": "ফ্রি",
+      "trust": "আপনার MediaFire-এর গান, যেখানেই যান",
+      "features": [
+        [
+          "MediaFire থেকে স্ট্রিম করুন",
+          "সিঙ্ক ছাড়াই সরাসরি ক্লাউড থেকে গান চালান"
+        ],
+        [
+          "আপনার iPhone-এ জায়গা বাঁচান",
+          "ডিভাইসে বড় অডিও ফাইল রাখার দরকার নেই"
+        ],
+        [
+          "অফলাইন মোড",
+          "গান ডাউনলোড করে ইন্টারনেট ছাড়াই শুনুন"
+        ],
+        [
+          "অডিও ইকুয়ালাইজার",
+          "প্রিসেটসহ ইকুয়ালাইজার ও বেস বুস্টার"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "টিভি ও স্পিকারে আপনার গান চালান"
+        ],
+        [
+          "অডিও প্লেলিস্ট",
+          "নিজের প্লেলিস্ট তৈরি ও পরিচালনা করুন"
+        ],
+        [
+          "বুকমার্ক ও গতি",
+          "যেখানে থেমেছিলেন সেখান থেকে শুনুন, গতি বদলান"
+        ],
+        [
+          "স্লিপ টাইমার",
+          "গান শুনতে শুনতে ঘুমান, প্লেব্যাক নিজেই থামবে"
+        ]
+      ],
+      "a11yTitle": "অ্যাপ ব্যানার",
+      "a11yClose": "অ্যাপ ব্যানার বন্ধ করুন",
+      "a11yIcon": "অ্যাপ আইকন"
+    },
+    "ca": {
+      "eyebrow": "Baixa la nostra app <span class=\"hl\">gratuïta</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Reproductor de música per al teu MediaFire",
+      "storeSmall": "Baixa-la a l’",
+      "free": "Gratis",
+      "trust": "La teva música de MediaFire, allà on vagis",
+      "features": [
+        [
+          "Reprodueix des de MediaFire",
+          "Escolta música directament del núvol, sense sincronitzar"
+        ],
+        [
+          "Estalvia espai a l'iPhone",
+          "No cal guardar fitxers d'àudio grans al dispositiu"
+        ],
+        [
+          "Mode fora de línia",
+          "Descarrega cançons i escolta sense Internet"
+        ],
+        [
+          "Equalitzador d'àudio",
+          "Equalitzador i potenciador de greus amb preajustos"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reprodueix la música a la TV i als altaveus"
+        ],
+        [
+          "Llistes de reproducció",
+          "Crea i gestiona les teves pròpies llistes"
+        ],
+        [
+          "Marcadors i velocitat",
+          "Continua on ho vas deixar i canvia la velocitat"
+        ],
+        [
+          "Temporitzador de son",
+          "Adorm-te amb música, la reproducció s'atura sola"
+        ]
+      ],
+      "a11yTitle": "Bàner de l’app",
+      "a11yClose": "Tanca el bàner de l’app",
+      "a11yIcon": "Icona de l’app"
+    },
+    "cs": {
+      "eyebrow": "Stáhněte si naši <span class=\"hl\">bezplatnou</span> aplikaci",
+      "appTitle": "FirePlayer",
+      "hook": "Hudební přehrávač pro váš MediaFire",
+      "storeSmall": "Stáhnout na",
+      "free": "Zdarma",
+      "trust": "Hudba ze služby MediaFire vždy s vámi",
+      "features": [
+        [
+          "Streamování ze služby MediaFire",
+          "Přehrávejte hudbu přímo z cloudu, bez synchronizace"
+        ],
+        [
+          "Ušetřete místo v iPhonu",
+          "Velké zvukové soubory nemusíte mít v zařízení"
+        ],
+        [
+          "Offline režim",
+          "Stáhněte skladby a poslouchejte bez internetu"
+        ],
+        [
+          "Ekvalizér zvuku",
+          "Ekvalizér a zesilovač basů s předvolbami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Pusťte si hudbu na televizi a reproduktorech"
+        ],
+        [
+          "Audio playlisty",
+          "Vytvářejte a spravujte vlastní playlisty"
+        ],
+        [
+          "Záložky a rychlost",
+          "Pokračujte, kde jste skončili, měňte rychlost"
+        ],
+        [
+          "Časovač spánku",
+          "Usínejte u hudby, přehrávání se samo zastaví"
+        ]
+      ],
+      "a11yTitle": "Banner aplikace",
+      "a11yClose": "Zavřít banner aplikace",
+      "a11yIcon": "Ikona aplikace"
+    },
+    "da": {
+      "eyebrow": "Download vores <span class=\"hl\">gratis</span> app",
+      "appTitle": "FirePlayer",
+      "hook": "Musikafspiller til din MediaFire",
+      "storeSmall": "Hent i",
+      "free": "Gratis",
+      "trust": "Din musik fra MediaFire – overalt, hvor du er",
+      "features": [
+        [
+          "Stream fra MediaFire",
+          "Afspil musik direkte fra skyen uden synkronisering"
+        ],
+        [
+          "Spar plads på din iPhone",
+          "Ingen grund til store lydfiler på enheden"
+        ],
+        [
+          "Offlinetilstand",
+          "Download sange, og lyt uden internet"
+        ],
+        [
+          "Lydequalizer",
+          "Equalizer og basforstærker med forudindstillinger"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Afspil din musik på tv og højttalere"
+        ],
+        [
+          "Afspilningslister",
+          "Opret og administrer dine egne afspilningslister"
+        ],
+        [
+          "Bogmærker og hastighed",
+          "Fortsæt, hvor du slap, og skift hastighed"
+        ],
+        [
+          "Sovetimer",
+          "Fald i søvn til musik – afspilningen stopper selv"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Luk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "de": {
+      "eyebrow": "Lade unsere <span class=\"hl\">kostenlose</span> App",
+      "appTitle": "FirePlayer",
+      "hook": "Musikplayer für dein MediaFire",
+      "storeSmall": "Laden im",
+      "free": "Gratis",
+      "trust": "Deine Musik aus MediaFire – überall dabei",
+      "features": [
+        [
+          "Direkt aus MediaFire streamen",
+          "Musik direkt aus der Cloud abspielen, ohne Sync"
+        ],
+        [
+          "Speicherplatz auf dem iPhone sparen",
+          "Keine großen Audiodateien auf dem Gerät nötig"
+        ],
+        [
+          "Offline-Modus",
+          "Songs herunterladen und ohne Internet hören"
+        ],
+        [
+          "Audio-Equalizer",
+          "Equalizer und Bassverstärker mit Presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Musik auf Fernseher und Lautsprechern abspielen"
+        ],
+        [
+          "Audio-Playlists",
+          "Eigene Playlists erstellen und verwalten"
+        ],
+        [
+          "Lesezeichen & Tempo",
+          "Dort weiterhören, wo du warst; Tempo ändern"
+        ],
+        [
+          "Schlaftimer",
+          "Mit Musik einschlafen, Wiedergabe stoppt von selbst"
+        ]
+      ],
+      "a11yTitle": "App-Banner",
+      "a11yClose": "App-Banner schließen",
+      "a11yIcon": "App-Symbol"
+    },
+    "el": {
+      "eyebrow": "Κατεβάστε τη <span class=\"hl\">δωρεάν</span> εφαρμογή μας",
+      "appTitle": "FirePlayer",
+      "hook": "Πρόγραμμα αναπαραγωγής μουσικής για το MediaFire σας",
+      "storeSmall": "Κατεβάστε το από το",
+      "free": "Δωρεάν",
+      "trust": "Η μουσική σας από το MediaFire, όπου κι αν πάτε",
+      "features": [
+        [
+          "Ροή από το MediaFire",
+          "Αναπαραγωγή απευθείας από το cloud, χωρίς συγχρονισμό"
+        ],
+        [
+          "Εξοικονομήστε χώρο στο iPhone",
+          "Χωρίς μεγάλα αρχεία ήχου στη συσκευή σας"
+        ],
+        [
+          "Λειτουργία εκτός σύνδεσης",
+          "Λήψη τραγουδιών και ακρόαση χωρίς Internet"
+        ],
+        [
+          "Ισοσταθμιστής ήχου",
+          "Ισοσταθμιστής και ενισχυτής μπάσων με προρρυθμίσεις"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Ακούστε τη μουσική σας σε τηλεόραση και ηχεία"
+        ],
+        [
+          "Λίστες αναπαραγωγής",
+          "Δημιουργήστε και διαχειριστείτε τις λίστες σας"
+        ],
+        [
+          "Σελιδοδείκτες & ταχύτητα",
+          "Συνεχίστε από εκεί που μείνατε, αλλάξτε ταχύτητα"
+        ],
+        [
+          "Χρονοδιακόπτης ύπνου",
+          "Αποκοιμηθείτε με μουσική, η αναπαραγωγή σταματά μόνη"
+        ]
+      ],
+      "a11yTitle": "Μπάνερ εφαρμογής",
+      "a11yClose": "Κλείσιμο μπάνερ εφαρμογής",
+      "a11yIcon": "Εικονίδιο εφαρμογής"
+    },
+    "en": {
+      "eyebrow": "Download our <span class=\"hl\">Free</span> App",
+      "appTitle": "FirePlayer",
+      "hook": "Music player for your MediaFire",
+      "storeSmall": "Download on the",
+      "free": "Free",
+      "trust": "Your MediaFire music, anywhere you go",
+      "features": [
+        [
+          "Stream from MediaFire",
+          "Play music right from the cloud, no syncing"
+        ],
+        [
+          "Save space on your iPhone",
+          "No need to keep big audio files on your device"
+        ],
+        [
+          "Offline mode",
+          "Download songs and listen without Internet"
+        ],
+        [
+          "Audio equalizer",
+          "Equalizer and bass booster with presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Play your music on your TV and speakers"
+        ],
+        [
+          "Audio playlists",
+          "Create and manage your own playlists"
+        ],
+        [
+          "Bookmarks & speed",
+          "Resume where you left off, change the speed"
+        ],
+        [
+          "Sleep timer",
+          "Fall asleep to music, playback stops itself"
+        ]
+      ],
+      "a11yTitle": "App banner",
+      "a11yClose": "Close app banner",
+      "a11yIcon": "App icon"
+    },
+    "es": {
+      "eyebrow": "Descarga nuestra app <span class=\"hl\">gratis</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Reproductor de música para tu MediaFire",
+      "storeSmall": "Descárgala en el",
+      "free": "Gratis",
+      "trust": "Tu música de MediaFire, vayas donde vayas",
+      "features": [
+        [
+          "Reproduce desde MediaFire",
+          "Escucha música directamente desde la nube, sin sincronizar"
+        ],
+        [
+          "Ahorra espacio en tu iPhone",
+          "Sin guardar archivos de audio pesados en el dispositivo"
+        ],
+        [
+          "Modo sin conexión",
+          "Descarga canciones y escucha sin Internet"
+        ],
+        [
+          "Ecualizador de audio",
+          "Ecualizador y potenciador de graves con preajustes"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reproduce tu música en la TV y en altavoces"
+        ],
+        [
+          "Listas de reproducción",
+          "Crea y gestiona tus propias listas"
+        ],
+        [
+          "Marcadores y velocidad",
+          "Sigue donde lo dejaste y cambia la velocidad"
+        ],
+        [
+          "Temporizador de sueño",
+          "Duérmete con música, la reproducción se detiene sola"
+        ]
+      ],
+      "a11yTitle": "Banner de la app",
+      "a11yClose": "Cerrar banner de la app",
+      "a11yIcon": "Icono de la app"
+    },
+    "fi": {
+      "eyebrow": "Lataa <span class=\"hl\">ilmainen</span> sovelluksemme",
+      "appTitle": "FirePlayer",
+      "hook": "Musiikkisoitin MediaFire-tilillesi",
+      "storeSmall": "Lataa",
+      "free": "Ilmainen",
+      "trust": "Musiikkisi palvelusta MediaFire, missä ikinä oletkin",
+      "features": [
+        [
+          "Suoratoisto palvelusta MediaFire",
+          "Toista musiikkia suoraan pilvestä ilman synkronointia"
+        ],
+        [
+          "Säästä tilaa iPhonessa",
+          "Isoja äänitiedostoja ei tarvitse pitää laitteella"
+        ],
+        [
+          "Offline-tila",
+          "Lataa kappaleita ja kuuntele ilman nettiä"
+        ],
+        [
+          "Äänen taajuuskorjain",
+          "Taajuuskorjain ja bassotehostin esiasetuksin"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Toista musiikkia televisiossa ja kaiuttimissa"
+        ],
+        [
+          "Soittolistat",
+          "Luo ja hallitse omia soittolistojasi"
+        ],
+        [
+          "Kirjanmerkit ja nopeus",
+          "Jatka siitä, mihin jäit, ja säädä nopeutta"
+        ],
+        [
+          "Uniajastin",
+          "Nukahda musiikkiin, toisto loppuu itsestään"
+        ]
+      ],
+      "a11yTitle": "Sovelluksen banneri",
+      "a11yClose": "Sulje sovelluksen banneri",
+      "a11yIcon": "Sovelluksen kuvake"
+    },
+    "fr": {
+      "eyebrow": "Téléchargez notre appli <span class=\"hl\">gratuite</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Lecteur de musique pour votre MediaFire",
+      "storeSmall": "Télécharger dans l’",
+      "free": "Gratuit",
+      "trust": "Votre musique MediaFire, partout avec vous",
+      "features": [
+        [
+          "Streaming depuis MediaFire",
+          "Écoutez directement depuis le cloud, sans synchro"
+        ],
+        [
+          "Gagnez de la place sur iPhone",
+          "Inutile de garder de gros fichiers audio sur l'appareil"
+        ],
+        [
+          "Mode hors ligne",
+          "Téléchargez des titres et écoutez sans Internet"
+        ],
+        [
+          "Égaliseur audio",
+          "Égaliseur et amplificateur de basses avec préréglages"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Écoutez votre musique sur TV et enceintes"
+        ],
+        [
+          "Playlists audio",
+          "Créez et gérez vos propres playlists"
+        ],
+        [
+          "Signets et vitesse",
+          "Reprenez où vous en étiez, réglez la vitesse"
+        ],
+        [
+          "Minuteur de sommeil",
+          "Endormez-vous en musique, la lecture s'arrête seule"
+        ]
+      ],
+      "a11yTitle": "Bannière de l’app",
+      "a11yClose": "Fermer la bannière de l’app",
+      "a11yIcon": "Icône de l’app"
+    },
+    "gu": {
+      "eyebrow": "અમારી <span class=\"hl\">મફત</span> એપ ડાઉનલોડ કરો",
+      "appTitle": "FirePlayer",
+      "hook": "તમારા MediaFire માટે મ્યુઝિક પ્લેયર",
+      "storeSmall": "ડાઉનલોડ કરો",
+      "free": "મફત",
+      "trust": "તમારું MediaFire સંગીત, તમે જ્યાં પણ જાઓ",
+      "features": [
+        [
+          "MediaFire માંથી સ્ટ્રીમ કરો",
+          "સિંક વિના સીધા ક્લાઉડમાંથી સંગીત ચલાવો"
+        ],
+        [
+          "તમારા iPhone પર જગ્યા બચાવો",
+          "ડિવાઇસ પર મોટી ઑડિયો ફાઇલો રાખવાની જરૂર નથી"
+        ],
+        [
+          "ઑફલાઇન મોડ",
+          "ગીતો ડાઉનલોડ કરો અને ઇન્ટરનેટ વિના સાંભળો"
+        ],
+        [
+          "ઑડિયો ઇક્વલાઇઝર",
+          "પ્રીસેટ સાથે ઇક્વલાઇઝર અને બેસ બૂસ્ટર"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "તમારું સંગીત ટીવી અને સ્પીકર પર ચલાવો"
+        ],
+        [
+          "ઑડિયો પ્લેલિસ્ટ",
+          "તમારી પોતાની પ્લેલિસ્ટ બનાવો અને મેનેજ કરો"
+        ],
+        [
+          "બુકમાર્ક અને સ્પીડ",
+          "જ્યાં અટક્યા ત્યાંથી ચાલુ કરો, સ્પીડ બદલો"
+        ],
+        [
+          "સ્લીપ ટાઇમર",
+          "સંગીત સાથે સૂઈ જાઓ, પ્લેબેક આપમેળે બંધ થશે"
+        ]
+      ],
+      "a11yTitle": "એપ બેનર",
+      "a11yClose": "એપ બેનર બંધ કરો",
+      "a11yIcon": "એપ આઇકન"
+    },
+    "he": {
+      "dir": "rtl",
+      "eyebrow": "הורידו את האפליקציה <span class=\"hl\">החינמית</span> שלנו",
+      "appTitle": "FirePlayer",
+      "hook": "נגן מוזיקה ל-MediaFire שלך",
+      "storeSmall": "הורידו מ־",
+      "free": "חינם",
+      "trust": "המוזיקה שלך מ-MediaFire, בכל מקום",
+      "features": [
+        [
+          "הזרמה מ-MediaFire",
+          "נגנו מוזיקה ישירות מהענן, ללא סנכרון"
+        ],
+        [
+          "חסכו מקום ב-iPhone",
+          "אין צורך לשמור קובצי אודיו גדולים במכשיר"
+        ],
+        [
+          "מצב לא מקוון",
+          "הורידו שירים והאזינו ללא אינטרנט"
+        ],
+        [
+          "אקולייזר אודיו",
+          "אקולייזר ומגביר בס עם הגדרות מוכנות"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "נגנו את המוזיקה בטלוויזיה וברמקולים"
+        ],
+        [
+          "רשימות השמעה",
+          "צרו ונהלו רשימות השמעה משלכם"
+        ],
+        [
+          "סימניות ומהירות",
+          "המשיכו מאיפה שעצרתם, שנו את המהירות"
+        ],
+        [
+          "טיימר שינה",
+          "הירדמו לצלילי מוזיקה, ההשמעה תיעצר לבד"
+        ]
+      ],
+      "a11yTitle": "באנר האפליקציה",
+      "a11yClose": "סגירת באנר האפליקציה",
+      "a11yIcon": "סמל האפליקציה"
+    },
+    "hi": {
+      "eyebrow": "हमारा <span class=\"hl\">मुफ़्त</span> ऐप डाउनलोड करें",
+      "appTitle": "FirePlayer",
+      "hook": "आपके MediaFire के लिए म्यूज़िक प्लेयर",
+      "storeSmall": "डाउनलोड करें",
+      "free": "मुफ़्त",
+      "trust": "आपका MediaFire संगीत, आप जहाँ भी जाएँ",
+      "features": [
+        [
+          "MediaFire से स्ट्रीम करें",
+          "बिना सिंक किए सीधे क्लाउड से संगीत चलाएँ"
+        ],
+        [
+          "अपने iPhone पर जगह बचाएँ",
+          "बड़ी ऑडियो फ़ाइलें डिवाइस पर रखने की ज़रूरत नहीं"
+        ],
+        [
+          "ऑफ़लाइन मोड",
+          "गाने डाउनलोड करें और बिना इंटरनेट सुनें"
+        ],
+        [
+          "ऑडियो इक्वलाइज़र",
+          "प्रीसेट के साथ इक्वलाइज़र और बेस बूस्टर"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "अपना संगीत टीवी और स्पीकर पर चलाएँ"
+        ],
+        [
+          "ऑडियो प्लेलिस्ट",
+          "अपनी खुद की प्लेलिस्ट बनाएँ और प्रबंधित करें"
+        ],
+        [
+          "बुकमार्क और स्पीड",
+          "जहाँ छोड़ा था वहीं से सुनें, स्पीड बदलें"
+        ],
+        [
+          "स्लीप टाइमर",
+          "संगीत सुनते हुए सो जाएँ, प्लेबैक खुद रुकेगा"
+        ]
+      ],
+      "a11yTitle": "ऐप बैनर",
+      "a11yClose": "ऐप बैनर बंद करें",
+      "a11yIcon": "ऐप आइकन"
+    },
+    "hr": {
+      "eyebrow": "Preuzmite našu <span class=\"hl\">besplatnu</span> aplikaciju",
+      "appTitle": "FirePlayer",
+      "hook": "Glazbeni player za vaš MediaFire",
+      "storeSmall": "Preuzmite na",
+      "free": "Besplatno",
+      "trust": "Vaša glazba s usluge MediaFire, gdje god bili",
+      "features": [
+        [
+          "Streaming s usluge MediaFire",
+          "Slušajte glazbu izravno iz oblaka, bez sinkronizacije"
+        ],
+        [
+          "Uštedite prostor na iPhoneu",
+          "Nema potrebe čuvati velike audiodatoteke na uređaju"
+        ],
+        [
+          "Izvanmrežni način",
+          "Preuzmite pjesme i slušajte bez interneta"
+        ],
+        [
+          "Audio ekvilizator",
+          "Ekvilizator i pojačalo basa s predlošcima"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Reproducirajte glazbu na TV-u i zvučnicima"
+        ],
+        [
+          "Popisi za reprodukciju",
+          "Izradite i uređujte vlastite popise"
+        ],
+        [
+          "Oznake i brzina",
+          "Nastavite gdje ste stali, mijenjajte brzinu"
+        ],
+        [
+          "Mjerač vremena za spavanje",
+          "Zaspite uz glazbu, reprodukcija se sama zaustavi"
+        ]
+      ],
+      "a11yTitle": "Banner aplikacije",
+      "a11yClose": "Zatvori banner aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "hu": {
+      "eyebrow": "Töltsd le <span class=\"hl\">ingyenes</span> alkalmazásunkat",
+      "appTitle": "FirePlayer",
+      "hook": "Zenelejátszó a MediaFire-ödhöz",
+      "storeSmall": "Töltsd le innen:",
+      "free": "Ingyenes",
+      "trust": "Zenéid a(z) MediaFire tárhelyről, bárhol jársz",
+      "features": [
+        [
+          "Streamelés: MediaFire",
+          "Zene közvetlenül a felhőből, szinkronizálás nélkül"
+        ],
+        [
+          "Spórolj helyet az iPhone-on",
+          "Nem kell nagy hangfájlokat tárolnod a készüléken"
+        ],
+        [
+          "Offline mód",
+          "Tölts le dalokat, és hallgasd internet nélkül"
+        ],
+        [
+          "Hangszínszabályzó",
+          "Hangszínszabályzó és mélyhang-erősítő előbeállításokkal"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Játszd le zenéidet a tévén és a hangszórókon"
+        ],
+        [
+          "Lejátszási listák",
+          "Készíts és kezelj saját lejátszási listákat"
+        ],
+        [
+          "Könyvjelzők és sebesség",
+          "Folytasd, ahol abbahagytad, állítsd a sebességet"
+        ],
+        [
+          "Elalvási időzítő",
+          "Aludj el zenére, a lejátszás magától leáll"
+        ]
+      ],
+      "a11yTitle": "Alkalmazásbanner",
+      "a11yClose": "Alkalmazásbanner bezárása",
+      "a11yIcon": "Alkalmazásikon"
+    },
+    "id": {
+      "eyebrow": "Unduh aplikasi <span class=\"hl\">gratis</span> kami",
+      "appTitle": "FirePlayer",
+      "hook": "Pemutar musik untuk MediaFire Anda",
+      "storeSmall": "Unduh di",
+      "free": "Gratis",
+      "trust": "Musik MediaFire Anda, ke mana pun Anda pergi",
+      "features": [
+        [
+          "Streaming dari MediaFire",
+          "Putar musik langsung dari cloud, tanpa sinkronisasi"
+        ],
+        [
+          "Hemat ruang di iPhone Anda",
+          "Tak perlu menyimpan file audio besar di perangkat"
+        ],
+        [
+          "Mode offline",
+          "Unduh lagu dan dengarkan tanpa internet"
+        ],
+        [
+          "Ekualizer audio",
+          "Ekualizer dan penguat bass dengan preset"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Putar musik Anda di TV dan speaker"
+        ],
+        [
+          "Daftar putar audio",
+          "Buat dan kelola daftar putar sendiri"
+        ],
+        [
+          "Penanda & kecepatan",
+          "Lanjutkan dari terakhir kali, ubah kecepatan"
+        ],
+        [
+          "Timer tidur",
+          "Tertidur diiringi musik, pemutaran berhenti sendiri"
+        ]
+      ],
+      "a11yTitle": "Banner aplikasi",
+      "a11yClose": "Tutup banner aplikasi",
+      "a11yIcon": "Ikon aplikasi"
+    },
+    "it": {
+      "eyebrow": "Scarica la nostra app <span class=\"hl\">gratuita</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Lettore musicale per il tuo MediaFire",
+      "storeSmall": "Scarica su",
+      "free": "Gratis",
+      "trust": "La tua musica su MediaFire, ovunque tu vada",
+      "features": [
+        [
+          "Streaming da MediaFire",
+          "Ascolta musica direttamente dal cloud, senza sync"
+        ],
+        [
+          "Risparmia spazio su iPhone",
+          "Niente file audio pesanti sul dispositivo"
+        ],
+        [
+          "Modalità offline",
+          "Scarica i brani e ascoltali senza Internet"
+        ],
+        [
+          "Equalizzatore audio",
+          "Equalizzatore ed esaltatore di bassi con preset"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Riproduci la tua musica su TV e altoparlanti"
+        ],
+        [
+          "Playlist audio",
+          "Crea e gestisci le tue playlist"
+        ],
+        [
+          "Segnalibri e velocità",
+          "Riprendi da dove eri rimasto, cambia velocità"
+        ],
+        [
+          "Timer di spegnimento",
+          "Addormentati con la musica, si ferma da sola"
+        ]
+      ],
+      "a11yTitle": "Banner dell’app",
+      "a11yClose": "Chiudi il banner dell’app",
+      "a11yIcon": "Icona dell’app"
+    },
+    "ja": {
+      "eyebrow": "<span class=\"hl\">無料</span>アプリをダウンロード",
+      "appTitle": "FirePlayer",
+      "hook": "MediaFire用ミュージックプレーヤー",
+      "storeSmall": "ダウンロード：",
+      "free": "無料",
+      "trust": "MediaFireの音楽を、いつでもどこでも",
+      "features": [
+        [
+          "MediaFireからストリーミング",
+          "同期なしでクラウドから直接再生"
+        ],
+        [
+          "iPhoneの容量を節約",
+          "大きな音声ファイルを端末に保存する必要なし"
+        ],
+        [
+          "オフラインモード",
+          "曲をダウンロードしてネットなしで再生"
+        ],
+        [
+          "オーディオイコライザー",
+          "プリセット付きイコライザーと低音ブースター"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "テレビやスピーカーで音楽を再生"
+        ],
+        [
+          "オーディオプレイリスト",
+          "自分だけのプレイリストを作成・管理"
+        ],
+        [
+          "ブックマークと再生速度",
+          "続きから再生、速度も自由に変更"
+        ],
+        [
+          "スリープタイマー",
+          "音楽を聴きながら就寝、再生は自動停止"
+        ]
+      ],
+      "a11yTitle": "アプリバナー",
+      "a11yClose": "アプリバナーを閉じる",
+      "a11yIcon": "アプリアイコン"
+    },
+    "kn": {
+      "eyebrow": "ನಮ್ಮ <span class=\"hl\">ಉಚಿತ</span> ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "appTitle": "FirePlayer",
+      "hook": "ನಿಮ್ಮ MediaFire ಗಾಗಿ ಮ್ಯೂಸಿಕ್ ಪ್ಲೇಯರ್",
+      "storeSmall": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+      "free": "ಉಚಿತ",
+      "trust": "ನಿಮ್ಮ MediaFire ಸಂಗೀತ, ನೀವು ಎಲ್ಲಿದ್ದರೂ",
+      "features": [
+        [
+          "MediaFire ನಿಂದ ಸ್ಟ್ರೀಮ್ ಮಾಡಿ",
+          "ಸಿಂಕ್ ಇಲ್ಲದೆ ನೇರವಾಗಿ ಕ್ಲೌಡ್‌ನಿಂದ ಸಂಗೀತ ಪ್ಲೇ ಮಾಡಿ"
+        ],
+        [
+          "ನಿಮ್ಮ iPhone ನಲ್ಲಿ ಜಾಗ ಉಳಿಸಿ",
+          "ದೊಡ್ಡ ಆಡಿಯೊ ಫೈಲ್‌ಗಳನ್ನು ಸಾಧನದಲ್ಲಿ ಇಡುವ ಅಗತ್ಯವಿಲ್ಲ"
+        ],
+        [
+          "ಆಫ್‌ಲೈನ್ ಮೋಡ್",
+          "ಹಾಡುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಆಲಿಸಿ"
+        ],
+        [
+          "ಆಡಿಯೊ ಈಕ್ವಲೈಸರ್",
+          "ಪ್ರೀಸೆಟ್‌ಗಳೊಂದಿಗೆ ಈಕ್ವಲೈಸರ್ ಮತ್ತು ಬಾಸ್ ಬೂಸ್ಟರ್"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ನಿಮ್ಮ ಸಂಗೀತವನ್ನು ಟಿವಿ ಮತ್ತು ಸ್ಪೀಕರ್‌ಗಳಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ"
+        ],
+        [
+          "ಆಡಿಯೊ ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು",
+          "ನಿಮ್ಮದೇ ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳನ್ನು ರಚಿಸಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ"
+        ],
+        [
+          "ಬುಕ್‌ಮಾರ್ಕ್ ಮತ್ತು ವೇಗ",
+          "ನಿಲ್ಲಿಸಿದಲ್ಲಿಂದ ಮುಂದುವರಿಸಿ, ವೇಗ ಬದಲಿಸಿ"
+        ],
+        [
+          "ಸ್ಲೀಪ್ ಟೈಮರ್",
+          "ಸಂಗೀತದೊಂದಿಗೆ ನಿದ್ರಿಸಿ, ಪ್ಲೇಬ್ಯಾಕ್ ತಾನಾಗಿ ನಿಲ್ಲುತ್ತದೆ"
+        ]
+      ],
+      "a11yTitle": "ಆ್ಯಪ್ ಬ್ಯಾನರ್",
+      "a11yClose": "ಆ್ಯಪ್ ಬ್ಯಾನರ್ ಮುಚ್ಚಿ",
+      "a11yIcon": "ಆ್ಯಪ್ ಐಕಾನ್"
+    },
+    "ko": {
+      "eyebrow": "<span class=\"hl\">무료</span> 앱을 다운로드하세요",
+      "appTitle": "FirePlayer",
+      "hook": "MediaFire용 음악 플레이어",
+      "storeSmall": "다운로드:",
+      "free": "무료",
+      "trust": "MediaFire 음악을 어디서나 감상하세요",
+      "features": [
+        [
+          "MediaFire에서 스트리밍",
+          "동기화 없이 클라우드에서 바로 음악 재생"
+        ],
+        [
+          "iPhone 저장 공간 절약",
+          "큰 오디오 파일을 기기에 저장할 필요 없음"
+        ],
+        [
+          "오프라인 모드",
+          "노래를 다운로드해 인터넷 없이 감상"
+        ],
+        [
+          "오디오 이퀄라이저",
+          "프리셋이 포함된 이퀄라이저와 베이스 부스터"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "TV와 스피커로 음악 재생"
+        ],
+        [
+          "오디오 재생목록",
+          "나만의 재생목록 만들기 및 관리"
+        ],
+        [
+          "북마크 및 재생 속도",
+          "멈춘 곳부터 이어 듣고 속도도 조절"
+        ],
+        [
+          "수면 타이머",
+          "음악과 함께 잠들면 재생이 자동으로 멈춤"
+        ]
+      ],
+      "a11yTitle": "앱 배너",
+      "a11yClose": "앱 배너 닫기",
+      "a11yIcon": "앱 아이콘"
+    },
+    "ml": {
+      "eyebrow": "ഞങ്ങളുടെ <span class=\"hl\">സൗജന്യ</span> ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ",
+      "appTitle": "FirePlayer",
+      "hook": "നിങ്ങളുടെ MediaFire-നായി മ്യൂസിക് പ്ലേയർ",
+      "storeSmall": "ഡൗൺലോഡ് ചെയ്യൂ",
+      "free": "സൗജന്യം",
+      "trust": "നിങ്ങളുടെ MediaFire സംഗീതം, എവിടെ പോയാലും",
+      "features": [
+        [
+          "MediaFire-ൽ നിന്ന് സ്ട്രീം ചെയ്യൂ",
+          "സിങ്ക് ചെയ്യാതെ ക്ലൗഡിൽ നിന്ന് നേരിട്ട് സംഗീതം പ്ലേ ചെയ്യൂ"
+        ],
+        [
+          "iPhone-ൽ സ്ഥലം ലാഭിക്കൂ",
+          "വലിയ ഓഡിയോ ഫയലുകൾ ഉപകരണത്തിൽ സൂക്ഷിക്കേണ്ടതില്ല"
+        ],
+        [
+          "ഓഫ്‌ലൈൻ മോഡ്",
+          "പാട്ടുകൾ ഡൗൺലോഡ് ചെയ്ത് ഇന്റർനെറ്റില്ലാതെ കേൾക്കൂ"
+        ],
+        [
+          "ഓഡിയോ ഇക്വലൈസർ",
+          "പ്രീസെറ്റുകളുള്ള ഇക്വലൈസറും ബാസ് ബൂസ്റ്ററും"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "നിങ്ങളുടെ സംഗീതം ടിവിയിലും സ്പീക്കറുകളിലും പ്ലേ ചെയ്യൂ"
+        ],
+        [
+          "ഓഡിയോ പ്ലേലിസ്റ്റുകൾ",
+          "സ്വന്തം പ്ലേലിസ്റ്റുകൾ ഉണ്ടാക്കി നിയന്ത്രിക്കൂ"
+        ],
+        [
+          "ബുക്ക്‌മാർക്കും വേഗതയും",
+          "നിർത്തിയിടത്തുനിന്ന് തുടരൂ, വേഗത മാറ്റൂ"
+        ],
+        [
+          "സ്ലീപ്പ് ടൈമർ",
+          "സംഗീതം കേട്ട് ഉറങ്ങൂ, പ്ലേബാക്ക് സ്വയം നിൽക്കും"
+        ]
+      ],
+      "a11yTitle": "ആപ്പ് ബാനർ",
+      "a11yClose": "ആപ്പ് ബാനർ അടയ്ക്കുക",
+      "a11yIcon": "ആപ്പ് ഐക്കൺ"
+    },
+    "mr": {
+      "eyebrow": "आमचे <span class=\"hl\">मोफत</span> अ‍ॅप डाउनलोड करा",
+      "appTitle": "FirePlayer",
+      "hook": "तुमच्या MediaFire साठी म्युझिक प्लेयर",
+      "storeSmall": "डाउनलोड करा",
+      "free": "मोफत",
+      "trust": "तुमचे MediaFire संगीत, तुम्ही जिथे जाल तिथे",
+      "features": [
+        [
+          "MediaFire वरून स्ट्रीम करा",
+          "सिंक न करता थेट क्लाउडवरून संगीत प्ले करा"
+        ],
+        [
+          "तुमच्या iPhone वर जागा वाचवा",
+          "मोठ्या ऑडिओ फाइल्स डिव्हाइसवर ठेवण्याची गरज नाही"
+        ],
+        [
+          "ऑफलाइन मोड",
+          "गाणी डाउनलोड करा आणि इंटरनेटशिवाय ऐका"
+        ],
+        [
+          "ऑडिओ इक्वलायझर",
+          "प्रीसेटसह इक्वलायझर आणि बास बूस्टर"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "तुमचे संगीत टीव्ही आणि स्पीकरवर प्ले करा"
+        ],
+        [
+          "ऑडिओ प्लेलिस्ट",
+          "स्वतःच्या प्लेलिस्ट तयार करा आणि व्यवस्थापित करा"
+        ],
+        [
+          "बुकमार्क आणि वेग",
+          "जिथे थांबलात तिथून पुढे ऐका, वेग बदला"
+        ],
+        [
+          "स्लीप टायमर",
+          "संगीत ऐकत झोपा, प्लेबॅक आपोआप थांबेल"
+        ]
+      ],
+      "a11yTitle": "अ‍ॅप बॅनर",
+      "a11yClose": "अ‍ॅप बॅनर बंद करा",
+      "a11yIcon": "अ‍ॅप आयकॉन"
+    },
+    "ms": {
+      "eyebrow": "Muat turun apl <span class=\"hl\">percuma</span> kami",
+      "appTitle": "FirePlayer",
+      "hook": "Pemain muzik untuk MediaFire anda",
+      "storeSmall": "Muat turun di",
+      "free": "Percuma",
+      "trust": "Muzik MediaFire anda, di mana sahaja anda pergi",
+      "features": [
+        [
+          "Strim dari MediaFire",
+          "Mainkan muzik terus dari awan, tanpa penyegerakan"
+        ],
+        [
+          "Jimatkan ruang iPhone anda",
+          "Tidak perlu simpan fail audio besar pada peranti"
+        ],
+        [
+          "Mod luar talian",
+          "Muat turun lagu dan dengar tanpa Internet"
+        ],
+        [
+          "Penyama audio",
+          "Penyama dan penggalak bes dengan pratetap"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Mainkan muzik anda di TV dan pembesar suara"
+        ],
+        [
+          "Senarai main audio",
+          "Cipta dan urus senarai main anda sendiri"
+        ],
+        [
+          "Penanda buku & kelajuan",
+          "Sambung dari titik terakhir, ubah kelajuan"
+        ],
+        [
+          "Pemasa tidur",
+          "Tidur diiringi muzik, main balik berhenti sendiri"
+        ]
+      ],
+      "a11yTitle": "Sepanduk apl",
+      "a11yClose": "Tutup sepanduk apl",
+      "a11yIcon": "Ikon apl"
+    },
+    "nb": {
+      "eyebrow": "Last ned vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "FirePlayer",
+      "hook": "Musikkspiller for MediaFire",
+      "storeSmall": "Last ned på",
+      "free": "Gratis",
+      "trust": "MediaFire-musikken din, overalt hvor du er",
+      "features": [
+        [
+          "Strøm fra MediaFire",
+          "Spill musikk rett fra skyen, uten synkronisering"
+        ],
+        [
+          "Spar plass på iPhone",
+          "Ingen grunn til å lagre store lydfiler på enheten"
+        ],
+        [
+          "Frakoblet modus",
+          "Last ned sanger og lytt uten Internett"
+        ],
+        [
+          "Lydequalizer",
+          "Equalizer og bassforsterker med forhåndsvalg"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Spill musikken din på TV og høyttalere"
+        ],
+        [
+          "Spillelister",
+          "Lag og administrer dine egne spillelister"
+        ],
+        [
+          "Bokmerker og hastighet",
+          "Fortsett der du slapp, juster hastigheten"
+        ],
+        [
+          "Sovetimer",
+          "Sovn inn til musikk – avspillingen stopper selv"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "Lukk app-banner",
+      "a11yIcon": "App-ikon"
+    },
+    "nl": {
+      "eyebrow": "Download onze <span class=\"hl\">gratis</span> app",
+      "appTitle": "FirePlayer",
+      "hook": "Muziekspeler voor je MediaFire",
+      "storeSmall": "Downloaden in de",
+      "free": "Gratis",
+      "trust": "Je muziek uit MediaFire, waar je ook bent",
+      "features": [
+        [
+          "Stream vanuit MediaFire",
+          "Speel muziek direct uit de cloud, zonder synchroniseren"
+        ],
+        [
+          "Bespaar ruimte op je iPhone",
+          "Geen grote audiobestanden op je toestel nodig"
+        ],
+        [
+          "Offlinemodus",
+          "Download nummers en luister zonder internet"
+        ],
+        [
+          "Audio-equalizer",
+          "Equalizer en basversterker met presets"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Speel je muziek af op je tv en speakers"
+        ],
+        [
+          "Afspeellijsten",
+          "Maak en beheer je eigen afspeellijsten"
+        ],
+        [
+          "Bladwijzers & snelheid",
+          "Ga verder waar je was, pas de snelheid aan"
+        ],
+        [
+          "Slaaptimer",
+          "Val in slaap met muziek, afspelen stopt vanzelf"
+        ]
+      ],
+      "a11yTitle": "App-banner",
+      "a11yClose": "App-banner sluiten",
+      "a11yIcon": "App-pictogram"
+    },
+    "or": {
+      "eyebrow": "ଆମର <span class=\"hl\">ମାଗଣା</span> ଆପ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "appTitle": "FirePlayer",
+      "hook": "ଆପଣଙ୍କ MediaFire ପାଇଁ ମ୍ୟୁଜିକ୍ ପ୍ଲେୟାର",
+      "storeSmall": "ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "free": "ମାଗଣା",
+      "trust": "ଆପଣଙ୍କ MediaFire ସଙ୍ଗୀତ, ଯେଉଁଠି ବି ଯାଆନ୍ତୁ",
+      "features": [
+        [
+          "MediaFire ରୁ ଷ୍ଟ୍ରିମ୍ କରନ୍ତୁ",
+          "ସିଙ୍କ୍ ବିନା ସିଧା କ୍ଲାଉଡ୍‌ରୁ ସଙ୍ଗୀତ ଚଲାନ୍ତୁ"
+        ],
+        [
+          "iPhone ରେ ସ୍ଥାନ ବଞ୍ଚାନ୍ତୁ",
+          "ଡିଭାଇସରେ ବଡ଼ ଅଡିଓ ଫାଇଲ ରଖିବାର ଆବଶ୍ୟକତା ନାହିଁ"
+        ],
+        [
+          "ଅଫଲାଇନ୍ ମୋଡ୍",
+          "ଗୀତ ଡାଉନଲୋଡ୍ କରି ଇଣ୍ଟରନେଟ୍ ବିନା ଶୁଣନ୍ତୁ"
+        ],
+        [
+          "ଅଡିଓ ଇକ୍ୱାଲାଇଜର",
+          "ପ୍ରିସେଟ୍ ସହ ଇକ୍ୱାଲାଇଜର ଓ ବେସ୍ ବୁଷ୍ଟର"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ଆପଣଙ୍କ ଟିଭି ଓ ସ୍ପିକରରେ ସଙ୍ଗୀତ ଚଲାନ୍ତୁ"
+        ],
+        [
+          "ଅଡିଓ ପ୍ଲେଲିଷ୍ଟ",
+          "ନିଜର ପ୍ଲେଲିଷ୍ଟ ତିଆରି ଓ ପରିଚାଳନା କରନ୍ତୁ"
+        ],
+        [
+          "ବୁକମାର୍କ ଓ ସ୍ପିଡ୍",
+          "ଯେଉଁଠି ଛାଡ଼ିଥିଲେ ସେଠାରୁ ଶୁଣନ୍ତୁ, ସ୍ପିଡ୍ ବଦଳାନ୍ତୁ"
+        ],
+        [
+          "ସ୍ଲିପ୍ ଟାଇମର",
+          "ସଙ୍ଗୀତ ଶୁଣି ଶୁଅନ୍ତୁ, ପ୍ଲେବ୍ୟାକ୍ ନିଜେ ବନ୍ଦ ହେବ"
+        ]
+      ],
+      "a11yTitle": "ଆପ୍ ବ୍ୟାନର୍",
+      "a11yClose": "ଆପ୍ ବ୍ୟାନର୍ ବନ୍ଦ କରନ୍ତୁ",
+      "a11yIcon": "ଆପ୍ ଆଇକନ୍"
+    },
+    "pa": {
+      "eyebrow": "ਸਾਡੀ <span class=\"hl\">ਮੁਫ਼ਤ</span> ਐਪ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "appTitle": "FirePlayer",
+      "hook": "MediaFire ਲਈ ਮਿਊਜ਼ਿਕ ਪਲੇਅਰ",
+      "storeSmall": "ਡਾਊਨਲੋਡ ਕਰੋ",
+      "free": "ਮੁਫ਼ਤ",
+      "trust": "ਤੁਹਾਡਾ MediaFire ਸੰਗੀਤ, ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ ਜਾਓ",
+      "features": [
+        [
+          "MediaFire ਤੋਂ ਸਟ੍ਰੀਮ ਕਰੋ",
+          "ਸਿੰਕ ਕੀਤੇ ਬਿਨਾਂ ਸਿੱਧਾ ਕਲਾਊਡ ਤੋਂ ਸੰਗੀਤ ਚਲਾਓ"
+        ],
+        [
+          "ਆਪਣੇ iPhone 'ਤੇ ਥਾਂ ਬਚਾਓ",
+          "ਡਿਵਾਈਸ 'ਤੇ ਵੱਡੀਆਂ ਆਡੀਓ ਫਾਈਲਾਂ ਰੱਖਣ ਦੀ ਲੋੜ ਨਹੀਂ"
+        ],
+        [
+          "ਆਫਲਾਈਨ ਮੋਡ",
+          "ਗਾਣੇ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਸੁਣੋ"
+        ],
+        [
+          "ਆਡੀਓ ਇਕੁਅਲਾਈਜ਼ਰ",
+          "ਪ੍ਰੀਸੈੱਟਾਂ ਨਾਲ ਇਕੁਅਲਾਈਜ਼ਰ ਅਤੇ ਬਾਸ ਬੂਸਟਰ"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "ਆਪਣਾ ਸੰਗੀਤ ਟੀਵੀ ਅਤੇ ਸਪੀਕਰਾਂ 'ਤੇ ਚਲਾਓ"
+        ],
+        [
+          "ਆਡੀਓ ਪਲੇਲਿਸਟਾਂ",
+          "ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਬਣਾਓ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ"
+        ],
+        [
+          "ਬੁੱਕਮਾਰਕ ਅਤੇ ਸਪੀਡ",
+          "ਜਿੱਥੇ ਛੱਡਿਆ ਸੀ ਉੱਥੋਂ ਜਾਰੀ ਰੱਖੋ, ਸਪੀਡ ਬਦਲੋ"
+        ],
+        [
+          "ਸਲੀਪ ਟਾਈਮਰ",
+          "ਸੰਗੀਤ ਸੁਣਦੇ ਸੌਂ ਜਾਓ, ਪਲੇਬੈਕ ਆਪੇ ਰੁਕ ਜਾਵੇਗਾ"
+        ]
+      ],
+      "a11yTitle": "ਐਪ ਬੈਨਰ",
+      "a11yClose": "ਐਪ ਬੈਨਰ ਬੰਦ ਕਰੋ",
+      "a11yIcon": "ਐਪ ਆਈਕਨ"
+    },
+    "pl": {
+      "eyebrow": "Pobierz naszą <span class=\"hl\">darmową</span> aplikację",
+      "appTitle": "FirePlayer",
+      "hook": "Odtwarzacz muzyki z Twojego MediaFire",
+      "storeSmall": "Pobierz z",
+      "free": "Za darmo",
+      "trust": "Muzyka z chmury MediaFire zawsze przy Tobie",
+      "features": [
+        [
+          "Streaming z chmury MediaFire",
+          "Odtwarzaj muzykę prosto z chmury, bez synchronizacji"
+        ],
+        [
+          "Oszczędzaj miejsce na iPhonie",
+          "Nie musisz trzymać dużych plików audio w urządzeniu"
+        ],
+        [
+          "Tryb offline",
+          "Pobieraj utwory i słuchaj bez internetu"
+        ],
+        [
+          "Korektor dźwięku",
+          "Korektor i wzmacniacz basów z presetami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Odtwarzaj muzykę na telewizorze i głośnikach"
+        ],
+        [
+          "Playlisty audio",
+          "Twórz własne playlisty i zarządzaj nimi"
+        ],
+        [
+          "Zakładki i prędkość",
+          "Wznawiaj od miejsca przerwania, zmieniaj tempo"
+        ],
+        [
+          "Wyłącznik czasowy",
+          "Zasypiaj przy muzyce, odtwarzanie samo się zatrzyma"
+        ]
+      ],
+      "a11yTitle": "Baner aplikacji",
+      "a11yClose": "Zamknij baner aplikacji",
+      "a11yIcon": "Ikona aplikacji"
+    },
+    "pt": {
+      "eyebrow": "Baixe nosso app <span class=\"hl\">grátis</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Reprodutor de música para o seu MediaFire",
+      "storeSmall": "Baixe na",
+      "free": "Grátis",
+      "trust": "Suas músicas do MediaFire, aonde você for",
+      "features": [
+        [
+          "Streaming do MediaFire",
+          "Ouça música direto da nuvem, sem sincronizar"
+        ],
+        [
+          "Economize espaço no iPhone",
+          "Sem precisar guardar arquivos grandes no aparelho"
+        ],
+        [
+          "Modo offline",
+          "Baixe músicas e ouça sem internet"
+        ],
+        [
+          "Equalizador de áudio",
+          "Equalizador e reforço de graves com predefinições"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Ouça suas músicas na TV e em alto-falantes"
+        ],
+        [
+          "Playlists de áudio",
+          "Crie e gerencie suas próprias playlists"
+        ],
+        [
+          "Marcadores e velocidade",
+          "Continue de onde parou e ajuste a velocidade"
+        ],
+        [
+          "Timer de sono",
+          "Durma ouvindo música, a reprodução para sozinha"
+        ]
+      ],
+      "a11yTitle": "Banner do app",
+      "a11yClose": "Fechar banner do app",
+      "a11yIcon": "Ícone do app"
+    },
+    "ro": {
+      "eyebrow": "Descarcă aplicația noastră <span class=\"hl\">gratuită</span>",
+      "appTitle": "FirePlayer",
+      "hook": "Player de muzică pentru MediaFire",
+      "storeSmall": "Descarcă din",
+      "free": "Gratuit",
+      "trust": "Muzica ta din MediaFire, oriunde ai merge",
+      "features": [
+        [
+          "Streaming din MediaFire",
+          "Redă muzică direct din cloud, fără sincronizare"
+        ],
+        [
+          "Economisește spațiu pe iPhone",
+          "Fără fișiere audio mari stocate pe dispozitiv"
+        ],
+        [
+          "Mod offline",
+          "Descarcă melodii și ascultă fără internet"
+        ],
+        [
+          "Egalizator audio",
+          "Egalizator și amplificator de bas cu presetări"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Redă muzica pe televizor și pe boxe"
+        ],
+        [
+          "Playlisturi audio",
+          "Creează și gestionează propriile playlisturi"
+        ],
+        [
+          "Marcaje și viteză",
+          "Continuă de unde ai rămas, schimbă viteza"
+        ],
+        [
+          "Temporizator de somn",
+          "Adormi pe muzică, redarea se oprește singură"
+        ]
+      ],
+      "a11yTitle": "Banner aplicație",
+      "a11yClose": "Închide bannerul aplicației",
+      "a11yIcon": "Pictogramă aplicație"
+    },
+    "ru": {
+      "eyebrow": "Скачайте наше <span class=\"hl\">бесплатное</span> приложение",
+      "appTitle": "FirePlayer",
+      "hook": "Музыкальный плеер для MediaFire",
+      "storeSmall": "Загрузите в",
+      "free": "Бесплатно",
+      "trust": "Ваша музыка из MediaFire всегда с вами",
+      "features": [
+        [
+          "Стриминг из MediaFire",
+          "Слушайте музыку прямо из облака, без синхронизации"
+        ],
+        [
+          "Экономьте место на iPhone",
+          "Не нужно хранить большие аудиофайлы на устройстве"
+        ],
+        [
+          "Офлайн-режим",
+          "Скачивайте песни и слушайте без интернета"
+        ],
+        [
+          "Аудиоэквалайзер",
+          "Эквалайзер и усилитель баса с пресетами"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Слушайте музыку на телевизоре и колонках"
+        ],
+        [
+          "Аудиоплейлисты",
+          "Создавайте свои плейлисты и управляйте ими"
+        ],
+        [
+          "Закладки и скорость",
+          "Продолжайте с того же места, меняйте скорость"
+        ],
+        [
+          "Таймер сна",
+          "Засыпайте под музыку — она выключится сама"
+        ]
+      ],
+      "a11yTitle": "Баннер приложения",
+      "a11yClose": "Закрыть баннер приложения",
+      "a11yIcon": "Значок приложения"
+    },
+    "sk": {
+      "eyebrow": "Stiahnite si našu <span class=\"hl\">bezplatnú</span> aplikáciu",
+      "appTitle": "FirePlayer",
+      "hook": "Hudobný prehrávač pre váš MediaFire",
+      "storeSmall": "Stiahnuť z",
+      "free": "Zadarmo",
+      "trust": "Vaša hudba zo služby MediaFire, kdekoľvek ste",
+      "features": [
+        [
+          "Streamujte zo služby MediaFire",
+          "Prehrávajte hudbu priamo z cloudu, bez synchronizácie"
+        ],
+        [
+          "Ušetrite miesto v iPhone",
+          "Veľké zvukové súbory nemusíte mať v zariadení"
+        ],
+        [
+          "Offline režim",
+          "Stiahnite si skladby a počúvajte bez internetu"
+        ],
+        [
+          "Ekvalizér zvuku",
+          "Ekvalizér a zosilňovač basov s predvoľbami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Prehrávajte hudbu na televízore a reproduktoroch"
+        ],
+        [
+          "Playlisty",
+          "Vytvárajte a spravujte vlastné playlisty"
+        ],
+        [
+          "Záložky a rýchlosť",
+          "Pokračujte tam, kde ste skončili, meňte rýchlosť"
+        ],
+        [
+          "Časovač spánku",
+          "Zaspávajte pri hudbe, prehrávanie sa samo zastaví"
+        ]
+      ],
+      "a11yTitle": "Banner aplikácie",
+      "a11yClose": "Zavrieť banner aplikácie",
+      "a11yIcon": "Ikona aplikácie"
+    },
+    "sl": {
+      "eyebrow": "Prenesite našo <span class=\"hl\">brezplačno</span> aplikacijo",
+      "appTitle": "FirePlayer",
+      "hook": "Glasbeni predvajalnik za vaš MediaFire",
+      "storeSmall": "Prenesite v",
+      "free": "Brezplačno",
+      "trust": "Vaša glasba iz storitve MediaFire, kjerkoli ste",
+      "features": [
+        [
+          "Pretakanje iz storitve MediaFire",
+          "Glasba neposredno iz oblaka, brez sinhronizacije"
+        ],
+        [
+          "Prihranite prostor na iPhonu",
+          "Velikih zvočnih datotek ni treba hraniti v napravi"
+        ],
+        [
+          "Način brez povezave",
+          "Prenesite skladbe in poslušajte brez interneta"
+        ],
+        [
+          "Zvočni izenačevalnik",
+          "Izenačevalnik in ojačevalnik basov s prednastavitvami"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Predvajajte glasbo na televizorju in zvočnikih"
+        ],
+        [
+          "Seznami predvajanja",
+          "Ustvarjajte in urejajte lastne sezname predvajanja"
+        ],
+        [
+          "Zaznamki in hitrost",
+          "Nadaljujte, kjer ste končali, spremenite hitrost"
+        ],
+        [
+          "Časovnik za spanje",
+          "Zaspite ob glasbi, predvajanje se ustavi samo"
+        ]
+      ],
+      "a11yTitle": "Pasica aplikacije",
+      "a11yClose": "Zapri pasico aplikacije",
+      "a11yIcon": "Ikona aplikacije"
+    },
+    "sv": {
+      "eyebrow": "Ladda ner vår <span class=\"hl\">gratis</span> app",
+      "appTitle": "FirePlayer",
+      "hook": "Musikspelare för din MediaFire",
+      "storeSmall": "Ladda ner på",
+      "free": "Gratis",
+      "trust": "Din musik i MediaFire, var du än är",
+      "features": [
+        [
+          "Strömma från MediaFire",
+          "Spela musik direkt från molnet, utan synk"
+        ],
+        [
+          "Spara utrymme på din iPhone",
+          "Inga stora ljudfiler behöver ligga på enheten"
+        ],
+        [
+          "Offlineläge",
+          "Ladda ner låtar och lyssna utan internet"
+        ],
+        [
+          "Ljudequalizer",
+          "Equalizer och basförstärkare med förval"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Spela din musik på tv:n och högtalarna"
+        ],
+        [
+          "Spellistor",
+          "Skapa och hantera dina egna spellistor"
+        ],
+        [
+          "Bokmärken och hastighet",
+          "Fortsätt där du slutade, ändra hastigheten"
+        ],
+        [
+          "Insomningstimer",
+          "Somna till musik – uppspelningen stoppas själv"
+        ]
+      ],
+      "a11yTitle": "Appbanner",
+      "a11yClose": "Stäng appbanner",
+      "a11yIcon": "Appikon"
+    },
+    "ta": {
+      "eyebrow": "எங்கள் <span class=\"hl\">இலவச</span> ஆப்பைப் பதிவிறக்குங்கள்",
+      "appTitle": "FirePlayer",
+      "hook": "உங்கள் MediaFire-க்கான மியூசிக் பிளேயர்",
+      "storeSmall": "பதிவிறக்குங்கள்",
+      "free": "இலவசம்",
+      "trust": "MediaFire இசை, நீங்கள் செல்லும் இடமெல்லாம்",
+      "features": [
+        [
+          "MediaFire மூலம் ஸ்ட்ரீம்",
+          "சின்க் இல்லாமல் கிளவுடிலிருந்து நேரடியாக இசை"
+        ],
+        [
+          "iPhone-இல் இடத்தைச் சேமியுங்கள்",
+          "பெரிய ஆடியோ கோப்புகளைச் சாதனத்தில் வைக்க வேண்டாம்"
+        ],
+        [
+          "ஆஃப்லைன் பயன்முறை",
+          "பாடல்களைப் பதிவிறக்கி இணையமின்றி கேளுங்கள்"
+        ],
+        [
+          "ஆடியோ ஈக்வலைசர்",
+          "ப்ரீசெட்களுடன் ஈக்வலைசர் மற்றும் பாஸ் பூஸ்டர்"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "உங்கள் இசையை டிவி மற்றும் ஸ்பீக்கர்களில் இயக்குங்கள்"
+        ],
+        [
+          "ஆடியோ பிளேலிஸ்ட்கள்",
+          "உங்கள் சொந்த பிளேலிஸ்ட்களை உருவாக்கி நிர்வகியுங்கள்"
+        ],
+        [
+          "புக்மார்க்குகள் & வேகம்",
+          "விட்ட இடத்திலிருந்து தொடருங்கள், வேகத்தை மாற்றுங்கள்"
+        ],
+        [
+          "ஸ்லீப் டைமர்",
+          "இசையுடன் தூங்குங்கள், பிளேபேக் தானாக நிற்கும்"
+        ]
+      ],
+      "a11yTitle": "ஆப் பேனர்",
+      "a11yClose": "ஆப் பேனரை மூடு",
+      "a11yIcon": "ஆப் ஐகான்"
+    },
+    "te": {
+      "eyebrow": "మా <span class=\"hl\">ఉచిత</span> యాప్‌ను డౌన్‌లోడ్ చేయండి",
+      "appTitle": "FirePlayer",
+      "hook": "మీ MediaFire కోసం మ్యూజిక్ ప్లేయర్",
+      "storeSmall": "డౌన్‌లోడ్ చేయండి",
+      "free": "ఉచితం",
+      "trust": "మీ MediaFire సంగీతం, మీరు ఎక్కడికి వెళ్లినా",
+      "features": [
+        [
+          "MediaFire నుండి స్ట్రీమ్",
+          "సింక్ లేకుండా నేరుగా క్లౌడ్ నుండి సంగీతం ప్లే చేయండి"
+        ],
+        [
+          "మీ iPhone‌లో స్థలం ఆదా చేయండి",
+          "పెద్ద ఆడియో ఫైల్‌లను పరికరంలో ఉంచాల్సిన అవసరం లేదు"
+        ],
+        [
+          "ఆఫ్‌లైన్ మోడ్",
+          "పాటలు డౌన్‌లోడ్ చేసి ఇంటర్నెట్ లేకుండా వినండి"
+        ],
+        [
+          "ఆడియో ఈక్వలైజర్",
+          "ప్రీసెట్‌లతో ఈక్వలైజర్ మరియు బాస్ బూస్టర్"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "మీ సంగీతాన్ని టీవీ, స్పీకర్లలో ప్లే చేయండి"
+        ],
+        [
+          "ఆడియో ప్లేలిస్ట్‌లు",
+          "మీ సొంత ప్లేలిస్ట్‌లను సృష్టించి నిర్వహించండి"
+        ],
+        [
+          "బుక్‌మార్క్‌లు & వేగం",
+          "ఆపిన చోట నుండి కొనసాగించండి, వేగం మార్చండి"
+        ],
+        [
+          "స్లీప్ టైమర్",
+          "సంగీతంతో నిద్రపోండి, ప్లేబ్యాక్ దానంతట అదే ఆగుతుంది"
+        ]
+      ],
+      "a11yTitle": "యాప్ బ్యానర్",
+      "a11yClose": "యాప్ బ్యానర్ మూసివేయండి",
+      "a11yIcon": "యాప్ ఐకాన్"
+    },
+    "th": {
+      "eyebrow": "ดาวน์โหลดแอป <span class=\"hl\">ฟรี</span> ของเรา",
+      "appTitle": "FirePlayer",
+      "hook": "เครื่องเล่นเพลงสำหรับ MediaFire ของคุณ",
+      "storeSmall": "ดาวน์โหลดบน",
+      "free": "ฟรี",
+      "trust": "เพลงใน MediaFire ของคุณ ฟังได้ทุกที่",
+      "features": [
+        [
+          "สตรีมจาก MediaFire",
+          "เล่นเพลงจากคลาวด์โดยตรง ไม่ต้องซิงค์"
+        ],
+        [
+          "ประหยัดพื้นที่บน iPhone",
+          "ไม่ต้องเก็บไฟล์เสียงขนาดใหญ่ไว้ในเครื่อง"
+        ],
+        [
+          "โหมดออฟไลน์",
+          "ดาวน์โหลดเพลงและฟังได้โดยไม่ต้องใช้อินเทอร์เน็ต"
+        ],
+        [
+          "อีควอไลเซอร์เสียง",
+          "อีควอไลเซอร์และตัวเพิ่มเบสพร้อมพรีเซ็ต"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "เล่นเพลงของคุณบนทีวีและลำโพง"
+        ],
+        [
+          "เพลย์ลิสต์เสียง",
+          "สร้างและจัดการเพลย์ลิสต์ของคุณเอง"
+        ],
+        [
+          "บุ๊กมาร์กและความเร็ว",
+          "เล่นต่อจากจุดเดิม และปรับความเร็วได้"
+        ],
+        [
+          "ตั้งเวลาปิด",
+          "หลับไปกับเสียงเพลง แล้วเพลงจะหยุดเอง"
+        ]
+      ],
+      "a11yTitle": "แบนเนอร์แอป",
+      "a11yClose": "ปิดแบนเนอร์แอป",
+      "a11yIcon": "ไอคอนแอป"
+    },
+    "tr": {
+      "eyebrow": "<span class=\"hl\">Ücretsiz</span> uygulamamızı indirin",
+      "appTitle": "FirePlayer",
+      "hook": "MediaFire için müzik çalar",
+      "storeSmall": "Şuradan indirin:",
+      "free": "Ücretsiz",
+      "trust": "MediaFire müzikleriniz her yerde yanınızda",
+      "features": [
+        [
+          "MediaFire ile akış",
+          "Müziği doğrudan buluttan çalın, eşitleme yok"
+        ],
+        [
+          "iPhone'unuzda yer açın",
+          "Büyük ses dosyalarını cihazda tutmanıza gerek yok"
+        ],
+        [
+          "Çevrimdışı mod",
+          "Şarkıları indirin, internetsiz dinleyin"
+        ],
+        [
+          "Ses ekolayzırı",
+          "Hazır ayarlı ekolayzır ve bas yükseltici"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Müziğinizi TV'de ve hoparlörlerde çalın"
+        ],
+        [
+          "Çalma listeleri",
+          "Kendi çalma listelerinizi oluşturun ve yönetin"
+        ],
+        [
+          "Yer imleri ve hız",
+          "Kaldığınız yerden devam edin, hızı değiştirin"
+        ],
+        [
+          "Uyku zamanlayıcısı",
+          "Müzikle uyuyun, çalma kendiliğinden durur"
+        ]
+      ],
+      "a11yTitle": "Uygulama afişi",
+      "a11yClose": "Uygulama afişini kapat",
+      "a11yIcon": "Uygulama simgesi"
+    },
+    "uk": {
+      "eyebrow": "Завантажте наш <span class=\"hl\">безкоштовний</span> застосунок",
+      "appTitle": "FirePlayer",
+      "hook": "Музичний плеєр для вашого MediaFire",
+      "storeSmall": "Завантажте в",
+      "free": "Безкоштовно",
+      "trust": "Ваша музика з MediaFire — завжди з вами",
+      "features": [
+        [
+          "Слухайте з MediaFire",
+          "Музика прямо з хмари, без синхронізації"
+        ],
+        [
+          "Звільніть місце на iPhone",
+          "Не потрібно зберігати великі аудіофайли на пристрої"
+        ],
+        [
+          "Офлайн-режим",
+          "Завантажуйте пісні й слухайте без інтернету"
+        ],
+        [
+          "Аудіоеквалайзер",
+          "Еквалайзер і підсилювач басів із пресетами"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Вмикайте музику на телевізорі та колонках"
+        ],
+        [
+          "Аудіоплейлисти",
+          "Створюйте власні плейлисти й керуйте ними"
+        ],
+        [
+          "Закладки та швидкість",
+          "Продовжуйте з того ж місця, змінюйте швидкість"
+        ],
+        [
+          "Таймер сну",
+          "Засинайте під музику — вона вимкнеться сама"
+        ]
+      ],
+      "a11yTitle": "Банер застосунку",
+      "a11yClose": "Закрити банер застосунку",
+      "a11yIcon": "Значок застосунку"
+    },
+    "ur": {
+      "dir": "rtl",
+      "eyebrow": "ہماری <span class=\"hl\">مفت</span> ایپ ڈاؤن لوڈ کریں",
+      "appTitle": "FirePlayer",
+      "hook": "آپ کے MediaFire کے لیے میوزک پلیئر",
+      "storeSmall": "ڈاؤن لوڈ کریں",
+      "free": "مفت",
+      "trust": "آپ کی MediaFire موسیقی، جہاں بھی جائیں",
+      "features": [
+        [
+          "MediaFire سے اسٹریم کریں",
+          "سنک کے بغیر سیدھے کلاؤڈ سے موسیقی چلائیں"
+        ],
+        [
+          "اپنے iPhone پر جگہ بچائیں",
+          "بڑی آڈیو فائلیں ڈیوائس پر رکھنے کی ضرورت نہیں"
+        ],
+        [
+          "آف لائن موڈ",
+          "گانے ڈاؤن لوڈ کریں اور انٹرنیٹ کے بغیر سنیں"
+        ],
+        [
+          "آڈیو ایکوالائزر",
+          "پری سیٹس کے ساتھ ایکوالائزر اور بیس بوسٹر"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "اپنی موسیقی TV اور اسپیکرز پر چلائیں"
+        ],
+        [
+          "آڈیو پلے لسٹس",
+          "اپنی پلے لسٹس بنائیں اور ان کا نظم کریں"
+        ],
+        [
+          "بک مارکس اور رفتار",
+          "جہاں چھوڑا تھا وہیں سے جاری رکھیں، رفتار بدلیں"
+        ],
+        [
+          "سلیپ ٹائمر",
+          "موسیقی سنتے سو جائیں، پلے بیک خود رک جائے گا"
+        ]
+      ],
+      "a11yTitle": "ایپ بینر",
+      "a11yClose": "ایپ بینر بند کریں",
+      "a11yIcon": "ایپ آئیکن"
+    },
+    "vi": {
+      "eyebrow": "Tải ứng dụng <span class=\"hl\">miễn phí</span> của chúng tôi",
+      "appTitle": "FirePlayer",
+      "hook": "Trình phát nhạc cho MediaFire của bạn",
+      "storeSmall": "Tải xuống trên",
+      "free": "Miễn phí",
+      "trust": "Nhạc trên MediaFire theo bạn mọi nơi",
+      "features": [
+        [
+          "Phát trực tuyến từ MediaFire",
+          "Phát nhạc ngay từ đám mây, không cần đồng bộ"
+        ],
+        [
+          "Tiết kiệm dung lượng iPhone",
+          "Không cần lưu tệp âm thanh lớn trên máy"
+        ],
+        [
+          "Chế độ ngoại tuyến",
+          "Tải bài hát và nghe không cần Internet"
+        ],
+        [
+          "Bộ chỉnh âm",
+          "Bộ chỉnh âm và tăng cường bass với cài đặt sẵn"
+        ],
+        [
+          "Chromecast, AirPlay, Sonos",
+          "Phát nhạc trên TV và loa của bạn"
+        ],
+        [
+          "Danh sách phát",
+          "Tạo và quản lý danh sách phát của riêng bạn"
+        ],
+        [
+          "Dấu trang & tốc độ",
+          "Nghe tiếp từ chỗ đã dừng, đổi tốc độ phát"
+        ],
+        [
+          "Hẹn giờ ngủ",
+          "Chìm vào giấc ngủ với nhạc, tự động dừng phát"
+        ]
+      ],
+      "a11yTitle": "Biểu ngữ ứng dụng",
+      "a11yClose": "Đóng biểu ngữ ứng dụng",
+      "a11yIcon": "Biểu tượng ứng dụng"
+    },
+    "zh-Hans": {
+      "eyebrow": "下载我们的<span class=\"hl\">免费</span>应用",
+      "appTitle": "FirePlayer",
+      "hook": "专为 MediaFire 打造的音乐播放器",
+      "storeSmall": "下载于",
+      "free": "免费",
+      "trust": "MediaFire 中的音乐，随时随地畅听",
+      "features": [
+        [
+          "从 MediaFire 串流播放",
+          "直接从云端播放音乐，无需同步"
+        ],
+        [
+          "节省 iPhone 空间",
+          "无需在设备上保存大型音频文件"
+        ],
+        [
+          "离线模式",
+          "下载歌曲，无网络也能听"
+        ],
+        [
+          "音频均衡器",
+          "均衡器和低音增强，内置预设"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "在电视和音箱上播放你的音乐"
+        ],
+        [
+          "音频播放列表",
+          "创建并管理你自己的播放列表"
+        ],
+        [
+          "书签与倍速",
+          "从上次位置继续，自由调节播放速度"
+        ],
+        [
+          "睡眠定时器",
+          "伴着音乐入睡，播放会自动停止"
+        ]
+      ],
+      "a11yTitle": "应用横幅",
+      "a11yClose": "关闭应用横幅",
+      "a11yIcon": "应用图标"
+    },
+    "zh-Hant": {
+      "eyebrow": "下載我們的<span class=\"hl\">免費</span>應用程式",
+      "appTitle": "FirePlayer",
+      "hook": "專為 MediaFire 打造的音樂播放器",
+      "storeSmall": "下載於",
+      "free": "免費",
+      "trust": "MediaFire 裡的音樂，隨時隨地暢聽",
+      "features": [
+        [
+          "從 MediaFire 串流播放",
+          "直接從雲端播放音樂，無需同步"
+        ],
+        [
+          "節省 iPhone 空間",
+          "不必在裝置上保存大型音訊檔案"
+        ],
+        [
+          "離線模式",
+          "下載歌曲，沒有網路也能聽"
+        ],
+        [
+          "音訊等化器",
+          "等化器與低音增強，內建預設"
+        ],
+        [
+          "Chromecast、AirPlay、Sonos",
+          "在電視和喇叭上播放你的音樂"
+        ],
+        [
+          "音訊播放清單",
+          "建立並管理你自己的播放清單"
+        ],
+        [
+          "書籤與播放速度",
+          "從上次位置繼續，自由調整速度"
+        ],
+        [
+          "睡眠計時器",
+          "伴著音樂入睡，播放會自動停止"
+        ]
+      ],
+      "a11yTitle": "應用程式橫幅",
+      "a11yClose": "關閉應用程式橫幅",
+      "a11yIcon": "應用程式圖示"
+    }
+  }
+}
